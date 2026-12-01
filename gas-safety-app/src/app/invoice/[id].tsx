@@ -50,6 +50,8 @@ export default function InvoiceScreen() {
   const store = useStore();
   const invoice = store.getInvoice(id);
   const [sharing, setSharing] = useState(false);
+  // Sent and paid invoices are locked until Edit is tapped and confirmed, so they can't be changed by accident.
+  const [unlocked, setUnlocked] = useState(false);
   const [showJob, setShowJob] = useState(() => !!invoice && !!formatAddress(invoice.jobAddress));
 
   // People you've invoiced or done gas safety records for, newest first.
@@ -168,12 +170,23 @@ export default function InvoiceScreen() {
     await share(true);
   };
 
-  const setStatus = (s: Invoice['status']) =>
+  const setStatus = async (s: Invoice['status']) => {
+    if (s === inv.status) return;
+    // Going back to "Not sent" unlocks the invoice, so check first.
+    if (s === 'draft') {
+      const ok = await confirm(
+        'Mark as not sent?',
+        'The invoice goes back to a draft and can be changed freely. Only do this if it was never sent to the customer.',
+        'Not sent',
+      );
+      if (!ok) return;
+    }
     patch({
       status: s,
       sentAt: s === 'draft' ? null : (inv.sentAt ?? Date.now()),
       paidAt: s === 'paid' ? (inv.paidAt ?? Date.now()) : null,
     });
+  };
 
   const remove = async () => {
     const ok = await confirm(
@@ -198,6 +211,18 @@ export default function InvoiceScreen() {
       customerEmail: from.customerEmail,
       customerPhone: from.customerPhone,
     });
+  };
+
+  const locked = inv.status !== 'draft' && !unlocked;
+  const unlock = async () => {
+    const ok = await confirm(
+      'Edit this invoice?',
+      inv.status === 'paid'
+        ? 'It has been marked as paid. Only change it to correct a mistake, and send the customer the new copy.'
+        : 'It has already been sent. If you change it, send the customer the new copy.',
+      'Edit',
+    );
+    if (ok) setUnlocked(true);
   };
 
   const ctaLabel = sharing
@@ -259,6 +284,29 @@ export default function InvoiceScreen() {
           </View>
 
           <View style={[styles.inner, styles.list]}>
+            {inv.status !== 'draft' && (
+              <View style={[styles.lockBar, { backgroundColor: locked ? c.card : c.lowSoft, borderColor: locked ? c.border : c.low }]}>
+                <Icon
+                  ios={locked ? 'lock.fill' : 'pencil'}
+                  md={locked ? 'lock' : 'edit'}
+                  size={20}
+                  color={locked ? c.textSecondary : c.low}
+                />
+                <Text style={[styles.lockText, { color: c.text }]}>
+                  {locked
+                    ? `${inv.status === 'paid' ? 'Paid' : 'Sent'}, so it's locked. You can still mark it paid or send it again.`
+                    : 'Editing. Changes save as you type. Send the customer the new copy when you’ve finished.'}
+                </Text>
+                <Pressable
+                  accessibilityRole="button"
+                  accessibilityLabel={locked ? 'Edit invoice' : 'Finish editing'}
+                  hitSlop={8}
+                  onPress={locked ? unlock : () => setUnlocked(false)}
+                  style={({ pressed }) => [styles.lockButton, { backgroundColor: c.primarySoft, opacity: pressed ? 0.6 : 1 }]}>
+                  <Text style={{ color: c.primary, fontWeight: '800', fontSize: 15 }}>{locked ? 'Edit' : 'Done'}</Text>
+                </Pressable>
+              </View>
+            )}
             {record && (
               <Pressable
                 accessibilityRole="button"
@@ -272,7 +320,7 @@ export default function InvoiceScreen() {
               </Pressable>
             )}
 
-            <Block title="Customer" icon={{ ios: 'person', md: 'person' }}>
+            <Block title="Customer" icon={{ ios: 'person', md: 'person' }} locked={locked}>
               <Field label="Name">
                 <Input
                   value={inv.customerName}
@@ -329,7 +377,7 @@ export default function InvoiceScreen() {
               )}
             </Block>
 
-            <Block title="Dates" icon={{ ios: 'calendar', md: 'event' }}>
+            <Block title="Dates" icon={{ ios: 'calendar', md: 'event' }} locked={locked}>
               <DateField
                 label="Invoice date"
                 todayButton
@@ -373,7 +421,7 @@ export default function InvoiceScreen() {
               </View>
             </Block>
 
-            <Block title="Items" icon={{ ios: 'list.bullet', md: 'list' }}>
+            <Block title="Items" icon={{ ios: 'list.bullet', md: 'list' }} locked={locked}>
               {inv.items.map((it, i) => (
                 <View key={it.id} style={[styles.item, i > 0 && { borderTopWidth: StyleSheet.hairlineWidth, borderTopColor: c.border }]}>
                   <View style={styles.itemTop}>
@@ -440,7 +488,7 @@ export default function InvoiceScreen() {
               </View>
             </Block>
 
-            <Block title="Discount and VAT" icon={{ ios: 'percent', md: 'percent' }}>
+            <Block title="Discount and VAT" icon={{ ios: 'percent', md: 'percent' }} locked={locked}>
               <Field label="Discount">
                 <View style={styles.inline}>
                   <View style={[styles.moneyWrap, { backgroundColor: c.field, flex: 1 }]}>
@@ -494,7 +542,7 @@ export default function InvoiceScreen() {
               </View>
             </Block>
 
-            <Block title="Extras (optional)" icon={{ ios: 'note.text', md: 'notes' }}>
+            <Block title="Extras (optional)" icon={{ ios: 'note.text', md: 'notes' }} locked={locked}>
               <TextField
                 label="Reference or order number"
                 value={inv.reference}
@@ -560,7 +608,7 @@ export default function InvoiceScreen() {
   );
 }
 
-function Block({ title, icon, children }: { title: string; icon: IconPair; children: ReactNode }) {
+function Block({ title, icon, locked, children }: { title: string; icon: IconPair; locked?: boolean; children: ReactNode }) {
   const c = useTheme();
   return (
     <View style={[styles.block, { backgroundColor: c.card, borderColor: c.border }]}>
@@ -569,8 +617,15 @@ function Block({ title, icon, children }: { title: string; icon: IconPair; child
           <Icon {...icon} size={20} color={c.primary} />
         </View>
         <Text style={[styles.blockTitle, { color: c.text }]}>{title}</Text>
+        {locked && <Icon ios="lock.fill" md="lock" size={16} color={c.textSecondary} style={{ marginLeft: 'auto' }} />}
       </View>
-      <View style={formStyles.group}>{children}</View>
+      {/* Locked: shown as it is, but nothing can be tapped or typed into. */}
+      <View
+        style={[formStyles.group, locked && { opacity: 0.7 }]}
+        pointerEvents={locked ? 'none' : 'auto'}
+>
+        {children}
+      </View>
     </View>
   );
 }
@@ -600,6 +655,9 @@ const styles = StyleSheet.create({
   band: { paddingTop: Spacing.xs, paddingBottom: Spacing.xl, borderBottomLeftRadius: 26, borderBottomRightRadius: 26 },
   bandRow: { flexDirection: 'row', alignItems: 'flex-end', gap: Spacing.md },
   total: { fontSize: 38, fontWeight: '800', letterSpacing: -0.5, fontVariant: ['tabular-nums'] },
+  lockBar: { flexDirection: 'row', alignItems: 'center', gap: Spacing.md, borderRadius: Radius.lg, borderWidth: 1.5, padding: Spacing.md },
+  lockText: { flex: 1, fontSize: 14.5, lineHeight: 20 },
+  lockButton: { borderRadius: Radius.pill, paddingHorizontal: Spacing.lg, paddingVertical: 8 },
   statePill: { borderRadius: 999, paddingHorizontal: 12, paddingVertical: 5, marginBottom: 4 },
   list: { gap: Spacing.sm, marginTop: Spacing.lg },
   link: { flexDirection: 'row', alignItems: 'center', gap: Spacing.md, borderRadius: Radius.lg, borderWidth: StyleSheet.hairlineWidth, padding: Spacing.md },
