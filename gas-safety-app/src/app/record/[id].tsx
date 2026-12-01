@@ -198,7 +198,7 @@ export default function RecordScreen() {
   const invoice = store.invoices.find((i) => i.recordId === r.id);
   const makeInvoice = () => {
     const invoiceId = store.invoiceRecord(r.id);
-    if (invoiceId) router.push({ pathname: '/invoice/[id]', params: { id: invoiceId } });
+    if (invoiceId) router.push({ pathname: '/invoice/[id]', params: { id: invoiceId, new: '1' } });
   };
 
   const todo = sections.length - doneCount;

@@ -51,7 +51,8 @@ type Customer = Pick<Invoice, 'customerName' | 'customerAddress' | 'customerEmai
 export default function InvoiceScreen() {
   const c = useTheme();
   const insets = useSafeAreaInsets();
-  const { id } = useLocalSearchParams<{ id: string }>();
+  // `new` is set when the invoice has just been created, so it opens ready to fill in.
+  const { id, new: justCreated } = useLocalSearchParams<{ id: string; new?: string }>();
   const store = useStore();
   const invoice = store.getInvoice(id);
   const [sharing, setSharing] = useState(false);
@@ -211,7 +212,7 @@ export default function InvoiceScreen() {
     if (s === 'draft') {
       const ok = await confirm(
         'Mark as not sent?',
-        'The invoice goes back to a draft and can be changed freely. Only do this if it was never sent to the customer.',
+        'The invoice goes back to a draft. Only do this if it was never sent to the customer.',
         'Not sent',
       );
       if (!ok) return;
@@ -251,13 +252,17 @@ export default function InvoiceScreen() {
     });
   };
 
-  const locked = inv.status !== 'draft' && !snapshot;
+  // Every saved invoice opens locked, so nothing changes by accident. A brand-new draft opens ready to fill in.
+  const fillingIn = justCreated === '1' && inv.status === 'draft';
+  const locked = !fillingIn && !snapshot;
   const unlock = async () => {
     const ok = await confirm(
       'Edit this invoice?',
       inv.status === 'paid'
-        ? 'It has been marked as paid. Only change it to correct a mistake, and send the customer the new copy.'
-        : 'It has already been sent. If you change it, send the customer the new copy.',
+        ? 'It has been marked as paid. Only change it to correct a mistake, then tap Save and send the customer the new copy.'
+        : inv.status === 'sent'
+          ? 'It has already been sent. Make your changes, tap Save, then send the customer the new copy.'
+          : 'Make your changes, then tap Save.',
       'Edit',
     );
     if (ok) setSnapshot(inv);
@@ -334,7 +339,7 @@ export default function InvoiceScreen() {
           </View>
 
           <View style={[styles.inner, styles.list]}>
-            {inv.status !== 'draft' && (
+            {!fillingIn && (
               <View style={[styles.lockBar, { backgroundColor: locked ? c.card : c.lowSoft, borderColor: locked ? c.border : c.low }]}>
                 <Icon
                   ios={locked ? 'lock.fill' : 'pencil'}
@@ -344,7 +349,9 @@ export default function InvoiceScreen() {
                 />
                 <Text style={[styles.lockText, { color: c.text }]}>
                   {locked
-                    ? `${inv.status === 'paid' ? 'Paid' : 'Sent'}, so it's locked. You can still mark it paid or send it again.`
+                    ? inv.status === 'draft'
+                      ? 'Locked so it can’t be changed by accident. Tap Edit to make changes.'
+                      : `${inv.status === 'paid' ? 'Paid' : 'Sent'}, so it's locked. You can still mark it paid or send it again.`
                     : dirty
                       ? 'Editing. Tap Save to keep your changes, or Cancel to undo them.'
                       : 'Editing. Make your changes, then tap Save.'}
