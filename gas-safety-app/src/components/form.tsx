@@ -13,7 +13,9 @@ import { Radius, Spacing, useTheme } from '@/constants/theme';
 import { formatUkDate, parseUkDate, todayIso } from '@/lib/records';
 import type { Address } from '@/lib/types';
 
+import { CalendarSheet } from './calendar';
 import { Choice } from './controls';
+import { Icon } from './icon';
 
 export function Field({
   label,
@@ -121,6 +123,7 @@ export function DateField({
 }) {
   const c = useTheme();
   const [draft, setDraft] = useState<string | null>(null);
+  const [calendarOpen, setCalendarOpen] = useState(false);
   const shown = draft ?? formatUkDate(value);
   const invalid = draft !== null && draft.trim() !== '' && !parseUkDate(draft);
 
@@ -152,6 +155,13 @@ export function DateField({
           onBlur={() => draft !== null && commit(draft)}
           style={{ flex: 1, minWidth: 0 }}
         />
+        <Pressable
+          accessibilityRole="button"
+          accessibilityLabel={`Choose ${label.toLowerCase()} on a calendar`}
+          onPress={() => setCalendarOpen(true)}
+          style={({ pressed }) => [styles.calendarButton, { backgroundColor: c.primarySoft, opacity: pressed ? 0.6 : 1 }]}>
+          <Icon ios="calendar" md="calendar_month" size={22} color={c.primary} />
+        </Pressable>
         {todayButton && (
           <Pressable
             accessibilityRole="button"
@@ -164,6 +174,25 @@ export function DateField({
           </Pressable>
         )}
       </View>
+      {calendarOpen && (
+        <CalendarSheet
+          title={label}
+          value={value}
+          onPick={(iso) => {
+            setDraft(null);
+            onChange(iso);
+          }}
+          onClear={
+            allowEmpty
+              ? () => {
+                  setDraft(null);
+                  onChange('');
+                }
+              : undefined
+          }
+          onClose={() => setCalendarOpen(false)}
+        />
+      )}
     </Field>
   );
 }
@@ -322,6 +351,13 @@ const styles = StyleSheet.create({
   },
   numberInput: { flex: 1, minWidth: 0, fontSize: 18, fontWeight: '600', paddingVertical: Spacing.sm },
   unit: { fontSize: 15, marginLeft: Spacing.xs },
+  calendarButton: {
+    width: 46,
+    minHeight: 46,
+    borderRadius: Radius.sm,
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
   todayButton: {
     minHeight: 46,
     borderRadius: Radius.sm,
