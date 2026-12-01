@@ -1,4 +1,4 @@
-import { router, Stack, useLocalSearchParams } from 'expo-router';
+import { router, Stack, useLocalSearchParams, usePreventRemove } from 'expo-router';
 import { useMemo, useState, type ReactNode } from 'react';
 import { Pressable, ScrollView, StyleSheet, Text, TextInput, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
@@ -30,7 +30,7 @@ import { daysBetween, emptyAddress, formatAddress, formatLongDate, isIsoDate } f
 import { shareRecordPdf } from '@/lib/share-record';
 import { useStore } from '@/lib/store';
 import type { Address, Invoice, InvoiceItem } from '@/lib/types';
-import { confirm, notify, success, tap } from '@/lib/ui';
+import { choose, confirm, notify, success, tap } from '@/lib/ui';
 
 type IconPair = { ios: Parameters<typeof Icon>[0]['ios']; md: Parameters<typeof Icon>[0]['md'] };
 
@@ -40,6 +40,11 @@ const cleanNumber = (t: string) => {
   const [whole, ...rest] = s.split('.');
   return rest.length ? `${whole}.${rest.join('')}` : whole;
 };
+
+/** The parts of an invoice that editing changes (not its sent/paid status or save time), for spotting unsaved changes. */
+function editableFields(i: Invoice): string {
+  return JSON.stringify({ ...i, status: '', sentAt: 0, paidAt: 0, updatedAt: 0 });
+}
 
 type Customer = Pick<Invoice, 'customerName' | 'customerAddress' | 'customerEmail' | 'customerPhone'>;
 
@@ -51,7 +56,35 @@ export default function InvoiceScreen() {
   const invoice = store.getInvoice(id);
   const [sharing, setSharing] = useState(false);
   // Sent and paid invoices are locked until Edit is tapped and confirmed, so they can't be changed by accident.
-  const [unlocked, setUnlocked] = useState(false);
+  // While editing, `snapshot` holds the invoice as it was, so the changes can be saved or undone.
+  const [snapshot, setSnapshot] = useState<Invoice | null>(null);
+  const dirty = !!invoice && !!snapshot && editableFields(invoice) !== editableFields(snapshot);
+
+  /** Puts the details back as they were when Edit was tapped. The status (sent, paid) is kept. */
+  const restore = () => {
+    if (!snapshot) return;
+    const before = snapshot;
+    store.updateInvoice(id, (cur) => ({ ...before, status: cur.status, sentAt: cur.sentAt, paidAt: cur.paidAt }));
+  };
+
+  // Leaving with unsaved changes asks whether to keep them.
+  const allowLeave = usePreventRemove(dirty, ({ repeat }) => {
+    choose(
+      'Save your changes?',
+      'You’ve changed this invoice. Save the changes, or discard them and keep it as it was.',
+      [
+        { key: 'save', label: 'Save changes', style: 'primary' },
+        { key: 'discard', label: 'Discard changes', style: 'danger' },
+        { key: 'stay', label: 'Keep editing' },
+      ],
+      'stay',
+    ).then((answer) => {
+      if (answer === 'stay') return;
+      if (answer === 'discard') restore();
+      setSnapshot(null);
+      repeat();
+    });
+  });
   const [showJob, setShowJob] = useState(() => !!invoice && !!formatAddress(invoice.jobAddress));
 
   // People you've invoiced or done gas safety records for, newest first.
@@ -166,6 +199,8 @@ export default function InvoiceScreen() {
       );
       if (!ok) return;
     }
+    // Sending an invoice you're editing keeps the changes.
+    setSnapshot(null);
     success();
     await share(true);
   };
@@ -180,6 +215,7 @@ export default function InvoiceScreen() {
         'Not sent',
       );
       if (!ok) return;
+      setSnapshot(null);
     }
     patch({
       status: s,
@@ -198,6 +234,8 @@ export default function InvoiceScreen() {
       true,
     );
     if (!ok) return;
+    setSnapshot(null);
+    allowLeave();
     store.deleteInvoice(inv.id);
     router.back();
   };
@@ -213,7 +251,7 @@ export default function InvoiceScreen() {
     });
   };
 
-  const locked = inv.status !== 'draft' && !unlocked;
+  const locked = inv.status !== 'draft' && !snapshot;
   const unlock = async () => {
     const ok = await confirm(
       'Edit this invoice?',
@@ -222,7 +260,19 @@ export default function InvoiceScreen() {
         : 'It has already been sent. If you change it, send the customer the new copy.',
       'Edit',
     );
-    if (ok) setUnlocked(true);
+    if (ok) setSnapshot(inv);
+  };
+  const saveEdits = () => {
+    if (dirty) success();
+    setSnapshot(null);
+  };
+  const cancelEdits = async () => {
+    if (dirty) {
+      const ok = await confirm('Discard your changes?', 'The invoice goes back to how it was before you tapped Edit.', 'Discard', true);
+      if (!ok) return;
+      restore();
+    }
+    setSnapshot(null);
   };
 
   const ctaLabel = sharing
@@ -295,16 +345,39 @@ export default function InvoiceScreen() {
                 <Text style={[styles.lockText, { color: c.text }]}>
                   {locked
                     ? `${inv.status === 'paid' ? 'Paid' : 'Sent'}, so it's locked. You can still mark it paid or send it again.`
-                    : 'Editing. Changes save as you type. Send the customer the new copy when you’ve finished.'}
+                    : dirty
+                      ? 'Editing. Tap Save to keep your changes, or Cancel to undo them.'
+                      : 'Editing. Make your changes, then tap Save.'}
                 </Text>
-                <Pressable
-                  accessibilityRole="button"
-                  accessibilityLabel={locked ? 'Edit invoice' : 'Finish editing'}
-                  hitSlop={8}
-                  onPress={locked ? unlock : () => setUnlocked(false)}
-                  style={({ pressed }) => [styles.lockButton, { backgroundColor: c.primarySoft, opacity: pressed ? 0.6 : 1 }]}>
-                  <Text style={{ color: c.primary, fontWeight: '800', fontSize: 15 }}>{locked ? 'Edit' : 'Done'}</Text>
-                </Pressable>
+                {locked ? (
+                  <Pressable
+                    accessibilityRole="button"
+                    accessibilityLabel="Edit invoice"
+                    hitSlop={8}
+                    onPress={unlock}
+                    style={({ pressed }) => [styles.lockButton, { backgroundColor: c.primarySoft, opacity: pressed ? 0.6 : 1 }]}>
+                    <Text style={{ color: c.primary, fontWeight: '800', fontSize: 15 }}>Edit</Text>
+                  </Pressable>
+                ) : (
+                  <View style={styles.editButtons}>
+                    <Pressable
+                      accessibilityRole="button"
+                      accessibilityLabel="Cancel changes"
+                      hitSlop={6}
+                      onPress={cancelEdits}
+                      style={({ pressed }) => [styles.lockButton, { backgroundColor: c.card, opacity: pressed ? 0.6 : 1 }]}>
+                      <Text style={{ color: c.text, fontWeight: '700', fontSize: 15 }}>Cancel</Text>
+                    </Pressable>
+                    <Pressable
+                      accessibilityRole="button"
+                      accessibilityLabel="Save changes"
+                      hitSlop={6}
+                      onPress={saveEdits}
+                      style={({ pressed }) => [styles.lockButton, { backgroundColor: c.primary, opacity: pressed ? 0.6 : 1 }]}>
+                      <Text style={{ color: c.primaryText, fontWeight: '800', fontSize: 15 }}>Save</Text>
+                    </Pressable>
+                  </View>
+                )}
               </View>
             )}
             {record && (
@@ -657,6 +730,7 @@ const styles = StyleSheet.create({
   total: { fontSize: 38, fontWeight: '800', letterSpacing: -0.5, fontVariant: ['tabular-nums'] },
   lockBar: { flexDirection: 'row', alignItems: 'center', gap: Spacing.md, borderRadius: Radius.lg, borderWidth: 1.5, padding: Spacing.md },
   lockText: { flex: 1, fontSize: 14.5, lineHeight: 20 },
+  editButtons: { gap: Spacing.sm },
   lockButton: { borderRadius: Radius.pill, paddingHorizontal: Spacing.lg, paddingVertical: 8 },
   statePill: { borderRadius: 999, paddingHorizontal: 12, paddingVertical: 5, marginBottom: 4 },
   list: { gap: Spacing.sm, marginTop: Spacing.lg },

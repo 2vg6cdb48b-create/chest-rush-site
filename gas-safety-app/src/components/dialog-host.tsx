@@ -37,6 +37,21 @@ export function DialogHost() {
               </Text>
             </ScrollView>
           )}
+          {current.choices ? (
+            <View style={styles.choices}>
+              {current.choices.map((ch) => (
+                <Button
+                  key={ch.key}
+                  label={ch.label}
+                  variant={ch.style ?? 'secondary'}
+                  onPress={() => {
+                    current.resolveChoice?.(ch.key);
+                    setQueue((q) => q.slice(1));
+                  }}
+                />
+              ))}
+            </View>
+          ) : (
           <View style={styles.buttons}>
             {current.ask && (
               <Button label="Cancel" variant="secondary" onPress={() => close(false)} style={styles.button} />
@@ -48,6 +63,7 @@ export function DialogHost() {
               style={styles.button}
             />
           </View>
+          )}
         </View>
       </View>
     </Modal>
@@ -73,6 +89,7 @@ const styles = StyleSheet.create({
   title: { fontSize: 19, fontWeight: '700' },
   messageScroll: { maxHeight: 320 },
   message: { fontSize: 16, lineHeight: 22 },
+  choices: { gap: Spacing.sm, marginTop: Spacing.sm },
   buttons: { flexDirection: 'row', gap: Spacing.sm, marginTop: Spacing.sm },
   button: { flex: 1 },
 });

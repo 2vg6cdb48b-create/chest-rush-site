@@ -9,7 +9,12 @@ export type DialogRequest = {
   /** When false there is only an OK button. */
   ask: boolean;
   resolve: (ok: boolean) => void;
+  /** Several labelled choices instead of Cancel / OK (see choose()). */
+  choices?: Choice[];
+  resolveChoice?: (key: string) => void;
 };
+
+export type Choice = { key: string; label: string; style?: 'primary' | 'secondary' | 'danger' };
 
 // In a browser, system dialogs can be blocked (for example in an embedded preview),
 // so web dialogs are drawn by <DialogHost /> inside the app instead.
@@ -40,6 +45,31 @@ export function confirm(title: string, message: string, confirmLabel = 'OK', des
         },
       ],
       { cancelable: true, onDismiss: () => resolve(false) },
+    );
+  });
+}
+
+/**
+ * Asks a question with several answers and resolves with the key of the one chosen.
+ * Closing the dialog any other way resolves with `cancelKey`.
+ */
+export function choose(title: string, message: string, choices: Choice[], cancelKey: string): Promise<string> {
+  if (Platform.OS === 'web') {
+    return new Promise<string>((resolve) => {
+      if (!showDialog) return resolve(cancelKey);
+      showDialog({ title, message, ask: true, resolve: () => resolve(cancelKey), choices, resolveChoice: resolve });
+    });
+  }
+  return new Promise<string>((resolve) => {
+    Alert.alert(
+      title,
+      message,
+      choices.map((c) => ({
+        text: c.label,
+        style: c.key === cancelKey ? 'cancel' : c.style === 'danger' ? 'destructive' : 'default',
+        onPress: () => resolve(c.key),
+      })),
+      { cancelable: true, onDismiss: () => resolve(cancelKey) },
     );
   });
 }
