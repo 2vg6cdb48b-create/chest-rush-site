@@ -71,7 +71,7 @@ export default function InvoicesScreen() {
   );
 
   const open = (id: string) => router.push({ pathname: '/invoice/[id]', params: { id } });
-  const create = () => open(createInvoice());
+  const create = () => router.push({ pathname: '/invoice/[id]', params: { id: createInvoice(), new: '1' } });
   const top = Platform.OS === 'web' ? 0 : insets.top;
   const monthName = new Date(`${today}T12:00:00`).toLocaleDateString('en-GB', { month: 'short' });
   const toggle = (f: Filter) => setFilter(filter === f ? 'all' : f);
