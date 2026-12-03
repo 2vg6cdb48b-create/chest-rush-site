@@ -52,7 +52,7 @@ export async function syncReminders(items: DueItem[], enabled: boolean) {
   plans.sort((a, b) => a.at.getTime() - b.at.getTime());
   for (const { at, item, daysBefore } of plans.slice(0, MAX_SCHEDULED)) {
     const r = item.record;
-    const who = r.landlordName.trim() || 'the landlord';
+    const who = r.landlordName.trim() || (r.customerType === 'homeowner' ? 'the homeowner' : 'the landlord');
     await Notifications.scheduleNotificationAsync({
       content: {
         title: `Gas safety check due in ${daysBefore} days`,

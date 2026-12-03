@@ -53,6 +53,8 @@ export type Appliance = {
   remedialAction: string;
 };
 
+export type CustomerType = 'landlord' | 'agent' | 'homeowner';
+
 export type Address = {
   line1: string;
   line2: string;
@@ -72,6 +74,9 @@ export type GasRecord = {
   previousDueDate: string;
   property: Address;
   tenantName: string;
+  /** Who the record is for. A homeowner's own home is not a landlord check. */
+  customerType: CustomerType;
+  /** Kept in step with customerType ('agent'), for older code and backups. */
   landlordIsAgent: boolean;
   landlordName: string;
   landlordAddress: Address;

@@ -17,6 +17,8 @@ export function reminderEmail(r: GasRecord, engineer: Engineer) {
     .filter(Boolean)
     .join('\n');
   const overdue = r.nextDueDate < todayIso();
+  const homeowner = r.customerType === 'homeowner';
+  const check = homeowner ? 'annual gas safety check' : 'annual landlord gas safety check';
   const due = formatLongDate(r.nextDueDate);
   return {
     to: r.landlordEmail.trim() ? [r.landlordEmail.trim()] : [],
@@ -26,13 +28,15 @@ export function reminderEmail(r: GasRecord, engineer: Engineer) {
       first ? `Hi ${first},` : 'Hello,',
       '',
       overdue
-        ? `The annual landlord gas safety check for ${where} was due by ${due}, so it is now overdue.`
-        : `The annual landlord gas safety check for ${where} is due by ${due}.`,
+        ? `The ${check} for ${where} was due by ${due}, so it is now overdue.`
+        : `The ${check} for ${where} is due by ${due}.`,
       `The current record (${r.number}) was done on ${formatLongDate(r.checkDate)}.`,
       '',
       overdue
         ? 'Please let me know as soon as possible when I can get in, and I’ll book it in.'
-        : 'Please let me know a day and time that suits you and the tenant, and I’ll book it in.',
+        : homeowner
+          ? 'Please let me know a day and time that suits you, and I’ll book it in.'
+          : 'Please let me know a day and time that suits you and the tenant, and I’ll book it in.',
       '',
       'Thanks,',
       signOff,
