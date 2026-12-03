@@ -40,7 +40,7 @@ header{background:var(--plate);color:var(--on);padding:max(18px,calc(env(safe-ar
 .sbox:focus-within{box-shadow:0 0 0 3px var(--flame)}
 .clear{width:40px;height:40px;border-radius:20px;border:0;background:#E6E8E3;display:grid;place-items:center;cursor:pointer}
 .chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
-.chip{height:40px;padding:0 16px;border-radius:20px;border:1px solid #3A3F39;background:transparent;color:var(--on);font-weight:500;font-size:14px;cursor:pointer}
+.chip{height:40px;padding:0 14px;border-radius:20px;border:1px solid #3A3F39;background:transparent;color:var(--on);font-weight:500;font-size:14px;cursor:pointer}
 .chip[aria-pressed=true]{background:var(--flame);border-color:var(--flame);color:#121417;font-weight:600}
 .pop{position:absolute;left:max(4vw,16px);right:max(4vw,16px);max-width:720px;margin:8px auto 0;background:var(--card);color:var(--ink);border-radius:16px;box-shadow:0 18px 40px rgba(0,0,0,.28);overflow:hidden;z-index:20}
 .pophead{display:flex;justify-content:space-between;padding:12px 16px 6px;font-size:12px;font-weight:600;color:var(--sub)}
@@ -137,7 +137,7 @@ ul.plain li{margin:4px 0}
       <button class="chip" data-f="make" aria-pressed="false">Make</button>
       <button class="chip" data-f="model" aria-pressed="false">Model</button>
       <button class="chip" data-f="gc" aria-pressed="false">GC no.</button>
-      <button class="chip" data-f="fault" aria-pressed="false">Fault code</button>
+      <button class="chip" data-f="fault" aria-pressed="false">Fault</button>
     </div>
   </div>
   <div class="pop" id="pop" role="listbox" hidden></div>
@@ -146,7 +146,7 @@ ul.plain li{margin:4px 0}
 <nav class="tabs" aria-label="Sections">
   <a href="#home" data-tab="home"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>Search</a>
   <a href="#saved" data-tab="saved"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M6 3h12v18l-6-4-6 4z"/></svg>My manuals</a>
-  <a href="#add" data-tab="add"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>Add boiler</a>
+  <a href="#add" data-tab="add"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>Add</a>
 </nav>
 <input type="file" id="file" accept="application/pdf,.pdf" hidden>
 
@@ -273,7 +273,7 @@ function srcLine(f, ref, extra) {
 function limitsHtml(b, f) {
   const L = f && f.L;
   if (!L || !L.rows || !L.rows.length) {
-    if (b.custom) return '';
+    if (b.custom || b.t === 'Gas fire') return '';
     return `<div class="sec"><div class="sech"><h2>Analyser limits</h2></div><div class="card"><div class="missing">Not added for this model yet. Check the combustion section of the manual.</div></div></div>`;
   }
   const main = L.rows.filter(r => r[3] !== 'commissioning'), comm = L.rows.filter(r => r[3] === 'commissioning');
@@ -316,6 +316,21 @@ function gasHtml(b, f) {
   h += `<table><tbody><tr><td>Inlet pressure</td>${cell(G.inlet)}</tr></tbody></table>`;
   if ((G.rates || []).length) h += `<div class="subh">Gas rate</div><table><thead><tr><th>Model</th><th>Max rate</th><th>Min rate</th></tr></thead><tbody>${G.rates.map(r => `<tr><td>${esc(r[0] || '—')}</td>${cell(r[1])}${cell(r[2])}</tr>`).join('')}</tbody></table>`;
   return h + srcLine(f, G.ref, '') + `</div></div>`;
+}
+function ownHtml(b, m) {
+  if (!b.custom || !canSave()) return '';
+  const done = checks(b.id), steps = m.check || [], parts = m.parts || [];
+  const svc = (m.pages || []).find(p => /servic/i.test(p.label));
+  let h = `<div class="sec" id="service"><div class="sech"><h2>Servicing</h2><span class="note">Your own list</span></div><div class="card">`;
+  if (svc && (m.manuals || []).length) h += `<button class="doc main" data-openman="0" data-page="${esc(svc.page)}" style="width:100%;border:0;text-align:left;cursor:pointer;font:inherit"><span class="pdf">PDF</span><span class="grow"><b>How to service</b><br><span style="font-size:13px">Opens your saved manual at page ${esc(svc.page)}</span></span></button>`;
+  else h += `<div class="missing">For a How to service button, add the manual from your phone and a page shortcut called “Servicing”.</div>`;
+  h += `<div class="subh"><span>Service checklist${steps.length ? ' · ' + done.filter(i => i < steps.length).length + '/' + steps.length : ''}</span>${done.length ? '<button class="btn sm" data-chkreset="1">New visit</button>' : ''}</div>`;
+  h += steps.map((x, i) => `<div style="display:flex;align-items:center"><label class="tick grow${done.includes(i) ? ' done' : ''}"><input type="checkbox" data-chk="${i}"${done.includes(i) ? ' checked' : ''}><span>${esc(x)}</span></label><button class="btn sm" aria-label="Remove step" data-delstep="${i}" style="margin-right:12px">✕</button></div>`).join('');
+  h += `<form class="inline" id="stepform" style="padding-top:12px"><input id="steptext" placeholder="Add a step, e.g. Check flame picture" aria-label="Checklist step" required style="flex:1 1 200px"><button class="btn" type="submit">Add</button></form>`;
+  h += `<div class="subh">Spare parts</div>`;
+  if (parts.length) h += `<table><tbody>${parts.map((p, i) => `<tr><td>${esc(p[0])}</td><td class="gc">${esc(p[1])}</td><td style="width:1%"><button class="btn sm" aria-label="Remove part" data-delpart="${i}">✕</button></td></tr>`).join('')}</tbody></table>`;
+  h += `<form class="inline" id="partform" style="padding-top:12px"><input id="partname" placeholder="Part, e.g. Glass seal" aria-label="Part name" required style="flex:2 1 150px"><input id="partno" placeholder="Part no." aria-label="Part number" required style="flex:1 1 100px"><button class="btn" type="submit">Add</button></form>`;
+  return h + `<div class="src">Saved on this phone only. Take steps and part numbers from the appliance’s manual.</div></div></div>`;
 }
 function checks(id) { return store.get('mf_chk_' + id, []); }
 function serviceHtml(b, f) {
@@ -460,16 +475,17 @@ function home(makeId) {
   const all = allBoilers();
   let h = '';
   if (makeId) {
-    const list = makeId === 'other' ? all.filter(b => b.custom) : all.filter(b => b.b === makeId);
-    const name = makeId === 'other' ? 'Your added boilers' : BR[makeId].name;
-    h += `<div class="sec"><div class="sech"><h2>${esc(name)}</h2><a href="#home" class="note">All makes</a></div><div class="card">${list.map(b => rowFor(b)).join('') || '<div class="empty">Nothing here yet.</div>'}</div>`;
+    const list = makeId === 'other' ? all.filter(b => b.custom && b.t !== 'Gas fire') : makeId === 'fires' ? all.filter(b => b.t === 'Gas fire') : all.filter(b => b.b === makeId);
+    if (!BR[makeId] && makeId !== 'other' && makeId !== 'fires') { home(); return; }
+    const name = makeId === 'other' ? 'Your added boilers' : makeId === 'fires' ? 'Gas fires' : BR[makeId].name;
+    h += `<div class="sec"><div class="sech"><h2>${esc(name)}</h2><a href="#home" class="note">All makes</a></div><div class="card">${list.map(b => rowFor(b, b.t === 'Gas fire' ? b.make + (b.v.length && b.v[0][1] ? ' · GC ' + b.v[0][1] : '') : undefined)).join('') || `<div class="empty">${makeId === 'fires' ? 'No gas fires yet. Use <a href="#add">Add</a> and pick “Gas fire”, with the GC number from its data badge.' : 'Nothing here yet.'}</div>`}</div>`;
     if (BR[makeId]) h += `<p class="note">Model not listed? <a href="${esc(google('site:' + BR[makeId].domain + ' installation manual pdf'))}" target="_blank" rel="noopener">Search ${esc(name)}’s website for manuals</a>.</p>`;
     h += `</div>`;
     view.innerHTML = h; return;
   }
   h += `<div class="sec"><div class="sech"><h2>Recent</h2></div><div class="card">${recent.length ? recent.map(b => rowFor(b)).join('') : '<div class="empty">Boilers you open will show here.</div>'}</div></div>`;
   const counts = id => all.filter(b => b.b === id).length;
-  h += `<div class="sec"><div class="sech"><h2>Browse by make</h2></div><div class="grid">${DATA.brands.map(b => `<button class="tile" data-make="${b.id}">${esc(b.name)}<small>${counts(b.id)} ranges</small></button>`).join('')}${Object.keys(custom).length ? `<button class="tile" data-make="other">Yours<small>${Object.keys(custom).length} added</small></button>` : ''}</div></div>`;
+  h += `<div class="sec"><div class="sech"><h2>Browse by make</h2></div><div class="grid">${DATA.brands.map(b => `<button class="tile" data-make="${b.id}">${esc(b.name)}<small>${counts(b.id)} ranges</small></button>`).join('')}${(n => n ? `<button class="tile" data-make="other">Yours<small>${n} added</small></button>` : '')(all.filter(b => b.custom && b.t !== 'Gas fire').length)}<button class="tile" data-make="fires">Gas fires<small>${all.filter(b => b.t === 'Gas fire').length || 'Add yours'}</small></button></div></div>`;
   const nGc = DATA.boilers.reduce((n, b) => n + b.v.length, 0);
   h += `<p class="note">${DATA.boilers.length} boiler ranges and ${nGc} GC numbers, each GC number taken from a manufacturer’s manual or website (the source link is on every boiler page). Always check the data badge on the boiler itself.</p>`;
   view.innerHTML = h;
@@ -500,7 +516,7 @@ function boilerPage(id) {
 
   // figures from the manual
   const f = FIG[id];
-  h += limitsHtml(b, f) + gasHtml(b, f) + serviceHtml(b, f) + partsHtml(b, f) + faultsHtml(b, f);
+  h += limitsHtml(b, f) + gasHtml(b, f) + serviceHtml(b, f) + partsHtml(b, f) + faultsHtml(b, f) + ownHtml(b, m);
 
   // page shortcuts
   h += `<div class="sec"><div class="sech"><h2>Page shortcuts</h2></div><div class="card"><div class="pages">${(m.pages || []).map((p, i) => `<span class="pg">${esc(p.label)} <b>p.${esc(p.page)}</b>${canSave() ? `<button aria-label="Remove ${esc(p.label)}" data-delpg="${i}">✕</button>` : ''}</span>`).join('') || '<span class="note">Note where the useful bits are, like wiring diagrams or fault codes. Phones usually open PDFs at page 1, so this tells you where to scroll.</span>'}</div>
@@ -521,7 +537,7 @@ function boilerPage(id) {
   if (brand) h += `<a class="doc" href="${esc(google('site:' + brand.domain + ' "' + b.r.split(/[(/]/)[0].trim() + '" installation manual'))}" target="_blank" rel="noopener"><span class="pdf">WEB</span><span class="grow"><b>Search ${esc(brand.name)}’s website</b><br><span class="rs">${esc(b.r)}</span></span></a>`;
   if (gc1) h += `<a class="doc" href="${esc(google('"' + gc1[1] + '" installation manual pdf'))}" target="_blank" rel="noopener"><span class="pdf">GC</span><span class="grow"><b>Search the web for GC ${esc(gc1[1])}</b></span></a>`;
   h += `<a class="doc" href="${esc(google(b.make + ' ' + b.r + ' installation servicing manual pdf'))}" target="_blank" rel="noopener"><span class="pdf">WEB</span><span class="grow"><b>Search the whole web</b></span></a></div></div>`;
-  if (b.custom && canSave()) h += `<button class="btn warn" id="delboiler">${m._confirmB ? 'Tap again to delete this boiler' : 'Delete this boiler'}</button>`;
+  if (b.custom && canSave()) h += `<button class="btn warn" id="delboiler">${m._confirmB ? 'Tap again to delete' : 'Delete ' + (b.t === 'Gas fire' ? 'this gas fire' : 'this boiler')}</button>`;
   view.innerHTML = h;
 }
 
@@ -537,10 +553,10 @@ function savedPage() {
 
 function addPage() {
   if (!canSave()) { view.innerHTML = `<div class="empty">${esc(saveNote())}</div>`; return; }
-  view.innerHTML = `<div class="sec"><div class="sech"><h2>Add a boiler</h2></div><p class="note">For boilers that aren’t in the list. It’s saved on this phone, appears in search, and you can add manuals and page shortcuts to it.</p><div class="card"><form class="form" id="addform">
-  <label>Make<input id="amake" list="makes" required placeholder="e.g. Intergas"><datalist id="makes">${DATA.brands.map(b => `<option>${esc(b.name)}</option>`).join('')}<option>Alpha</option><option>Vokera</option><option>Intergas</option><option>Potterton</option><option>Main</option><option>Ariston</option></datalist></label>
-  <label>Model<input id="amodel" required placeholder="e.g. Xclusive 30"></label>
-  <label>Type<select id="atype"><option>Combi</option><option>System</option><option>Regular</option><option>Other</option></select></label>
+  view.innerHTML = `<div class="sec"><div class="sech"><h2>Add a boiler or gas fire</h2></div><p class="note">For appliances that aren’t in the list, including gas fires. It’s saved on this phone, appears in search (by GC number too), and you can add its manual, page shortcuts, a service checklist and part numbers.</p><div class="card"><form class="form" id="addform">
+  <label>Make<input id="amake" list="makes" required placeholder="e.g. Intergas"><datalist id="makes">${DATA.brands.map(b => `<option>${esc(b.name)}</option>`).join('')}<option>Alpha</option><option>Vokera</option><option>Intergas</option><option>Potterton</option><option>Main</option><option>Ariston</option><option>Valor</option><option>Gazco</option><option>Flavel</option><option>Crystal Fires</option></datalist></label>
+  <label>Model<input id="amodel" required placeholder="e.g. Xclusive 30 or Homeflame Dream"></label>
+  <label>Type<select id="atype"><option>Combi</option><option>System</option><option>Regular</option><option>Gas fire</option><option>Other</option></select></label>
   <label>GC number (from the data badge)<input id="agc" inputmode="numeric" placeholder="e.g. 47-291-50"></label>
   <button class="btn pri" type="submit">Save boiler</button><div class="msg" id="addmsg" role="status"></div></form></div></div>`;
 }
@@ -663,7 +679,7 @@ view.addEventListener('click', async e => {
     const f = await manualFile(id, +t.dataset.openman);
     if (!f) { const mm = document.getElementById('upmsg'); if (mm) mm.innerHTML = '<div class="msg">That file is missing from this phone. Add it again.</div>'; return; }
     const url = URL.createObjectURL(f.blob);
-    const a = document.createElement('a'); a.href = url; a.target = '_blank'; a.rel = 'noopener'; document.body.appendChild(a); a.click(); a.remove();
+    const a = document.createElement('a'); a.href = url + (t.dataset.page ? '#page=' + digits(t.dataset.page) : ''); a.target = '_blank'; a.rel = 'noopener'; document.body.appendChild(a); a.click(); a.remove();
     setTimeout(() => URL.revokeObjectURL(url), 60000); return;
   }
   if (t.dataset.shareman !== undefined && id) {
@@ -678,6 +694,15 @@ view.addEventListener('click', async e => {
     const gone = m.manuals[i], list = m.manuals.filter((_, j) => j !== i);
     try { await save(id, { manuals: list }); if (gone?.id) await delFile(gone.id); } catch (err) {}
     updateStatus(); rerender(); return;
+  }
+  if (t.dataset.delstep !== undefined && id) {
+    const k = +t.dataset.delstep, list = (mine[id].check || []).filter((_, j) => j !== k);
+    store.set('mf_chk_' + id, checks(id).filter(x => x !== k).map(x => x > k ? x - 1 : x));
+    try { await save(id, { check: list }); } catch (err) {} rerender(); return;
+  }
+  if (t.dataset.delpart !== undefined && id) {
+    const list = (mine[id].parts || []).filter((_, j) => j !== +t.dataset.delpart);
+    try { await save(id, { parts: list }); } catch (err) {} rerender(); return;
   }
   if (t.dataset.delpg !== undefined && id) {
     const list = (mine[id].pages || []).filter((_, j) => j !== +t.dataset.delpg);
@@ -699,6 +724,14 @@ view.addEventListener('submit', async e => {
     if (!label || !page) return;
     const list = [...((mine[id] || {}).pages || []), { label: label.slice(0, 40), page }];
     try { await save(id, { pages: list }); } catch (err) {} rerender();
+  }
+  if (e.target.id === 'stepform' && id) {
+    const v = $('#steptext').value.trim(); if (!v) return;
+    try { await save(id, { check: [...((mine[id] || {}).check || []), v.slice(0, 120)] }); } catch (err) {} rerender(); return;
+  }
+  if (e.target.id === 'partform' && id) {
+    const n = $('#partname').value.trim(), no = $('#partno').value.trim(); if (!n || !no) return;
+    try { await save(id, { parts: [...((mine[id] || {}).parts || []), [n.slice(0, 60), no.slice(0, 30)]] }); } catch (err) {} rerender(); return;
   }
   if (e.target.id === 'addform') {
     const msg = $('#addmsg'), make = $('#amake').value.trim(), model = $('#amodel').value.trim(), gc = $('#agc').value.trim();
