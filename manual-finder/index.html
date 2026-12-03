@@ -110,6 +110,7 @@ ul.plain li{margin:4px 0}
 .tick input{width:24px;height:24px;flex:none;margin:0;accent-color:var(--flame)}
 .tick.done span{text-decoration:line-through;color:var(--sub)}
 .missing{padding:14px 16px;font-size:14px;color:var(--sub)}
+.more-notes summary{padding:4px 16px 12px;font-weight:600;font-size:14px;color:var(--flameText);cursor:pointer;min-height:36px}
 .fault{padding:12px 16px;border-top:1px solid var(--line)}
 .fault b{font:700 16px 'Space Grotesk',sans-serif;color:var(--flameText);margin-right:8px}
 .fault .fm{font-weight:600}
@@ -280,7 +281,9 @@ function limitsHtml(b, f) {
   const tr = (r, cls) => `<tr${cls ? ` class="${cls}"` : ''}><td>${esc(r[0])}${r[3] === 'service' ? '<span class="tag">Service limit</span>' : ''}</td>${cell(r[1])}${cell(r[2])}</tr>`;
   let h = `<div class="sec" id="limits"><div class="sech"><h2>Analyser limits</h2><span class="note">Natural gas</span></div><div class="card lim"><table><thead><tr><th>Check</th><th>Max rate</th><th>Min rate</th></tr></thead><tbody>${main.map(r => tr(r)).join('')}</tbody></table>`;
   if (comm.length) h += `<div class="subh">Commissioning limit, for reference</div><table><tbody>${comm.map(r => tr(r, 'comm')).join('')}</tbody></table>`;
-  if ((L.notes || []).length) h += `<ul class="plain">${L.notes.map(n => `<li>${esc(n)}</li>`).join('')}</ul>`;
+  const ns = L.notes || [], li = n => `<li>${esc(n)}</li>`;
+  if (ns.length) h += `<ul class="plain">${ns.slice(0, 2).map(li).join('')}</ul>`;
+  if (ns.length > 2) h += `<details class="more-notes"><summary>More from the manual (${ns.length - 2})</summary><ul class="plain">${ns.slice(2).map(li).join('')}</ul></details>`;
   h += srcLine(f, L.ref, 'If a reading is over the service limit, the boiler needs servicing. Check the manual if in doubt.');
   return h + `</div></div>`;
 }
