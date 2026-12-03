@@ -97,10 +97,12 @@ def main():
             if re.sub(r'\D', '', g[1]) not in have:
                 by_id[i]['v'].append([g[0], g[1]])
                 have.add(re.sub(r'\D', '', g[1]))
-        # give ranges without a manual link the one the figures came from
+        # give ranges without a manual link (or GC source) the manual the figures came from
         mu = (d.get('manual') or {}).get('url')
         if https(mu) and not by_id[i]['d']:
             by_id[i]['d'] = [['Installation & servicing', mu]]
+        if https(mu) and d.get('addGc') and not by_id[i]['s']:
+            by_id[i]['s'] = mu
         out = build_one(d, errors)
         if out:
             figs[i] = out
