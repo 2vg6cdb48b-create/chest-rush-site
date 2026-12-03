@@ -310,6 +310,13 @@ function faultsHtml(b, f) {
   if (!f || !f.F) return '';
   return `<div class="sec" id="faults"><div class="sech"><h2>Fault codes</h2><span class="note">${f.F.length} in the manual</span></div><div class="card"><div class="inline" style="padding-top:14px"><input id="fq" type="search" placeholder="Type a code, e.g. ${esc(f.F[0][0])}" aria-label="Find a fault code" value="${esc(faultQ)}" autocomplete="off" style="flex:1"></div><div id="flist">${faultList(f.F)}</div>${srcLine(f, f.FR, '')}</div></div>`;
 }
+function gasHtml(b, f) {
+  const G = f && f.G; if (!G) return '';
+  let h = `<div class="sec" id="gas"><div class="sech"><h2>Gas rate and inlet pressure</h2><span class="note">Natural gas</span></div><div class="card">`;
+  h += `<table><tbody><tr><td>Inlet pressure</td>${cell(G.inlet)}</tr></tbody></table>`;
+  if ((G.rates || []).length) h += `<div class="subh">Gas rate</div><table><thead><tr><th>Model</th><th>Max rate</th><th>Min rate</th></tr></thead><tbody>${G.rates.map(r => `<tr><td>${esc(r[0] || '—')}</td>${cell(r[1])}${cell(r[2])}</tr>`).join('')}</tbody></table>`;
+  return h + srcLine(f, G.ref, '') + `</div></div>`;
+}
 function checks(id) { return store.get('mf_chk_' + id, []); }
 function serviceHtml(b, f) {
   const S = f && f.S; if (!S) return '';
@@ -397,7 +404,15 @@ function renderPop() {
   const raw = q.value;
   clearBtn.hidden = !raw;
   results = search(raw);
-  if (!raw.trim()) { closePop(); return; }
+  if (!raw.trim()) {
+    const rec = store.get('mf_recent', []).map(byId).filter(Boolean).slice(0, 5);
+    if (document.activeElement !== q || !rec.length) { closePop(); return; }
+    results = rec.map(b => ({ b, hits: [], score: 0 }));
+    sel = Math.min(sel, results.length - 1);
+    pop.innerHTML = `<div class="pophead"><span>Recent boilers</span><span></span></div>` + results.map((r, i) => `<button class="row" role="option" id="opt${i}" aria-selected="${i === sel}" data-go="${esc(r.b.id)}"><span class="ava">${esc(r.b.ab)}</span><span class="grow"><span class="rt">${esc(r.b.make)} ${esc(r.b.r)}</span><br><span class="rs">${esc(r.b.t)}${FIG[r.b.id] && FIG[r.b.id].L ? ' · limits' : ''}${mine[r.b.id]?.note ? ' · your note' : ''}</span></span></button>`).join('');
+    pop.hidden = false; q.setAttribute('aria-expanded', 'true'); q.setAttribute('aria-activedescendant', sel >= 0 ? 'opt' + sel : '');
+    return;
+  }
   // in "All", a typed fault code also shows the boilers that use it
   if (filter === 'all' && raw.trim().length <= 8 && /\d/.test(raw)) {
     const seen = new Set(results.map(r => r.b.id));
@@ -467,6 +482,7 @@ function boilerPage(id) {
   const nDocs = b.d.length + (m.manuals || []).length;
   let h = `<div class="hero"><a class="back" href="#home"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M15 6l-6 6 6 6"/></svg>Search</a>
   <div class="status">${esc(b.make)}${b.custom ? ' · added by you' : ''}</div><h1>${esc(b.r)}</h1>
+  ${m.note ? `<button data-scroll="mynote" class="fact" style="display:block;width:100%;margin-bottom:8px;border:0;text-align:left;color:var(--on);cursor:pointer"><span>Your note</span>${esc(m.note.length > 140 ? m.note.slice(0, 140) + '…' : m.note)}</button>` : ''}
   <div class="facts"><div class="fact"><span>GC numbers</span><b>${b.v.filter(v => v[1]).length || '—'}</b></div><div class="fact"><span>Type</span><b>${esc(b.t || '—')}</b></div><div class="fact"><span>Manuals</span><b>${nDocs || '—'}</b></div></div></div>`;
 
   // manuals
@@ -484,14 +500,14 @@ function boilerPage(id) {
 
   // figures from the manual
   const f = FIG[id];
-  h += limitsHtml(b, f) + serviceHtml(b, f) + partsHtml(b, f) + faultsHtml(b, f);
+  h += limitsHtml(b, f) + gasHtml(b, f) + serviceHtml(b, f) + partsHtml(b, f) + faultsHtml(b, f);
 
   // page shortcuts
   h += `<div class="sec"><div class="sech"><h2>Page shortcuts</h2></div><div class="card"><div class="pages">${(m.pages || []).map((p, i) => `<span class="pg">${esc(p.label)} <b>p.${esc(p.page)}</b>${canSave() ? `<button aria-label="Remove ${esc(p.label)}" data-delpg="${i}">✕</button>` : ''}</span>`).join('') || '<span class="note">Note where the useful bits are, like wiring diagrams or fault codes. Phones usually open PDFs at page 1, so this tells you where to scroll.</span>'}</div>
   ${canSave() ? `<form class="inline" id="pgform"><input id="pglabel" list="pgsugg" placeholder="e.g. Wiring diagrams" aria-label="What's on the page" required style="flex:2 1 160px"><datalist id="pgsugg"><option>Wiring diagrams</option><option>Fault codes</option><option>Gas rates</option><option>Servicing</option><option>Spare parts</option><option>Commissioning</option><option>Flue lengths</option></datalist><input id="pgnum" inputmode="numeric" placeholder="Page" aria-label="Page number" required style="flex:1 1 80px"><button class="btn" type="submit">Add</button></form>` : ''}</div></div>`;
 
   // notes
-  if (canSave()) h += `<div class="sec"><div class="sech"><h2>Notes</h2><span class="note" id="notestate"></span></div><div class="card"><div class="form"><label for="note" class="note">Your notes for this boiler</label><textarea id="note" rows="3" placeholder="e.g. Pressure sensor changed 2026, customer has a magnetic filter">${esc(m.note || '')}</textarea></div></div></div>`;
+  if (canSave()) h += `<div class="sec" id="mynote"><div class="sech"><h2>Notes</h2><span class="note" id="notestate"></span></div><div class="card"><div class="form"><label for="note" class="note">Your notes for this boiler</label><textarea id="note" rows="3" placeholder="Quick tips for this model, e.g. condensate trap is a pain on this one">${esc(m.note || '')}</textarea></div></div></div>`;
 
   // GC table
   if (b.v.length) {
@@ -574,7 +590,7 @@ const getFile = id => tx('files', 'readonly', s => s.get(id));
 const delFile = id => tx('files', 'readwrite', s => s.delete(id));
 function updateStatus() {
   const n = Object.values(mine).reduce((k, v) => k + (v.manuals || []).length, 0);
-  statusEl.textContent = !idb ? 'Search only' : n ? n + ' manual' + (n === 1 ? '' : 's') + ' on this phone' : 'Ready';
+  statusEl.textContent = !idb ? 'Search only' : n ? n + ' manual' + (n === 1 ? '' : 's') + ' on this phone' : (navigator.onLine === false ? 'Offline · figures saved' : 'Ready');
 }
 
 async function save(id, patch) {
@@ -614,7 +630,7 @@ async function manualFile(id, i) {
 
 /* ---------- events ---------- */
 q.addEventListener('input', () => { sel = -1; renderPop(); });
-q.addEventListener('focus', () => { if (q.value.trim()) renderPop(); });
+q.addEventListener('focus', () => renderPop());
 q.addEventListener('keydown', e => {
   const n = Math.min(results.length, 8);
   if (e.key === 'ArrowDown' && n) { e.preventDefault(); sel = (sel + 1) % n; renderPop(); }
@@ -622,7 +638,7 @@ q.addEventListener('keydown', e => {
   else if (e.key === 'Enter') { e.preventDefault(); const r = results[Math.max(sel, 0)]; if (r) open(r.b.id, r.faults ? fcode(q.value) : ''); }
   else if (e.key === 'Escape') closePop();
 });
-clearBtn.addEventListener('click', () => { q.value = ''; closePop(); clearBtn.hidden = true; q.focus(); });
+clearBtn.addEventListener('click', () => { q.value = ''; clearBtn.hidden = true; q.focus(); renderPop(); });
 document.querySelectorAll('.chip').forEach(c => c.addEventListener('click', () => {
   filter = c.dataset.f;
   document.querySelectorAll('.chip').forEach(x => x.setAttribute('aria-pressed', String(x === c)));
@@ -633,11 +649,13 @@ document.querySelectorAll('.chip').forEach(c => c.addEventListener('click', () =
 pop.addEventListener('click', e => { const b = e.target.closest('[data-go]'); if (b) open(b.dataset.go, b.dataset.fc); });
 document.addEventListener('click', e => { if (!e.target.closest('header')) closePop(); });
 window.addEventListener('hashchange', route);
+window.addEventListener('online', updateStatus); window.addEventListener('offline', updateStatus);
 
 view.addEventListener('click', async e => {
   const t = e.target.closest('button'); if (!t) return;
   const id = (location.hash.match(/^#b-(.+)$/) || [])[1];
   if (t.dataset.make) { location.hash = 'make-' + t.dataset.make; return; }
+  if (t.dataset.scroll) { const el = document.getElementById(t.dataset.scroll); if (el) el.scrollIntoView({ behavior: 'smooth' }); return; }
   if (t.dataset.faultall) { faultAll = true; const f = FIG[id], l = document.getElementById('flist'); if (l && f && f.F) l.innerHTML = faultList(f.F); return; }
   if (t.dataset.chkreset && id) { store.set('mf_chk_' + id, []); rerender(); return; }
   if (t.id === 'addman') { fileIn.value = ''; fileIn.click(); return; }
