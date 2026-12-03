@@ -1,0 +1,199 @@
+{
+ "id": "i23",
+ "new": null,
+ "addGc": [
+  [
+   "24 NG",
+   "47-349-62"
+  ],
+  [
+   "30 NG",
+   "47-349-63"
+  ],
+  [
+   "35 NG",
+   "47-349-64"
+  ]
+ ],
+ "manual": {
+  "url": "https://media.wickes.co.uk/is/content/wickes/GPID_5000150461_TECH_0",
+  "title": "Ideal Exclusive2 24 30 35 Installation & Servicing",
+  "edition": "UIN 220221 A05, July 2020",
+  "official": true
+ },
+ "limits": {
+  "rows": [
+   {
+    "check": "CO2 (%) 24",
+    "max": "9.5 (± 0.7)",
+    "min": "8.8 (± 0.7)",
+    "kind": ""
+   },
+   {
+    "check": "CO2 (%) 30",
+    "max": "9.3 (± 0.7)",
+    "min": "8.8 (± 0.7)",
+    "kind": ""
+   },
+   {
+    "check": "CO2 (%) 35",
+    "max": "9.5 (± 0.7)",
+    "min": "8.9 (± 0.7)",
+    "kind": ""
+   },
+   {
+    "check": "CO/CO2 ratio",
+    "max": "under 0.0040",
+    "min": "under 0.0040",
+    "kind": "service"
+   },
+   {
+    "check": "CO (ppm)",
+    "max": "under 350",
+    "min": "under 350",
+    "kind": "commissioning"
+   }
+  ],
+  "notes": [
+   "CO2 figures are Table 1 'CO2 Content (± 0.7)': max at Max. DHW, min at Min. CH.",
+   "The only CO ppm figure is in the commissioning flowchart (page 69); the servicing section uses only the CO/CO2 ratio.",
+   "Servicing: measure CO and CO2 at maximum rate first. Ratio over 0.004: do the full cleaning procedure. Ratio under 0.004: do the check procedure.",
+   "Flue integrity check at the air sample point: O2 20.6% or more, or CO2 0.2% or less, means OK.",
+   "Do not adjust the air/gas ratio valve; combustion is factory set."
+  ],
+  "ref": "Table 1 General Data, page 8 (PDF page 8); Section 3.1 Servicing, page 37 (PDF page 37); Flowchart for CO level and combustion ratio, pages 68-69 (PDF pages 68-69)",
+  "quote": "CO2 Content (± 0.7) Max. DHW 9.5% 9.3% 9.5% / Min. CH 8.8% 8.8% 8.9% | If the CO / CO2 ratio is greater than 0.004 please proceed to 'Cleaning Procedure'. If the CO / CO2 ratio is less than 0.004 please proceed to 'Check Procedure'. | CO level less than 350ppm AND CO/CO2 ratio less than 0.0040? | O2 more than or equal to 20.6% OR CO2 less than or equal to 0.2%"
+ },
+ "gas": {
+  "inlet": "G20 20 mbar supply. Minimum permitted operating pressure at the appliance inlet 18 mbar (minimum meter outlet 19 mbar less 1 mbar pipework loss); boiler can give full output at inlet pressures as low as 14mb. Fault finding: gas pressure at boiler inlet over 18 mbar.",
+  "rates": [
+   {
+    "size": "24",
+    "max": "2.512 m³/h (DHW and CH max)",
+    "min": "0.500 m³/h"
+   },
+   {
+    "size": "30",
+    "max": "3.135 m³/h (DHW max); CH max 2.512 m³/h",
+    "min": "0.627 m³/h"
+   },
+   {
+    "size": "35",
+    "max": "3.657 m³/h (DHW max); CH max 2.512 m³/h",
+    "min": "0.734 m³/h"
+   }
+  ],
+  "ref": "Table 1 and Tables 2/3 Performance Data, page 8 (PDF page 8); Gas Supply, page 12 (PDF page 12)",
+  "quote": "Gas supply 2H - G20 - 20mbar | (CH) Gas Consumption m3/h 2.512 0.500 0.627 0.734 | (DHW) Gas Consumption m3/h 2.512 3.135 3.657 | able to deliver it's full output at inlet pressures as low as 14mb ... meter outlet of 19mb ... operating pressure of 18mb will be delivered to the inlet of the appliance."
+ },
+ "service": {
+  "pdfPage": 37,
+  "ref": "Section 3 Servicing, 3.1 Servicing, page 37",
+  "replace": [
+   "Fan outlet sealing gasket: inspect, replace if necessary (3.3)",
+   "Burner sealing gasket: inspect for signs of damage, replace as necessary (3.4); refit correctly positioned and free from damage (3.7)",
+   "Flue manifold bottom sealing gasket: check when refitting (3.4)"
+  ],
+  "checklist": [
+   "Light the boiler and do a pre-service check, noting any faults",
+   "Check the flue terminal (and guard) is undamaged and clear",
+   "Measure CO and CO2 at maximum rate; ratio over 0.004 means full cleaning, under 0.004 means check procedure",
+   "Check procedure: check all water and gas joints for leaks; remake suspect joints",
+   "Cleaning: clean the main burner (3.4)",
+   "Cleaning: clean the heat exchanger and condensate trap/siphon (3.5, 3.6)",
+   "Cleaning: check the main injector for blockage or damage (3.3)",
+   "If DHW flow rate is in question, check the DHW filter",
+   "Refill the condensate trap with water if removed",
+   "Gas soundness check up to the gas control valve",
+   "Refit the front panels with a good seal",
+   "Complete the Benchmark service record"
+  ]
+ },
+ "parts": [],
+ "partsNote": "Section 5 Spare Parts (pages 63-64) has no part numbers; it refers to the Ideal Parts team (01482 498665).",
+ "faults": [
+  {
+   "code": "L1",
+   "meaning": "Flow temperature overheat lockout",
+   "check": "System full, valves open; flow/return differential, pump; thermistor 9,700-10,300 ohm at 25°C"
+  },
+  {
+   "code": "L2",
+   "meaning": "Ignition lockout",
+   "check": "Gas pressure at boiler inlet over 18 mbar; 24Vdc at gas valve; gas valve outside pins 4kΩ (± 2); spark generator; electrodes; condensate"
+  },
+  {
+   "code": "LC",
+   "meaning": "5 resets within 15 minutes",
+   "check": "Turn power off and on"
+  },
+  {
+   "code": "L6",
+   "meaning": "False flame lockout",
+   "check": "Follow 4.5: internal wiring and flame detection electrode"
+  },
+  {
+   "code": "F1",
+   "meaning": "Low water pressure",
+   "check": "Fill and vent system; follow 4.6"
+  },
+  {
+   "code": "F2 / Fn / Ln",
+   "meaning": "Flame loss",
+   "check": "Gas pressure at boiler inlet 18 mbar; 24Vdc at gas valve; electrodes; condensate; flue"
+  },
+  {
+   "code": "F3",
+   "meaning": "Fan fault",
+   "check": "Fan wiring; 230Vac at fan blue/brown, then replace fan or PCB"
+  },
+  {
+   "code": "L4 / F4",
+   "meaning": "Flow thermistor fault",
+   "check": "9,700-10,300 ohm at 25°C, 2,400-2,600 at 60°C, 1,000-1,100 at 85°C; wiring; else replace PCB"
+  },
+  {
+   "code": "L5 / F5",
+   "meaning": "Return thermistor fault",
+   "check": "Same values as flow thermistor"
+  },
+  {
+   "code": "F6",
+   "meaning": "Outside sensor fault",
+   "check": "31,000-35,000 ohm at 0°C, 15,000-16,500 at 15°C, 7,700-8,500 at 30°C"
+  },
+  {
+   "code": "F7",
+   "meaning": "Low mains voltage",
+   "check": "Contact electricity provider"
+  },
+  {
+   "code": "F8 / L8",
+   "meaning": "PCB unconfigured/faulty or gas valve short circuit (lockout due to parameter fault)",
+   "check": "See section 3.14; if fault persists replace PCB"
+  },
+  {
+   "code": "F9 / L9",
+   "meaning": "PCB fault",
+   "check": "Replace PCB"
+  },
+  {
+   "code": "FA",
+   "meaning": "Negative differential",
+   "check": "Flow or return thermistor fault"
+  },
+  {
+   "code": "FU",
+   "meaning": "Flow/return differential greater than 50°C",
+   "check": "Isolation valves open, pump, radiator valves open, system blockages"
+  }
+ ],
+ "faultsRef": "Section 4 Fault Finding, 4.1 Fault Finding Chart Main Menu, page 55 (PDF page 55); charts to page 62",
+ "gaps": [
+  "One CO ppm limit only (350 ppm, commissioning flowchart); no separate in-service CO ppm figure, so kind is blank.",
+  "Manual copy is hosted by Wickes (the Exclusive2 retailer); it is Ideal's own document UIN 220221 A05. Not found on idealheating.com.",
+  "No part numbers printed in this manual.",
+  "The app entry has no GC numbers; NG GC numbers from page 9 are in addGc.",
+  "Review: CO 350 ppm relabelled commissioning (flowchart); CO/CO2 ratio labelled service (servicing schedule uses 0.004)."
+ ]
+}

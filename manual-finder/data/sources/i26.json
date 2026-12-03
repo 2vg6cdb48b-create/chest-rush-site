@@ -1,0 +1,204 @@
+{
+ "id": "i26",
+ "new": {
+  "b": "id",
+  "r": "Icos HE12 / HE15 / HE18 / HE24",
+  "t": "Regular",
+  "v": [
+   [
+    "HE12 NG",
+    "41-397-95"
+   ],
+   [
+    "HE15 NG",
+    "41-397-83"
+   ],
+   [
+    "HE18 NG",
+    "41-397-84"
+   ],
+   [
+    "HE24 NG",
+    "41-397-85"
+   ]
+  ],
+  "d": [
+   [
+    "Installation & servicing",
+    "https://dhsspares.co.uk/userfiles/boiler_manuals/IDE192.pdf"
+   ]
+  ],
+  "s": "https://dhsspares.co.uk/userfiles/boiler_manuals/IDE192.pdf"
+ },
+ "addGc": [],
+ "manual": {
+  "url": "https://dhsspares.co.uk/userfiles/boiler_manuals/IDE192.pdf",
+  "title": "Ideal icos (V3 Flue System) HE12, HE15, HE18, HE24 Installation and Servicing",
+  "edition": "September 2009, UIN 203318 A05",
+  "official": true
+ },
+ "limits": {
+  "rows": [
+   {
+    "check": "CO2 (%)",
+    "max": "not stated in manual",
+    "min": "not stated in manual",
+    "kind": ""
+   },
+   {
+    "check": "CO (ppm)",
+    "max": "not stated in manual",
+    "min": "not stated in manual",
+    "kind": ""
+   },
+   {
+    "check": "CO/CO2 ratio",
+    "max": "0.004 or less",
+    "min": "not stated in manual",
+    "kind": "service"
+   }
+  ],
+  "notes": [
+   "Gas input is set by the 1:1 gas valve and is not adjustable.",
+   "Analyser connects to the sampling point on top of the boiler (Frame 45), or into the flue terminal if access is possible (optional test).",
+   "Ionisation probes are a serviceable component: inspect annually and replace if distorted.",
+   "Do not operate the boiler unless the sealing panel is correctly fitted with a good seal."
+  ],
+  "ref": "Frame 44 Servicing schedule, page 35 (PDF page 35)",
+  "quote": "For correct boiler operation, the CO/CO2 content of the flue gas should not be greater than 0.004 ratio."
+ },
+ "gas": {
+  "inlet": "G20 20 mbar supply; minimum permitted operating pressure of 18 mbar at the appliance inlet (can deliver full output at inlet pressures as low as 14 mb; minimum meter outlet 19 mb)",
+  "rates": [
+   {
+    "size": "HE12",
+    "max": "0.35 l/s (44.2 cu.ft/h)",
+    "min": "0.28 l/s (35.6 cu.ft/h)"
+   },
+   {
+    "size": "HE15",
+    "max": "0.43 l/s (54.7 cu.ft/h)",
+    "min": "0.26 l/s (33.3 cu.ft/h)"
+   },
+   {
+    "size": "HE18",
+    "max": "0.53 l/s (68.0 cu.ft/h)",
+    "min": "0.26 l/s (33.3 cu.ft/h)"
+   },
+   {
+    "size": "HE24",
+    "max": "0.70 l/s (89.7 cu.ft/h)",
+    "min": "0.26 l/s (33.3 cu.ft/h)"
+   }
+  ],
+  "ref": "Table 1 Boiler Data and Table 2 Performance Data, page 4 (PDF page 4); Gas Supply, page 8 (PDF page 8)",
+  "quote": "Gas supply type and connection 2H-G20-20 mbar | HE 12 Max HE 15 Max HE 18 Max HE 24 Max HE 12 Min HE 15-24 Min ... Gas consumption l/s (cu.ft/h) 0.35 (44.2) 0.43 (54.7) 0.53 (68.0) 0.70 (89.7) 0.28 (35.6) 0.26 (33.3) | it can be assumed that a minimum permitted operating pressure of 18mb will be delivered to the inlet of the appliance."
+ },
+ "service": {
+  "pdfPage": 35,
+  "ref": "Servicing, Frame 44 Servicing schedule, page 35",
+  "replace": [
+   "Burner sealing gasket and combustion chamber insulation: inspect, replace as necessary",
+   "Combustion chamber insulation: any cracked, damaged or displaced pieces should be replaced",
+   "Ionisation probes: inspect annually, replace if distorted",
+   "Ignition and detection electrodes: replace if not clean and in good condition"
+  ],
+  "checklist": [
+   "Light the boiler and carry out a pre-service check, noting any operational faults",
+   "Remove front panel and sealing panel",
+   "Clean the main burner",
+   "Clean the heat exchanger and 'S' trap",
+   "Check the combustion chamber insulation and ionisation probes",
+   "Check the main injector for blockage or damage",
+   "Remove and clean the condensate 'S' trap and check the drain for blockage",
+   "Check the flue terminal is unobstructed and the flue system is sealed",
+   "Test for gas tightness after servicing",
+   "Refit the sealing panel with a good seal; refill the 'S' trap if removed",
+   "Check the gas consumption",
+   "Check CO/CO2 ratio with an analyser at the sampling point",
+   "Complete the service section of the Benchmark checklist"
+  ]
+ },
+ "parts": [
+  {
+   "name": "Gasket kit",
+   "number": "170 938 (GC E65-527)",
+   "ref": "Short list of parts, key 45, page 51"
+  },
+  {
+   "name": "Seal kit - sealing panel",
+   "number": "171 014 (GC E68-376)",
+   "ref": "Short list of parts, key 52, page 51"
+  },
+  {
+   "name": "Turret gasket",
+   "number": "171 022 (GC E68-380)",
+   "ref": "Short list of parts, key 53, page 51"
+  },
+  {
+   "name": "Flame detection electrode and gasket",
+   "number": "173 529",
+   "ref": "Short list of parts, key 26, page 51"
+  },
+  {
+   "name": "Condensate 'S' trap",
+   "number": "170 926 (GC E67-511)",
+   "ref": "Short list of parts, key 32, page 51"
+  }
+ ],
+ "partsNote": "Ideal product numbers from the manual's 2009 short list of parts; check against current Ideal spares (parts may be superseded).",
+ "faults": [
+  {
+   "code": "LF",
+   "meaning": "Flame error (ignition failure)",
+   "check": "Gas supply; about 200V DC at gas valve; detection electrode; spark generator; ignition electrode; condensate blockage"
+  },
+  {
+   "code": "LE / HE",
+   "meaning": "Board (PCB) error",
+   "check": "Reset; power off and on; replace PCB"
+  },
+  {
+   "code": "LA",
+   "meaning": "Overheat error",
+   "check": "Reset when cold; system full and valves open; pump and flow/return differential (over 25 C); thermistor; overheat thermostat"
+  },
+  {
+   "code": "L8",
+   "meaning": "Fan error",
+   "check": "Nominal 330V DC and 14V DC at fan connector; harness; replace fan or PCB"
+  },
+  {
+   "code": "H1",
+   "meaning": "Flow thermistor error",
+   "check": "Thermistor resistance (9,700-10,300 ohm at 25 C) and wiring; replace thermistor or PCB"
+  },
+  {
+   "code": "HF",
+   "meaning": "Flame detection short circuit error",
+   "check": "Flame detection electrode and lead; replace electrode or PCB"
+  },
+  {
+   "code": "H4",
+   "meaning": "Flue thermistor error",
+   "check": "Wiring to flue thermistor and its resistance"
+  },
+  {
+   "code": "H9 / L9",
+   "meaning": "Heat exchanger overheat",
+   "check": "System filled and vented, valves (TRVs, bypass) open; pump operation and flow/return temperatures; flow stat contact"
+  },
+  {
+   "code": "Hn",
+   "meaning": "Phase reversal error",
+   "check": "Check supply wiring for reversed live and neutral"
+  }
+ ],
+ "faultsRef": "Fault finding, Frames 69-77, pages 47-50 (PDF pages 47-50)",
+ "gaps": [
+  "Manual covers the icos (V3 flue) heat-only HE12/HE15/HE18/HE24 (Sept 2009 A05), copy hosted on dhsspares.co.uk; no copy on Ideal's own site was found. The separate 'icos system' HE15/HE24 (GC 41 421 99 / 41 397 82, manual UIN 203320, dhsspares IDE980.pdf) is a different variant and is not covered here.",
+  "Manual prints GC numbers with spaces (41 397 95); written here with hyphens to match the app.",
+  "Manual gives no CO2 % range and no CO ppm limit; only the 0.004 CO/CO2 ratio in the servicing schedule.",
+  "Fault frame 70 flowchart wording was read from extracted text; checks are summarised."
+ ]
+}
