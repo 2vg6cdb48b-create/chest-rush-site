@@ -1,0 +1,214 @@
+{
+ "id": "i7",
+ "new": null,
+ "addGc": [],
+ "manual": {
+  "url": "https://idealheating.com/_gatsby/file/b0cbb35dff18cb8663b73affd81c52a7/Vogue%20MAX%20Combi%20Installation%20%26%20Servicing%20-%2009.2023%20(UIN%20222378%20A08).pdf",
+  "title": "Vogue Max Combi 26 32 40 Installation & Servicing",
+  "edition": "UIN 222378 A08, 09/2023",
+  "official": true
+ },
+ "limits": {
+  "rows": [
+   {
+    "check": "CO2 (%) 26",
+    "max": "9.4 (± 0.7)",
+    "min": "8.0 (± 0.7)",
+    "kind": ""
+   },
+   {
+    "check": "CO2 (%) 32",
+    "max": "9.8 (± 0.7)",
+    "min": "8.5 (± 0.7)",
+    "kind": ""
+   },
+   {
+    "check": "CO2 (%) 40",
+    "max": "9.6 (± 0.7)",
+    "min": "8.1 (± 0.7)",
+    "kind": ""
+   },
+   {
+    "check": "CO/CO2 ratio",
+    "max": "under 0.0040",
+    "min": "under 0.0040",
+    "kind": "service"
+   },
+   {
+    "check": "CO (ppm)",
+    "max": "under 350",
+    "min": "under 350",
+    "kind": "commissioning"
+   }
+  ],
+  "notes": [
+   "CO2 figures are Table 1 'CO2 Content (± 0.7)' at Max DHW and Min DHW rate.",
+   "The only CO ppm figure is in the commissioning flowchart (page 80); the servicing schedule gives only the CO/CO2 ratio (contact Ideal if over 0.004 after checking flue, seals, inlet pressure and gas rate).",
+   "Check CO and CO2 at maximum rate, then repeat at minimum rate (Service Mode, page 44-45).",
+   "Flue integrity check at the air inlet test point: O2 20.6% or more, or CO2 0.2% or less, means OK.",
+   "Do not adjust the air/gas ratio valve; combustion is factory set.",
+   "Do not insert the analyser probe while combustion stabilises (risk of flooding the sensor)."
+  ],
+  "ref": "Table 1 General Data, page 8 (PDF page 8); Section 3.1 Servicing Schedule, page 49 (PDF page 49); Flowchart for CO level and combustion ratio check, page 80 (PDF page 80)",
+  "quote": "CO2 Content (± 0.7) Max. DHW 9.4 % 9.8 % 9.6 % / Min. DHW 8.0 % 8.5 % 8.1 % | Is CO level less than 350ppm AND CO/CO2 ratio less than 0.0040? | If the CO/CO2 ratio is greater than 0.004 AND the integrity of the complete flue system and combustion circuit seals have been verified and the inlet gas pressure (and gas rate) have been verified, then contact Ideal. | Is O2 more than or equal to 20.6% OR CO2 less than or equal to 0.2%?"
+ },
+ "gas": {
+  "inlet": "G20 20 mbar supply. Minimum permitted operating pressure at the appliance inlet 18 mbar (minimum meter outlet 19 mbar less 1 mbar pipework loss); boiler can give full output at inlet pressures as low as 14 mbar. Check working inlet pressure at maximum rate.",
+  "rates": [
+   {
+    "size": "26",
+    "max": "2.695 m³/h (DHW max); CH max 1.869 m³/h",
+    "min": "0.383 m³/h"
+   },
+   {
+    "size": "32",
+    "max": "3.314 m³/h (DHW max); CH max 2.695 m³/h",
+    "min": "0.472 m³/h"
+   },
+   {
+    "size": "40",
+    "max": "4.150 m³/h (DHW max); CH max 3.314 m³/h",
+    "min": "0.590 m³/h"
+   }
+  ],
+  "ref": "Table 1 and Tables 2/3 Performance Data, page 8 (PDF page 8); Section 1.9 Gas Supply, page 12 (PDF page 12)",
+  "quote": "Gas supply 2H - G20 - 20mbar | Gas Consumption m3/h 1.869 2.695 3.314 0.383 0.472 0.590 (CH max 26/32/40, min 26/32/40) | DHW Gas Consumption m3/h 2.695 3.314 4.150 | able to deliver its full output at inlet pressures as low as 14mb ... below the minimum meter outlet of 19mb ... it can be assumed that a minimum permitted operating pressure of 18mb will be delivered to the inlet of the appliance."
+ },
+ "service": {
+  "pdfPage": 49,
+  "ref": "Section 3 Servicing, 3.1 Servicing Schedule, page 49",
+  "replace": [
+   "Venturi and fan sealing gaskets: check undamaged, replace as necessary (3.4)",
+   "Injector sealing O-ring: check good condition, replace if necessary (3.5)",
+   "Gas pipe seals: check in good condition and correctly located (3.5)",
+   "Burner door sealing gaskets and insulation: inspect, replace if damaged or showing surface imperfections, cracks, discolouration or whitening (3.6)"
+  ],
+  "checklist": [
+   "Light the boiler and do a pre-service check, noting any faults",
+   "Check the flue terminal (and guard) is undamaged and clear",
+   "Check all water and gas joints for leaks; remake suspect joints",
+   "Clean the main burner (3.6)",
+   "Clean the heat exchanger and condensate trap/siphon (3.7, 3.8)",
+   "Check the main injector for blockage or damage (3.5)",
+   "Check the flue terminal is unobstructed and the flue system sealed",
+   "If DHW flow rate is in question, check the DHW filter (3.32)",
+   "Gas soundness check up to the gas control valve after servicing",
+   "Refit the front panel with a good seal; refill the trap with water if removed",
+   "Check the gas consumption",
+   "Check CO and CO2 at maximum rate, then at minimum rate",
+   "Clean the Ideal system filter",
+   "Complete the Benchmark service record"
+  ]
+ },
+ "parts": [],
+ "partsNote": "This edition's Section 5 Spare Parts (page 74) has no part numbers; it refers to idealheating.com and the Ideal Parts team (01482 498665). The exploded view (page 18) lists key numbers only (209 Gasket - Fan/Venturi, 219 Flue Manifold Seal, 220 Fan Adaptor Seal, 403 Heat Engine Gasket), not order numbers.",
+ "faults": [
+  {
+   "code": "OVERHEAT LOCKOUT",
+   "meaning": "Overheat lockout",
+   "check": "System full and valves open; flow/return differential over 30°C means check thermistors; check pump rotates freely, replace pump if needed"
+  },
+  {
+   "code": "IGNITION LOCKOUT",
+   "meaning": "Boiler failed to light after 5 attempts",
+   "check": "Gas pressure at boiler over 18 mbar; 24Vdc at gas valve; gas valve coil 1k-10k ohm; spark generator, ignition and detection electrodes and leads; condensate trap/pipe blocked"
+  },
+  {
+   "code": "FLAME LOSS",
+   "meaning": "Flame lost after ignition",
+   "check": "Detection electrode and lead, blocked condensate pipe or flue; gas pressure over 18 mbar; 24Vdc at gas valve; spark generator, ignition electrode; siphon"
+  },
+  {
+   "code": "THERMAL FUSE LOCKOUT",
+   "meaning": "Heat exchanger thermal fuse open",
+   "check": "Thermal fuse and 8-way connector connections; continuity of wiring and fuse; replace PCB, wiring or heat exchanger as indicated"
+  },
+  {
+   "code": "TOO MANY RESETS",
+   "meaning": "5 restarts within 15 minutes",
+   "check": "Turn power off and on"
+  },
+  {
+   "code": "FLAME ON BEFORE GV ON",
+   "meaning": "Flame sensed before gas valve opened",
+   "check": "Flame sense electrode and its wiring; continuity electrode to earth means replace electrode"
+  },
+  {
+   "code": "FLOW THERMISTOR FAULT",
+   "meaning": "Flow thermistor fault",
+   "check": "Resistance 9,700-10,300 ohm at 25°C, 2,400-2,600 at 60°C, 1,000-1,100 at 85°C; wiring to PCB; else replace PCB"
+  },
+  {
+   "code": "OUTSIDE SENSOR FAULT",
+   "meaning": "Outside sensor fault",
+   "check": "Wiring at boiler and sensor; resistance 31,000-35,300 ohm at 0°C, 15,000-16,500 at 15°C, 7,700-8,500 at 30°C; else replace PCB"
+  },
+  {
+   "code": "RETURN THERMISTOR FAULT",
+   "meaning": "Return thermistor fault",
+   "check": "Same resistance values as flow thermistor; wiring to PCB; else replace PCB"
+  },
+  {
+   "code": "FAN FAULT",
+   "meaning": "Fan fault",
+   "check": "Fan wiring and connections; 230Vac at fan 3-way connector, if present replace fan, if not replace PCB"
+  },
+  {
+   "code": "PCB FAULT",
+   "meaning": "PCB fault",
+   "check": "Replace PCB"
+  },
+  {
+   "code": "LOW MAINS VOLTAGE",
+   "meaning": "Supply under 185V",
+   "check": "Check mains voltage at boiler; if OK replace pump; if it persists replace primary PCB"
+  },
+  {
+   "code": "LOW WATER PRESSURE",
+   "meaning": "Low system water pressure",
+   "check": "Fill and vent system, open valves; water pressure switch wiring; replace pressure switch"
+  },
+  {
+   "code": "FLOW/RETURN REVERSED",
+   "meaning": "Flow and return temperatures reversed",
+   "check": "Flow thermistor correctly clipped to pipe; replace flow thermistor"
+  },
+  {
+   "code": "FLOW/RETURN THERMISTOR FAULT",
+   "meaning": "Flow/return thermistor fault",
+   "check": "Thermistors securely clipped to pipes; check values as 4.7"
+  },
+  {
+   "code": "NO WATER FLOW FAULT",
+   "meaning": "No water flow",
+   "check": "System full and valves/filter open; pump wiring (X2); 230V to pump, replace pump or PCB"
+  },
+  {
+   "code": "PUMP LOW VOLTAGE FAULT",
+   "meaning": "Pump low voltage",
+   "check": "Check pump wiring; replace pump"
+  },
+  {
+   "code": "PUMP ROTOR BLOCKED",
+   "meaning": "Pump seized",
+   "check": "Unblock pump"
+  },
+  {
+   "code": "NO CONNECTION TO PRIMARY PCB",
+   "meaning": "User interface cannot talk to primary PCB",
+   "check": "Follow chart 4.13"
+  },
+  {
+   "code": "PCB REPLACED",
+   "meaning": "PCB has been replaced",
+   "check": "Restart boiler by pressing RESTART"
+  }
+ ],
+ "faultsRef": "Section 4 Fault Finding, 4.1 main menu page 67 to 4.16 page 73 (PDF pages 67-73). Faults are shown as text messages, not numeric codes.",
+ "gaps": [
+  "The manual gives one CO ppm limit (350 ppm, in the commissioning flowchart); no separate in-service CO ppm figure, so kind is blank.",
+  "The idealboilers.com link in the app (222378-1) fails here; this is the newer A08 edition from idealheating.com product page.",
+  "No part numbers printed in this edition.",
+  "Review: CO 350 ppm relabelled commissioning (flowchart); CO/CO2 ratio labelled service (servicing schedule uses 0.004)."
+ ]
+}

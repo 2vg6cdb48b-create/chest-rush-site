@@ -1,0 +1,188 @@
+{
+ "id": "i6",
+ "new": null,
+ "addGc": [],
+ "manual": {
+  "url": "https://dhsspares.co.uk/userfiles/boiler_manuals/IDE580.pdf",
+  "title": "Vogue combination boiler C26, C32, C40 Installation and Servicing",
+  "edition": "UIN 208548 A04, October 2013",
+  "official": true
+ },
+ "limits": {
+  "rows": [
+   {
+    "check": "CO2 (%)",
+    "max": "not stated in manual",
+    "min": "not stated in manual",
+    "kind": ""
+   },
+   {
+    "check": "CO (ppm)",
+    "max": "not stated in manual",
+    "min": "not stated in manual",
+    "kind": ""
+   },
+   {
+    "check": "CO/CO2 ratio",
+    "max": "0.004 or less",
+    "min": "not stated in manual",
+    "kind": ""
+   }
+  ],
+  "notes": [
+   "Commissioning (Frame 32) says combustion is factory set: 'No measurement of the combustion is necessary. Do not adjust the air/gas ratio valve.'",
+   "Servicing step 10: measure CO and CO2 at the flue gas sampling point; if CO/CO2 ratio is greater than 0.004 after verifying flue, combustion circuit seals, inlet pressure and gas rate, contact Ideal.",
+   "The manual does not say whether to test at maximum or minimum rate, and gives no CO2 or CO ppm figures.",
+   "Flue turret has an upper combustion sample point and a lower air sample point; no flue integrity figures are given."
+  ],
+  "ref": "Frame 32 Commissioning and Testing, page 31 (PDF page 31); Frame 44 Servicing Schedule, page 43 (PDF page 43)",
+  "quote": "10. Check combustion by connecting the flue gas analyser to the flue gas sampling point as shown in the diagram and measure CO & CO2. If the CO/CO2 ratio is greater than 0.004 AND the integrity of the complete flue system and combustion circuit seals have been verified and the inlet gas pressure (and gas rate) have been verified, then contact Ideal. | No measurement of the combustion is necessary. Do not adjust the air/gas ratio valve."
+ },
+ "gas": {
+  "inlet": "G20 20 mbar supply. Minimum permitted operating pressure at the appliance inlet 18 mbar (minimum meter outlet 19 mbar less 1 mbar pipework loss); boiler can give full output at inlet pressures as low as 14 mbar. Check working inlet pressure at maximum rate (Frame 39 service mode).",
+  "rates": [
+   {
+    "size": "C26",
+    "max": "2.695 m³/h (DHW max); CH max 1.869 m³/h",
+    "min": "0.383 m³/h"
+   },
+   {
+    "size": "C32",
+    "max": "3.314 m³/h (DHW max); CH max 2.695 m³/h",
+    "min": "0.472 m³/h"
+   },
+   {
+    "size": "C40",
+    "max": "4.150 m³/h (DHW max); CH max 3.314 m³/h",
+    "min": "0.590 m³/h"
+   }
+  ],
+  "ref": "Table 1 General Data and Tables 2/3 Performance Data, page 4 (PDF page 4); Gas Supply, page 8 (PDF page 8)",
+  "quote": "Gas supply 2H - G20 - 20mbar | Gas Consumption m3/h 1.869 2.695 3.314 0.383 0.472 0.590 | (DHW) Gas Consumption m3/h 2.695 3.314 4.150 | able to deliver it's full output at inlet pressures as low as 14mb ... minimum meter outlet of 19mb ... a minimum permitted operating pressure of 18mb will be delivered to the inlet of the appliance."
+ },
+ "service": {
+  "pdfPage": 43,
+  "ref": "Servicing, Frame 44 Servicing Schedule, page 43",
+  "replace": [
+   "Venturi and fan sealing gaskets: check undamaged, replace as necessary (Frame 47)",
+   "Injector sealing O-ring: check good condition, replace if necessary (Frame 48)",
+   "Gas pipe seals: check in good condition and correctly located",
+   "Burner door sealing gaskets and insulation: inspect for damage, replace as necessary; renew the silicone burner door seal (Frame 49)"
+  ],
+  "checklist": [
+   "Light the boiler and do a pre-service check, noting any faults",
+   "Check the flue terminal (and guard) is undamaged and clear",
+   "Check all water and gas joints for leaks; remake suspect joints",
+   "Clean the main burner (Frame 49)",
+   "Clean the heat exchanger and condensate trap/siphon (Frames 50, 51)",
+   "Check the main injector for blockage or damage (Frame 48)",
+   "Check the flue terminal is unobstructed and the flue system sealed",
+   "If DHW flow rate is in question, check the DHW filter (Frame 76)",
+   "Test for gas tightness after servicing",
+   "Refit the front panel with a good seal; refill the trap with water if removed",
+   "Check the gas consumption",
+   "Measure CO and CO2 at the flue sampling point; contact Ideal if ratio over 0.004",
+   "Complete the Benchmark service record"
+  ]
+ },
+ "parts": [],
+ "partsNote": "Spare Parts page (page 67) has no part numbers; it refers to www.idealparts.com and the Ideal Parts team (01482 498665). Exploded view (page 13) gives key numbers only (209 Gasket - Fan/Venturi, 219 Flue Manifold Seal, 220 Fan Adaptor Seal, 403 Heat Engine Gasket).",
+ "faults": [
+  {
+   "code": "Overheat Lockout",
+   "meaning": "Overheat lockout",
+   "check": "Fill to 1 bar, bleed, radiator valves open; flow/return differential; pump rotating freely (Frame 82)"
+  },
+  {
+   "code": "Ignition Lockout",
+   "meaning": "Boiler failed to light",
+   "check": "Gas pressure at boiler over 18 mbar; voltage at gas valve during ignition (over 150V on most meters); gas valve 1k-10k ohm; spark generator, ignition electrode; condensate siphon (Frame 83)"
+  },
+  {
+   "code": "Flame Loss",
+   "meaning": "Flame lost after ignition",
+   "check": "Detection electrode, condensate pipe, flue; gas pressure over 18 mbar; gas valve voltage; spark generator; ignition electrode (Frame 84)"
+  },
+  {
+   "code": "Thermal Fuse Lockout",
+   "meaning": "Heat exchanger thermal fuse open",
+   "check": "Thermal fuse connections and continuity; replace PCB, wiring or heat exchanger as indicated (Frame 85)"
+  },
+  {
+   "code": "Too Many Resets",
+   "meaning": "5 resets within 15 minutes",
+   "check": "Turn power off and on"
+  },
+  {
+   "code": "Flame on before Gas Valve on",
+   "meaning": "Flame sensed before gas valve opened",
+   "check": "Flame sense electrode and wiring (Frame 86)"
+  },
+  {
+   "code": "Flow Thermistor Fault",
+   "meaning": "Flow thermistor fault",
+   "check": "9,700-10,300 ohm at 25°C, 2,400-2,600 at 60°C, 1,000-1,100 at 85°C; wiring; else replace PCB (Frame 87)"
+  },
+  {
+   "code": "Outside Sensor Fault",
+   "meaning": "Outside sensor fault",
+   "check": "Sensor wiring and resistance (Frame 88)"
+  },
+  {
+   "code": "Return Thermistor Fault",
+   "meaning": "Return thermistor fault",
+   "check": "Same values as flow thermistor; wiring; else replace PCB (Frame 89)"
+  },
+  {
+   "code": "Fan Fault",
+   "meaning": "Fan fault",
+   "check": "Fan wiring; 230Vac at fan connection, then replace fan or PCB (Frame 90)"
+  },
+  {
+   "code": "Low Mains Voltage",
+   "meaning": "Supply under 160V",
+   "check": "Check voltage at boiler mains in; contact electricity provider"
+  },
+  {
+   "code": "Low Water Pressure",
+   "meaning": "Low system pressure",
+   "check": "Fill system to 1 bar, bleed radiators; water pressure sensor and wiring (Frame 91)"
+  },
+  {
+   "code": "Flow/Return Reversed",
+   "meaning": "Flow and return temperatures reversed",
+   "check": "Flow thermistor correctly clipped to pipe; replace flow thermistor"
+  },
+  {
+   "code": "No Water Flow Fault",
+   "meaning": "No water flow",
+   "check": "Fill to 1 bar, bleed; pump wiring and 230V to pump; replace pump or PCB (Frame 92)"
+  },
+  {
+   "code": "PCB Replaced",
+   "meaning": "PCB has been replaced",
+   "check": "Reset boiler by pressing r"
+  },
+  {
+   "code": "PCB Replaced Incorrectly",
+   "meaning": "Boiler chip card (BCC) problem",
+   "check": "Ensure the correct BCC is fitted correctly"
+  },
+  {
+   "code": "Pump Rotor Blocked",
+   "meaning": "Pump seized",
+   "check": "Unblock pump"
+  },
+  {
+   "code": "No Connection to Primary PCB",
+   "meaning": "Display cannot talk to primary PCB",
+   "check": "Turn power off and on; follow Frame 93"
+  }
+ ],
+ "faultsRef": "Fault Finding, Frame 81 main menu, page 60 to Frame 96 page 66 (PDF pages 60-66). Faults are text messages, not numeric codes.",
+ "gaps": [
+  "This 2013 edition gives no CO2 or CO ppm limits and says no combustion measurement is needed on commissioning; only the CO/CO2 ratio 0.004 in servicing. Do not substitute Vogue Max or Gen2 figures.",
+  "Copy hosted on dhsspares.co.uk (official Ideal document, UIN 208548 A04); could not find this edition on idealheating.com.",
+  "No part numbers printed in this manual."
+ ]
+}
