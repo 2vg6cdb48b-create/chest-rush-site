@@ -110,6 +110,11 @@ ul.plain li{margin:4px 0}
 .tick input{width:24px;height:24px;flex:none;margin:0;accent-color:var(--flame)}
 .tick.done span{text-decoration:line-through;color:var(--sub)}
 .missing{padding:14px 16px;font-size:14px;color:var(--sub)}
+.fault{padding:12px 16px;border-top:1px solid var(--line)}
+.fault b{font:700 16px 'Space Grotesk',sans-serif;color:var(--flameText);margin-right:8px}
+.fault .fm{font-weight:600}
+.fault .fc{font-size:14px;color:var(--sub);margin-top:2px}
+.fault.hit{background:var(--tint)}
 @media(max-width:420px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(prefers-reduced-motion:no-preference){.pop{animation:drop .14s ease-out}@keyframes drop{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}}
 </style>
@@ -132,6 +137,7 @@ ul.plain li{margin:4px 0}
       <button class="chip" data-f="make" aria-pressed="false">Make</button>
       <button class="chip" data-f="model" aria-pressed="false">Model</button>
       <button class="chip" data-f="gc" aria-pressed="false">GC no.</button>
+      <button class="chip" data-f="fault" aria-pressed="false">Fault code</button>
     </div>
   </div>
   <div class="pop" id="pop" role="listbox" hidden></div>
@@ -283,6 +289,27 @@ function serviceUrl(b, f) {
   if (S && m && safeUrl(m.url) && +S.page > 0) return m.url.replace(/#.*$/, '') + '#page=' + (+S.page);
   return '';
 }
+function partsHtml(b, f) {
+  if (!f || (!f.P && !f.PN)) return '';
+  let h = `<div class="sec" id="parts"><div class="sech"><h2>Gaskets and seals</h2><span class="note">Part numbers</span></div><div class="card">`;
+  if (f.P) h += `<table><thead><tr><th>Part</th><th>Part no.</th></tr></thead><tbody>${f.P.map(p => `<tr><td>${esc(p[0])}${p[2] ? `<br><span class="rs">${esc(p[2])}</span>` : ''}</td><td class="gc">${esc(p[1])}</td></tr>`).join('')}</tbody></table>`;
+  if (f.PN) h += `<div class="missing">${esc(f.PN)}</div>`;
+  return h + srcLine(f, '', 'Check the number against the part before fitting.') + `</div></div>`;
+}
+function faultList(F) {
+  const qc = fcode(faultQ), words = norm(faultQ).split(' ').filter(Boolean);
+  let list = F;
+  if (faultQ.trim()) list = F.filter(f => fcodes(f[0]).some(c => c.startsWith(qc)) || words.every(w => norm(f[1] + ' ' + f[2]).includes(w)));
+  const shown = faultQ.trim() || faultAll ? list : list.slice(0, 8);
+  let h = shown.map(f => `<div class="fault${qc && fcodes(f[0]).includes(qc) ? ' hit' : ''}"><b>${esc(f[0])}</b><span class="fm">${esc(f[1])}</span>${f[2] ? `<div class="fc">${esc(f[2])}</div>` : ''}</div>`).join('');
+  if (!list.length) h = `<div class="missing">No code matching “${esc(faultQ.trim())}” in this manual.</div>`;
+  if (shown.length < list.length) h += `<div class="btns"><button class="btn" data-faultall="1">Show all ${list.length} codes</button></div>`;
+  return h;
+}
+function faultsHtml(b, f) {
+  if (!f || !f.F) return '';
+  return `<div class="sec" id="faults"><div class="sech"><h2>Fault codes</h2><span class="note">${f.F.length} in the manual</span></div><div class="card"><div class="inline" style="padding-top:14px"><input id="fq" type="search" placeholder="Type a code, e.g. ${esc(f.F[0][0])}" aria-label="Find a fault code" value="${esc(faultQ)}" autocomplete="off" style="flex:1"></div><div id="flist">${faultList(f.F)}</div>${srcLine(f, f.FR, '')}</div></div>`;
+}
 function checks(id) { return store.get('mf_chk_' + id, []); }
 function serviceHtml(b, f) {
   const S = f && f.S; if (!S) return '';
@@ -312,9 +339,23 @@ function allBoilers() {
 }
 function byId(id) { return allBoilers().find(b => b.id === id); }
 
+const fcode = s => String(s || '').toUpperCase().replace(/[^A-Z0-9]/g, '');
+const fcodes = c => String(c).split(/\s*(?:\/|,|\bor\b)\s*/i).map(fcode).filter(Boolean);
+function faultSearch(text, exactOnly) {
+  const qc = fcode(text); if (!qc) return [];
+  const out = [];
+  for (const b of allBoilers()) {
+    const F = FIG[b.id] && FIG[b.id].F; if (!F) continue;
+    const ex = F.filter(f => fcodes(f[0]).includes(qc));
+    const pre = exactOnly ? [] : F.filter(f => !ex.includes(f) && fcodes(f[0]).some(c => c.startsWith(qc)));
+    if (ex.length || pre.length) out.push({ b, hits: [], faults: [...ex, ...pre], score: ex.length ? 0 : 1 });
+  }
+  return out.sort((a, z) => a.score - z.score || a.b.make.localeCompare(z.b.make) || a.b.r.localeCompare(z.b.r));
+}
 function search(raw) {
   const text = raw.trim();
   if (!text) return [];
+  if (filter === 'fault') return faultSearch(text, false);
   const qd = digits(text), qn = norm(text);
   const gcMode = filter === 'gc' || (filter === 'all' && qd.length >= 3 && qd.length >= text.replace(/[\s-]/g, '').length - 0);
   const out = [];
@@ -357,30 +398,41 @@ function renderPop() {
   clearBtn.hidden = !raw;
   results = search(raw);
   if (!raw.trim()) { closePop(); return; }
+  // in "All", a typed fault code also shows the boilers that use it
+  if (filter === 'all' && raw.trim().length <= 8 && /\d/.test(raw)) {
+    const seen = new Set(results.map(r => r.b.id));
+    results = results.concat(faultSearch(raw, true).filter(r => !seen.has(r.b.id)).slice(0, 4));
+  }
   const gc = results.some(r => r.hits.length);
   const shown = results.slice(0, 8);
   sel = Math.min(sel, shown.length - 1);
-  let h = `<div class="pophead"><span>${results.length ? results.length + (gc ? ' GC number match' : ' boiler') + (results.length === 1 ? '' : (gc ? 'es' : 's')) : 'No matches in the list'}</span><span>${esc(filterName())}</span></div>`;
+  const nm = filter === 'fault' ? (results.length ? results.length + ' boiler' + (results.length === 1 ? '' : 's') + ' with this code' : 'No boiler with that code yet')
+    : results.length ? results.length + (gc ? ' GC number match' : ' boiler') + (results.length === 1 ? '' : (gc ? 'es' : 's')) : 'No matches in the list';
+  let h = `<div class="pophead"><span>${nm}</span><span>${esc(filterName())}</span></div>`;
   h += shown.map((r, i) => {
-    const b = r.b, sub = r.hits.length
+    const b = r.b, sub = r.faults
+      ? r.faults.slice(0, 2).map(f => '<b>' + esc(f[0]) + '</b> · ' + esc(f[1])).join('<br>')
+      : r.hits.length
       ? r.hits.slice(0, 2).map(v => 'GC ' + hl(v[1], raw, true) + (v[0] ? ' · ' + esc(v[0]) : '')).join('<br>')
       : esc(b.t) + (b.v.length ? ' · ' + b.v.length + ' GC no.' : '') + (mine[b.id]?.manuals?.length ? ' · saved' : '');
-    return `<button class="row" role="option" id="opt${i}" aria-selected="${i === sel}" data-go="${esc(b.id)}"><span class="ava">${esc(b.ab)}</span><span class="grow"><span class="rt">${esc(b.make)} ${hl(b.r, raw, false)}</span><br><span class="rs">${sub}</span></span></button>`;
+    return `<button class="row" role="option" id="opt${i}" aria-selected="${i === sel}" data-go="${esc(b.id)}"${r.faults ? ` data-fc="${esc(fcode(raw))}"` : ''}><span class="ava">${esc(b.ab)}</span><span class="grow"><span class="rt">${esc(b.make)} ${hl(b.r, raw, false)}</span><br><span class="rs">${sub}</span></span></button>`;
   }).join('');
-  h += `<a class="more" href="${esc(google(raw + ' boiler installation manual pdf'))}" target="_blank" rel="noopener"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><span class="grow">Not here? Search the web for “${esc(raw.trim())}” manual</span></a>`;
+  if (filter !== 'fault') h += `<a class="more" href="${esc(google(raw + ' boiler installation manual pdf'))}" target="_blank" rel="noopener"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><span class="grow">Not here? Search the web for “${esc(raw.trim())}” manual</span></a>`;
   pop.innerHTML = h;
   pop.hidden = false;
   q.setAttribute('aria-expanded', 'true');
   q.setAttribute('aria-activedescendant', sel >= 0 ? 'opt' + sel : '');
 }
 function closePop() { pop.hidden = true; q.setAttribute('aria-expanded', 'false'); sel = -1; }
-function filterName() { return { all: 'All', make: 'Makes', model: 'Models', gc: 'GC numbers' }[filter]; }
+function filterName() { return { all: 'All', make: 'Makes', model: 'Models', gc: 'GC numbers', fault: 'Fault codes' }[filter]; }
 
 function remember(id) { const rec = store.get('mf_recent', []).filter(x => x !== id); rec.unshift(id); store.set('mf_recent', rec.slice(0, 8)); }
-function open(id) {
+let faultQ = '', faultAll = false, jumpFault = false;
+function open(id, fc) {
   const b = byId(id); if (!b) return;
   closePop(); q.blur();
-  location.hash = 'b-' + id;
+  faultQ = fc || ''; faultAll = false; jumpFault = !!fc;
+  if (location.hash === '#b-' + id) route(); else location.hash = 'b-' + id;
 }
 
 /* ---------- views ---------- */
@@ -432,7 +484,7 @@ function boilerPage(id) {
 
   // figures from the manual
   const f = FIG[id];
-  h += limitsHtml(b, f) + serviceHtml(b, f);
+  h += limitsHtml(b, f) + serviceHtml(b, f) + partsHtml(b, f) + faultsHtml(b, f);
 
   // page shortcuts
   h += `<div class="sec"><div class="sech"><h2>Page shortcuts</h2></div><div class="card"><div class="pages">${(m.pages || []).map((p, i) => `<span class="pg">${esc(p.label)} <b>p.${esc(p.page)}</b>${canSave() ? `<button aria-label="Remove ${esc(p.label)}" data-delpg="${i}">✕</button>` : ''}</span>`).join('') || '<span class="note">Note where the useful bits are, like wiring diagrams or fault codes. Phones usually open PDFs at page 1, so this tells you where to scroll.</span>'}</div>
@@ -482,8 +534,14 @@ function route() {
   document.querySelectorAll('nav.tabs a').forEach(a => a.toggleAttribute('aria-current', false));
   const tab = h.startsWith('b-') || h.startsWith('make-') ? 'home' : h;
   const cur = document.querySelector(`nav.tabs a[data-tab="${tab}"]`); if (cur) cur.setAttribute('aria-current', 'page');
-  if (h.startsWith('b-')) { if (byId(h.slice(2))) remember(h.slice(2)); boilerPage(h.slice(2)); }
-  else if (h.startsWith('make-')) home(h.slice(5));
+  if (h.startsWith('b-')) {
+    const id = h.slice(2);
+    if (id !== route.last) { if (!jumpFault) faultQ = ''; faultAll = false; }
+    route.last = id;
+    if (byId(id)) remember(id); boilerPage(id);
+    if (jumpFault) { jumpFault = false; const el = document.getElementById('faults'); if (el) { el.scrollIntoView(); return; } }
+  }
+  else if (h.startsWith('make-')) { route.last = ''; home(h.slice(5)); }
   else if (h === 'saved') savedPage();
   else if (h === 'add') addPage();
   else home();
@@ -561,18 +619,18 @@ q.addEventListener('keydown', e => {
   const n = Math.min(results.length, 8);
   if (e.key === 'ArrowDown' && n) { e.preventDefault(); sel = (sel + 1) % n; renderPop(); }
   else if (e.key === 'ArrowUp' && n) { e.preventDefault(); sel = (sel - 1 + n) % n; renderPop(); }
-  else if (e.key === 'Enter') { e.preventDefault(); const r = results[Math.max(sel, 0)]; if (r) open(r.b.id); }
+  else if (e.key === 'Enter') { e.preventDefault(); const r = results[Math.max(sel, 0)]; if (r) open(r.b.id, r.faults ? fcode(q.value) : ''); }
   else if (e.key === 'Escape') closePop();
 });
 clearBtn.addEventListener('click', () => { q.value = ''; closePop(); clearBtn.hidden = true; q.focus(); });
 document.querySelectorAll('.chip').forEach(c => c.addEventListener('click', () => {
   filter = c.dataset.f;
   document.querySelectorAll('.chip').forEach(x => x.setAttribute('aria-pressed', String(x === c)));
-  q.placeholder = { all: 'e.g. Greenstar 4000 or 47 800 30', make: 'e.g. Vaillant', model: 'e.g. Logic Max', gc: 'e.g. 47 800 30' }[filter];
+  q.placeholder = { all: 'e.g. Greenstar 4000 or 47 800 30', make: 'e.g. Vaillant', model: 'e.g. Logic Max', gc: 'e.g. 47 800 30', fault: 'e.g. F28, L2 or 2910' }[filter];
   q.inputMode = filter === 'gc' ? 'numeric' : 'text';
   q.focus(); if (q.value.trim()) renderPop();
 }));
-pop.addEventListener('click', e => { const b = e.target.closest('[data-go]'); if (b) open(b.dataset.go); });
+pop.addEventListener('click', e => { const b = e.target.closest('[data-go]'); if (b) open(b.dataset.go, b.dataset.fc); });
 document.addEventListener('click', e => { if (!e.target.closest('header')) closePop(); });
 window.addEventListener('hashchange', route);
 
@@ -580,6 +638,7 @@ view.addEventListener('click', async e => {
   const t = e.target.closest('button'); if (!t) return;
   const id = (location.hash.match(/^#b-(.+)$/) || [])[1];
   if (t.dataset.make) { location.hash = 'make-' + t.dataset.make; return; }
+  if (t.dataset.faultall) { faultAll = true; const f = FIG[id], l = document.getElementById('flist'); if (l && f && f.F) l.innerHTML = faultList(f.F); return; }
   if (t.dataset.chkreset && id) { store.set('mf_chk_' + id, []); rerender(); return; }
   if (t.id === 'addman') { fileIn.value = ''; fileIn.click(); return; }
   if (t.dataset.openman !== undefined && id) {
@@ -631,6 +690,12 @@ view.addEventListener('submit', async e => {
     custom[nid] = c;
     try { await save(nid, c); open(nid); } catch (err) { msg.textContent = 'Couldn’t save on this phone. Try again.'; }
   }
+});
+view.addEventListener('input', e => {
+  if (e.target.id !== 'fq') return;
+  const id = (location.hash.match(/^#b-(.+)$/) || [])[1], f = FIG[id];
+  faultQ = e.target.value; const l = document.getElementById('flist');
+  if (l && f && f.F) l.innerHTML = faultList(f.F);
 });
 view.addEventListener('change', e => {
   const c = e.target.closest('[data-chk]'); if (!c) return;
