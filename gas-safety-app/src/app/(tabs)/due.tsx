@@ -5,7 +5,7 @@ import { Badge, Button, EmptyState } from '@/components/controls';
 import { ScreenHeader } from '@/components/screen-header';
 import { MaxContentWidth, Radius, Spacing, useTheme } from '@/constants/theme';
 import { dueLabel, useDueSummary, type DueItem } from '@/lib/due';
-import { formatLongDate } from '@/lib/records';
+import { customerLabel, formatLongDate } from '@/lib/records';
 import { useStore } from '@/lib/store';
 import { sendReminderEmail } from '@/lib/reminder-email';
 import { notify } from '@/lib/ui';
@@ -107,8 +107,8 @@ function DueRow({ item, onRenew, onRemind }: { item: DueItem; onRenew: () => voi
         {(!!r.remindedAt || !r.landlordEmail.trim()) && (
           <Text style={[styles.sub, { color: c.textSecondary }]}>
             {r.remindedAt
-              ? `Landlord emailed ${new Date(r.remindedAt).toLocaleDateString('en-GB')}`
-              : 'No landlord email on this record: add one so reminders can be sent.'}
+              ? `${customerLabel(r)} emailed ${new Date(r.remindedAt).toLocaleDateString('en-GB')}`
+              : `No ${customerLabel(r).toLowerCase()} email on this record: add one so reminders can be sent.`}
           </Text>
         )}
       </View>
@@ -120,7 +120,7 @@ function DueRow({ item, onRenew, onRemind }: { item: DueItem; onRenew: () => voi
           onPress={onRenew}
         />
         <Button
-          label={r.remindedAt ? 'Email again' : 'Email landlord'}
+          label={r.remindedAt ? 'Email again' : `Email ${customerLabel(r).toLowerCase()}`}
           compact
           variant="secondary"
           icon={{ ios: 'envelope', md: 'mail' }}

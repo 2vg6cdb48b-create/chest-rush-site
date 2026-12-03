@@ -22,6 +22,7 @@ import { STATE_LABEL, invoiceState, invoiceTotals, money, stateColor } from '@/l
 import { recordHtml } from '@/lib/record-html';
 import {
   applianceHasFault,
+  customerLabel,
   applianceProblems,
   engineerDetailsOf,
   formatAddress,
@@ -37,7 +38,7 @@ import {
 import { remindersAllowed, remindersSupported } from '@/lib/reminders';
 import { shareRecordPdf } from '@/lib/share-record';
 import { useStore } from '@/lib/store';
-import type { Appliance, Classification, GasRecord } from '@/lib/types';
+import type { Appliance, Classification, CustomerType, GasRecord } from '@/lib/types';
 import { confirm, notify, success } from '@/lib/ui';
 
 const CLASSIFICATIONS: { value: Classification; label: string }[] = [
@@ -51,7 +52,7 @@ type IconPair = { ios: Parameters<typeof Icon>[0]['ios']; md: Parameters<typeof 
 const SECTIONS: Record<SectionKey | 'notes', { title: string; icon: IconPair }> = {
   date: { title: 'Check date', icon: { ios: 'calendar', md: 'event' } },
   property: { title: 'Property', icon: { ios: 'house', md: 'home' } },
-  landlord: { title: 'Landlord / agent', icon: { ios: 'person', md: 'person' } },
+  landlord: { title: 'Landlord, agent or homeowner', icon: { ios: 'person', md: 'person' } },
   appliances: { title: 'Appliances', icon: { ios: 'flame', md: 'local_fire_department' } },
   installation: { title: 'Installation checks', icon: { ios: 'gauge.with.dots.needle.33percent', md: 'speed' } },
   notes: { title: 'Notes', icon: { ios: 'note.text', md: 'notes' } },
@@ -83,6 +84,8 @@ export default function RecordScreen() {
   const record = store.getRecord(id);
   const [showProblems, setShowProblems] = useState(false);
   const [sharing, setSharing] = useState(false);
+  // A homeowner's address is the property's unless they live elsewhere; their own address can be shown and typed in.
+  const [showHomeAddress, setShowHomeAddress] = useState(() => !!record?.landlordAddress.line1.trim());
   // Open the first part still to do; finished parts start folded away.
   const [open, setOpen] = useState<Set<string>>(() => {
     const first = record ? sectionStatus(record).find((s) => !s.done) : undefined;
@@ -115,7 +118,8 @@ export default function RecordScreen() {
   const due = nextDueDate(r.checkDate, r.previousDueDate);
   const problems = issueProblems(r, engineer);
   const issued = r.status === 'issued';
-  const who = r.landlordIsAgent ? 'Agent' : 'Landlord';
+  const who = customerLabel(r);
+  const homeowner = r.customerType === 'homeowner';
   const sections = sectionStatus(r);
   const doneCount = sections.filter((s) => s.done).length;
   const isDone = (k: SectionKey) => sections.find((s) => s.key === k)!.done;
@@ -212,10 +216,12 @@ export default function RecordScreen() {
     date: r.checkDate ? `${formatLongDate(r.checkDate)} · next due ${formatLongDate(r.nextDueDate)}` : 'Not set',
     property: formatAddress(r.property) || 'Address and postcode',
     landlord: r.landlordName.trim()
-      ? r.landlordIsAgent
+      ? r.customerType === 'agent'
         ? `Agent: ${r.landlordName.trim()}${r.ownerName.trim() ? ` · Landlord: ${r.ownerName.trim()}` : ''}`
-        : r.landlordName.trim()
-      : `${who} name and address`,
+        : `${who}: ${r.landlordName.trim()}`
+      : homeowner
+        ? 'Homeowner name'
+        : `${who} name and address`,
     appliances: r.appliances.length
       ? `${r.appliances.length} appliance${r.appliances.length === 1 ? '' : 's'}${r.appliances.some(applianceHasFault) ? ' · defects recorded' : ''}`
       : 'Add each appliance you check',
@@ -394,11 +400,28 @@ export default function RecordScreen() {
                 <Choice
                   options={[
                     { value: 'landlord', label: 'Landlord' },
-                    { value: 'agent', label: 'Managing agent' },
+                    { value: 'agent', label: 'Agent' },
+                    { value: 'homeowner', label: 'Homeowner' },
                   ]}
-                  value={r.landlordIsAgent ? 'agent' : 'landlord'}
-                  onChange={(v) => patch({ landlordIsAgent: v === 'agent' })}
+                  value={r.customerType}
+                  onChange={(customerType: CustomerType) =>
+                    store.updateRecord(r.id, (cur) => ({
+                      ...cur,
+                      customerType,
+                      landlordIsAgent: customerType === 'agent',
+                      // In someone's own home every appliance is theirs, so each gets the full check.
+                      appliances:
+                        customerType === 'homeowner'
+                          ? cur.appliances.map((a) => ({ ...a, landlordsAppliance: 'yes' as const }))
+                          : cur.appliances,
+                    }))
+                  }
                 />
+                {homeowner && (
+                  <Text style={[styles.ownerHint, { color: c.textSecondary, marginTop: 0 }]}>
+                    For someone&apos;s own home. The PDF is a gas safety record, not a landlord record.
+                  </Text>
+                )}
                 <Field label={`${who} name`}>
                   <Input value={r.landlordName} onChangeText={(landlordName) => patch({ landlordName })} autoCapitalize="words" />
                   <Suggestions
@@ -409,6 +432,7 @@ export default function RecordScreen() {
                       if (!from) return;
                       patch({
                         landlordName: from.landlordName,
+                        customerType: from.customerType,
                         landlordIsAgent: from.landlordIsAgent,
                         landlordAddress: { ...from.landlordAddress },
                         landlordPhone: from.landlordPhone,
@@ -419,7 +443,26 @@ export default function RecordScreen() {
                     }}
                   />
                 </Field>
-                <AddressFields value={r.landlordAddress} onChange={(landlordAddress) => patch({ landlordAddress })} />
+                {homeowner && !showHomeAddress ? (
+                  <View style={[styles.sameAddress, { backgroundColor: c.field }]}>
+                    <Icon ios="house" md="home" size={18} color={c.textSecondary} />
+                    <Text style={{ flex: 1, color: c.text, fontSize: 15 }} numberOfLines={2}>
+                      {formatAddress(r.property) ? `Address: ${formatAddress(r.property)} (the property)` : 'Address: same as the property'}
+                    </Text>
+                    <Pressable onPress={() => setShowHomeAddress(true)} hitSlop={8}>
+                      <Text style={{ color: c.primary, fontWeight: '700' }}>Change</Text>
+                    </Pressable>
+                  </View>
+                ) : (
+                  <>
+                    <AddressFields value={r.landlordAddress} onChange={(landlordAddress) => patch({ landlordAddress })} />
+                    {homeowner && (
+                      <Text style={[styles.ownerHint, { color: c.textSecondary, marginTop: -Spacing.sm }]}>
+                        Leave blank if they live at the property.
+                      </Text>
+                    )}
+                  </>
+                )}
                 <TextField label="Phone" value={r.landlordPhone} onChange={(landlordPhone) => patch({ landlordPhone })} keyboardType="phone-pad" />
                 <TextField
                   label="Email"
@@ -429,7 +472,7 @@ export default function RecordScreen() {
                   autoCapitalize="none"
                   hint="Used for the reminder when next year's check is due."
                 />
-                {r.landlordIsAgent && (
+                {r.customerType === 'agent' && (
                   <View style={[styles.owner, { borderTopColor: c.border }]}>
                     <Text style={[styles.ownerTitle, { color: c.text }]}>Landlord (optional)</Text>
                     <Text style={[styles.ownerHint, { color: c.textSecondary }]}>
@@ -756,6 +799,7 @@ const styles = StyleSheet.create({
     elevation: 4,
   },
   ctaText: { fontSize: 17, fontWeight: '800' },
+  sameAddress: { flexDirection: 'row', alignItems: 'center', gap: Spacing.sm, borderRadius: Radius.sm, padding: Spacing.md },
   owner: { borderTopWidth: StyleSheet.hairlineWidth, paddingTop: Spacing.lg, gap: Spacing.md },
   ownerTitle: { fontSize: 16, fontWeight: '700' },
   ownerHint: { fontSize: 13.5, lineHeight: 19, marginTop: -Spacing.sm },

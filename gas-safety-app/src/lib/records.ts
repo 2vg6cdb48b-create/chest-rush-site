@@ -167,6 +167,7 @@ export function newRecord(number: string): GasRecord {
     previousDueDate: '',
     property: emptyAddress(),
     tenantName: '',
+    customerType: 'landlord',
     landlordIsAgent: false,
     landlordName: '',
     landlordAddress: emptyAddress(),
@@ -205,6 +206,7 @@ export function renewalOf(old: GasRecord, number: string): GasRecord {
     nextDueDate: nextDueDate(fresh.checkDate, previousDueDate).date,
     property: { ...old.property },
     tenantName: old.tenantName,
+    customerType: old.customerType,
     landlordIsAgent: old.landlordIsAgent,
     landlordName: old.landlordName,
     landlordAddress: { ...old.landlordAddress },
@@ -321,8 +323,9 @@ export function issueProblems(r: GasRecord, engineer: Engineer): string[] {
   if (!engineer.gasSafeNumber.trim()) p.push('Your Gas Safe registration number (Settings)');
   if (!isIsoDate(r.checkDate)) p.push('Date of the check');
   if (!r.property.line1.trim() || !r.property.postcode.trim()) p.push('Property address and postcode');
-  if (!r.landlordName.trim()) p.push(`${r.landlordIsAgent ? 'Agent' : 'Landlord'} name`);
-  if (!r.landlordAddress.line1.trim()) p.push(`${r.landlordIsAgent ? 'Agent' : 'Landlord'} address`);
+  if (!r.landlordName.trim()) p.push(`${customerLabel(r)} name`);
+  // A homeowner's address is the property's unless another one is given.
+  if (!customerAddress(r).line1.trim()) p.push(`${customerLabel(r)} address`);
   if (r.appliances.length === 0) p.push('At least one appliance');
   r.appliances.forEach((a, i) => {
     const missing = applianceProblems(a);
@@ -396,6 +399,12 @@ export function parseAppData(raw: unknown): AppData {
         id: text(r.id) || newId(),
         property: address(r.property),
         landlordAddress: address(r.landlordAddress),
+        customerType:
+          r.customerType === 'homeowner' || r.customerType === 'agent' || r.customerType === 'landlord'
+            ? r.customerType
+            : r.landlordIsAgent
+              ? 'agent'
+              : 'landlord',
         ownerName: text(r.ownerName),
         ownerAddress: address(r.ownerAddress),
         appliances: Array.isArray(r.appliances)
@@ -539,6 +548,16 @@ export function signatureViewBox(sig: Signature): string {
   return `${minX - pad} ${minY - pad} ${Math.max(1, maxX - minX) + pad * 2} ${Math.max(1, maxY - minY) + pad * 2}`;
 }
 
+/** "Landlord", "Agent" or "Homeowner", for labels. */
+export function customerLabel(r: Pick<GasRecord, 'customerType'>): 'Landlord' | 'Agent' | 'Homeowner' {
+  return r.customerType === 'agent' ? 'Agent' : r.customerType === 'homeowner' ? 'Homeowner' : 'Landlord';
+}
+
+/** The customer's address. For a homeowner left blank, it's the property itself. */
+export function customerAddress(r: Pick<GasRecord, 'customerType' | 'landlordAddress' | 'property'>): Address {
+  return r.customerType === 'homeowner' && !r.landlordAddress.line1.trim() ? r.property : r.landlordAddress;
+}
+
 export type SectionKey = 'date' | 'property' | 'landlord' | 'appliances' | 'installation' | 'signatures';
 
 /** The six parts of a record, in order, and whether each is complete. */
@@ -551,7 +570,7 @@ export function sectionStatus(r: GasRecord): { key: SectionKey; done: boolean }[
   return [
     { key: 'date', done: isIsoDate(r.checkDate) && isIsoDate(r.nextDueDate) },
     { key: 'property', done: !!r.property.line1.trim() && !!r.property.postcode.trim() },
-    { key: 'landlord', done: !!r.landlordName.trim() && !!r.landlordAddress.line1.trim() },
+    { key: 'landlord', done: !!r.landlordName.trim() && !!customerAddress(r).line1.trim() },
     {
       key: 'appliances',
       done: r.appliances.length > 0 && r.appliances.every((a) => applianceProblems(a).length === 0),

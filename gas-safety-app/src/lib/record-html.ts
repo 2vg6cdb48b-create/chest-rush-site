@@ -1,5 +1,7 @@
 import {
   applianceHasFault,
+  customerAddress,
+  customerLabel,
   formatAddress,
   formatUkDate,
   installationHasFault,
@@ -97,15 +99,18 @@ export function recordHtml(r: GasRecord, currentEngineer: Engineer): string {
     defectRows.push(`<tr><td colspan="6" class="none">No gas safety defects identified.</td></tr>`);
   }
 
-  const who = r.landlordIsAgent ? 'Agent' : 'Landlord';
+  const who = customerLabel(r);
+  const homeowner = r.customerType === 'homeowner';
   // With a managing agent, the landlord (owner) can be recorded too.
-  const showOwner = r.landlordIsAgent && !!r.ownerName.trim();
+  const showOwner = r.customerType === 'agent' && !!r.ownerName.trim();
+  // A homeowner's check isn't a landlord's record under Regulation 36.
+  const docTitle = homeowner ? 'Gas Safety Record' : 'Landlord Gas Safety Record';
   const draft = r.status !== 'issued';
 
   return `<!doctype html>
 <html lang="en-GB"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Landlord Gas Safety Record ${esc(r.number)}</title>
+<title>${docTitle} ${esc(r.number)}</title>
 <style>
   @page { size: A4 landscape; margin: 8mm; }
   * { box-sizing: border-box; }
@@ -158,8 +163,8 @@ ${draft ? '<div class="draft">DRAFT</div>' : ''}
   <div class="title">
     ${LOGO}
     <div>
-      <h1>LANDLORD GAS SAFETY RECORD</h1>
-      <p>Gas Safety (Installation and Use) Regulations 1998 — Regulation 36(3)</p>
+      <h1>${docTitle.toUpperCase()}</h1>
+      <p>${homeowner ? 'Domestic gas safety check · Gas Safety (Installation and Use) Regulations 1998' : 'Gas Safety (Installation and Use) Regulations 1998 — Regulation 36(3)'}</p>
     </div>
   </div>
   <div class="meta">
@@ -186,7 +191,7 @@ ${draft ? '<div class="draft">DRAFT</div>' : ''}
   </div></div>
   <div class="box"><h2>${showOwner ? 'Agent and landlord details' : `${who} details`}</h2><div class="in">
     ${field(showOwner ? 'Agent' : 'Name', esc(r.landlordName))}
-    ${field(showOwner ? 'Agent address' : 'Address', lines(formatAddress(r.landlordAddress)))}
+    ${field(showOwner ? 'Agent address' : 'Address', lines(formatAddress(customerAddress(r))))}
     ${field('Phone', esc(r.landlordPhone))}
     ${field('Email', esc(r.landlordEmail))}
     ${showOwner ? field('Landlord', esc(r.ownerName)) : ''}
@@ -197,7 +202,7 @@ ${draft ? '<div class="draft">DRAFT</div>' : ''}
 <div class="sec"><h2>Appliance details</h2>
 <table><thead><tr>
   <th>No.</th><th style="width:16%">Location</th><th style="width:15%">Appliance type</th><th style="width:15%">Make</th><th style="width:15%">Model</th>
-  <th>Landlord's appliance</th><th>Appliance inspected</th><th>Flue type<br>(RS / OF / FL)</th>
+  <th>${homeowner ? 'Homeowner’s appliance' : 'Landlord’s appliance'}</th><th>Appliance inspected</th><th>Flue type<br>(RS / OF / FL)</th>
 </tr></thead><tbody>${detailRows}</tbody></table></div>
 
 <div class="sec"><h2>Inspection details</h2>
@@ -226,7 +231,7 @@ ${draft ? '<div class="draft">DRAFT</div>' : ''}
 ${r.notes.trim() ? `<div class="sec"><h2>Notes</h2><div class="notes">${esc(r.notes)}</div></div>` : ''}
 
 <div class="sec"><h2>Declaration and signatures</h2>
-  <div class="decl">The appliances and flues listed above have been checked for safety in accordance with Regulation 36(3) of the Gas Safety (Installation and Use) Regulations 1998. The check included an examination of the matters in Regulation 26(9): the effectiveness of any flue, the supply of combustion air, the operating pressure and/or heat input (or combustion performance), and the operation of each appliance to ensure its safe functioning.</div>
+  <div class="decl">The appliances and flues listed above have been checked for safety${homeowner ? '' : ' in accordance with Regulation 36(3) of the Gas Safety (Installation and Use) Regulations 1998'}. The check included an examination of the matters in Regulation 26(9): the effectiveness of any flue, the supply of combustion air, the operating pressure and/or heat input (or combustion performance), and the operation of each appliance to ensure its safe functioning.</div>
   <div class="signs">
     <div class="sigbox">
       <div class="sigline">${signatureSvg(r.engineerSignature)}</div>
@@ -241,7 +246,7 @@ ${r.notes.trim() ? `<div class="sec"><h2>Notes</h2><div class="notes">${esc(r.no
 
 <div class="small">
   <span>Key: RS room sealed · OF open flue · FL flueless · AR At Risk · ID Immediately Dangerous (IGEM/G/11) · N/A not applicable.</span>
-  <span>Landlord: give a copy to each existing tenant within 28 days of the check, and to new tenants before they move in. Keep this record until two further checks have been made.</span>
+  <span>${homeowner ? 'Keep this record. Have your gas appliances safety checked every year by a Gas Safe registered engineer.' : 'Landlord: give a copy to each existing tenant within 28 days of the check, and to new tenants before they move in. Keep this record until two further checks have been made.'}</span>
 </div>
 </div></body></html>`;
 }

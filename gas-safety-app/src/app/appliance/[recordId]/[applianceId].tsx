@@ -155,6 +155,7 @@ export default function ApplianceScreen() {
               placeholder={catalogueMake ? `e.g. ${catalogue[catalogueMake][0] ?? 'model'} (or Unknown)` : 'Model (or Unknown)'}
               hint={catalogueMake && catalogue[catalogueMake].length ? 'Pick the range, then add the output if you like, e.g. 30kW.' : undefined}
             />
+            {record.customerType !== 'homeowner' && (
             <CheckRow
               label="Landlord's appliance"
               kind="yesNo"
@@ -165,6 +166,7 @@ export default function ApplianceScreen() {
               }
               hint={a.landlordsAppliance === 'no' ? "Tenant's own appliance: a visual check only. Record anything unsafe you see." : undefined}
             />
+            )}
             <CheckRow label="Appliance inspected" kind="yesNo" neutral value={a.inspected} onChange={(inspected) => patch({ inspected })} />
             <Field label="Flue type">
               <Choice options={FLUES} value={a.flueType === 'na' ? '' : a.flueType} onChange={(flueType) => patch({ flueType })} />
