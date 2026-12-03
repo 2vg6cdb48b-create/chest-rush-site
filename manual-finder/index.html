@@ -98,6 +98,18 @@ nav.tabs{position:fixed;left:0;right:0;bottom:0;background:var(--card);border-to
 nav.tabs a{display:flex;flex-direction:column;align-items:center;gap:2px;font-size:12px;color:var(--sub);text-decoration:none;min-width:88px;padding:6px 0}
 nav.tabs a[aria-current=page]{color:var(--flameText);font-weight:700}
 .src{font-size:12px;color:var(--sub);padding:10px 16px;border-top:1px solid var(--line);overflow-wrap:anywhere}
+.subh{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 16px 4px;font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--sub);border-top:1px solid var(--line)}
+.card>.subh:first-child{border-top:0}
+td.num{font:700 15px 'Space Grotesk',sans-serif}
+td.na{font:italic 400 13px Inter,sans-serif;color:var(--sub)}
+.tag{display:inline-block;margin-left:6px;padding:1px 7px;border-radius:9px;background:var(--tint);color:var(--flameText);font-size:11px;font-weight:700;vertical-align:1px;white-space:nowrap}
+.lim tr.comm td{color:var(--sub)}
+ul.plain{margin:0;padding:4px 16px 12px 34px;font-size:15px}
+ul.plain li{margin:4px 0}
+.tick{display:flex;gap:12px;align-items:flex-start;padding:10px 16px;border-top:1px solid var(--line);min-height:52px;cursor:pointer;font-size:15px}
+.tick input{width:24px;height:24px;flex:none;margin:0;accent-color:var(--flame)}
+.tick.done span{text-decoration:line-through;color:var(--sub)}
+.missing{padding:14px 16px;font-size:14px;color:var(--sub)}
 @media(max-width:420px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(prefers-reduced-motion:no-preference){.pop{animation:drop .14s ease-out}@keyframes drop{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}}
 </style>
@@ -242,6 +254,50 @@ let mine = {};     // id -> saved data (manuals, pages, note)
 let idb = null;
 const writing = {};
 
+/* ---------- manual figures (figures.json, built from the official manuals) ---------- */
+let FIG = {};      // id -> { m: manual, L: limits, S: servicing, ... }
+const NA = 'not stated in manual';
+fetch('figures.json').then(r => r.ok ? r.json() : null).then(j => { if (j && j.b) { FIG = j.b; rerender(); } }).catch(() => {});
+const cell = v => { const t = String(v ?? '').trim() || NA; return t.toLowerCase() === NA ? `<td class="na">${NA}</td>` : `<td class="num">${esc(t)}</td>`; };
+function srcLine(f, ref, extra) {
+  const m = f.m || {};
+  const name = esc(m.title || 'Manufacturer’s manual') + (m.edition ? ' (' + esc(m.edition) + ')' : '');
+  return `<div class="src">Source: ${safeUrl(m.url) ? `<a href="${esc(m.url)}" target="_blank" rel="noopener">${name}</a>` : name}${ref ? ', ' + esc(ref) : ''}.${extra ? ' ' + extra : ''}</div>`;
+}
+function limitsHtml(b, f) {
+  const L = f && f.L;
+  if (!L || !L.rows || !L.rows.length) {
+    if (b.custom) return '';
+    return `<div class="sec"><div class="sech"><h2>Analyser limits</h2></div><div class="card"><div class="missing">Not added for this model yet. Check the combustion section of the manual.</div></div></div>`;
+  }
+  const main = L.rows.filter(r => r[3] !== 'commissioning'), comm = L.rows.filter(r => r[3] === 'commissioning');
+  const tr = (r, cls) => `<tr${cls ? ` class="${cls}"` : ''}><td>${esc(r[0])}${r[3] === 'service' ? '<span class="tag">Service limit</span>' : ''}</td>${cell(r[1])}${cell(r[2])}</tr>`;
+  let h = `<div class="sec" id="limits"><div class="sech"><h2>Analyser limits</h2><span class="note">Natural gas</span></div><div class="card lim"><table><thead><tr><th>Check</th><th>Max rate</th><th>Min rate</th></tr></thead><tbody>${main.map(r => tr(r)).join('')}</tbody></table>`;
+  if (comm.length) h += `<div class="subh">Commissioning limit, for reference</div><table><tbody>${comm.map(r => tr(r, 'comm')).join('')}</tbody></table>`;
+  if ((L.notes || []).length) h += `<ul class="plain">${L.notes.map(n => `<li>${esc(n)}</li>`).join('')}</ul>`;
+  h += srcLine(f, L.ref, 'If a reading is over the service limit, the boiler needs servicing. Check the manual if in doubt.');
+  return h + `</div></div>`;
+}
+function serviceUrl(b, f) {
+  const S = f && f.S, m = f && f.m;
+  if (S && m && safeUrl(m.url) && +S.page > 0) return m.url.replace(/#.*$/, '') + '#page=' + (+S.page);
+  return '';
+}
+function checks(id) { return store.get('mf_chk_' + id, []); }
+function serviceHtml(b, f) {
+  const S = f && f.S; if (!S) return '';
+  const url = serviceUrl(b, f), done = checks(b.id);
+  let h = `<div class="sec" id="service"><div class="sech"><h2>Servicing</h2></div><div class="card">`;
+  if (url) h += `<a class="doc main" href="${esc(url)}" target="_blank" rel="noopener"><span class="pdf">PDF</span><span class="grow"><b>How to service</b><br><span style="font-size:13px">Opens the manual at ${esc(S.ref || 'page ' + S.page)}</span></span></a>`;
+  if ((S.replace || []).length) h += `<div class="subh">Replace on a service</div><ul class="plain">${S.replace.map(x => `<li>${esc(x)}</li>`).join('')}</ul>`;
+  if ((S.check || []).length) {
+    h += `<div class="subh"><span>Service checklist · ${done.length}/${S.check.length}</span>${done.length ? '<button class="btn sm" data-chkreset="1">New visit</button>' : ''}</div>`;
+    h += S.check.map((x, i) => `<label class="tick${done.includes(i) ? ' done' : ''}"><input type="checkbox" data-chk="${i}"${done.includes(i) ? ' checked' : ''}><span>${esc(x)}</span></label>`).join('');
+  }
+  h += srcLine(f, S.ref, url ? 'If it opens at page 1, scroll to page ' + esc(String(S.page)) + ' of the PDF.' : '');
+  return h + `</div></div>`;
+}
+
 const store = {
   get(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch (e) { return d; } },
   set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
@@ -373,6 +429,10 @@ function boilerPage(id) {
   }
   if (!saved.length && !b.d.length) h += `<div class="empty">No direct manual link yet. Use the searches below, download the PDF, then add it here.</div>`;
   h += `<div class="btns">${canSave() ? `<button class="btn pri" id="addman">Add manual from phone</button>` : `<span class="note">${esc(saveNote())}</span>`}</div><div id="upmsg"></div></div></div>`;
+
+  // figures from the manual
+  const f = FIG[id];
+  h += limitsHtml(b, f) + serviceHtml(b, f);
 
   // page shortcuts
   h += `<div class="sec"><div class="sech"><h2>Page shortcuts</h2></div><div class="card"><div class="pages">${(m.pages || []).map((p, i) => `<span class="pg">${esc(p.label)} <b>p.${esc(p.page)}</b>${canSave() ? `<button aria-label="Remove ${esc(p.label)}" data-delpg="${i}">✕</button>` : ''}</span>`).join('') || '<span class="note">Note where the useful bits are, like wiring diagrams or fault codes. Phones usually open PDFs at page 1, so this tells you where to scroll.</span>'}</div>
@@ -520,6 +580,7 @@ view.addEventListener('click', async e => {
   const t = e.target.closest('button'); if (!t) return;
   const id = (location.hash.match(/^#b-(.+)$/) || [])[1];
   if (t.dataset.make) { location.hash = 'make-' + t.dataset.make; return; }
+  if (t.dataset.chkreset && id) { store.set('mf_chk_' + id, []); rerender(); return; }
   if (t.id === 'addman') { fileIn.value = ''; fileIn.click(); return; }
   if (t.dataset.openman !== undefined && id) {
     const f = await manualFile(id, +t.dataset.openman);
@@ -570,6 +631,13 @@ view.addEventListener('submit', async e => {
     custom[nid] = c;
     try { await save(nid, c); open(nid); } catch (err) { msg.textContent = 'Couldn’t save on this phone. Try again.'; }
   }
+});
+view.addEventListener('change', e => {
+  const c = e.target.closest('[data-chk]'); if (!c) return;
+  const id = (location.hash.match(/^#b-(.+)$/) || [])[1]; if (!id) return;
+  const i = +c.dataset.chk, cur = checks(id).filter(x => x !== i);
+  if (c.checked) cur.push(i);
+  store.set('mf_chk_' + id, cur); rerender();
 });
 let noteTimer;
 view.addEventListener('input', e => {
