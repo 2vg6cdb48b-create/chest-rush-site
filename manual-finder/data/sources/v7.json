@@ -1,0 +1,301 @@
+{
+ "id": "v7",
+ "new": null,
+ "addGc": [],
+ "manual": {
+  "url": "https://professional.vaillant.co.uk/downloads/z/ecotec/ecotec-installation-servicing-2007-372783.pdf",
+  "title": "Vaillant ecoTEC Instructions for installation and servicing (ecoTEC plus 612/615/618/624/630/637, 824/831/837, ecoTEC pro 24/28)",
+  "edition": "839592_06 (2007 edition on Vaillant's archive)",
+  "official": true
+ },
+ "limits": {
+  "rows": [
+   {
+    "check": "CO2 (%) appliance front closed",
+    "max": "9.2 ± 1.0 (full load, after 5 min)",
+    "min": "not stated in manual",
+    "kind": ""
+   },
+   {
+    "check": "CO2 (%) appliance front removed",
+    "max": "9.0 ± 1.0 (full load, after 5 min)",
+    "min": "not stated in manual",
+    "kind": ""
+   },
+   {
+    "check": "CO (ppm)",
+    "max": "under 250 (full load)",
+    "min": "not stated in manual",
+    "kind": ""
+   },
+   {
+    "check": "CO/CO2 ratio",
+    "max": "not stated in manual",
+    "min": "not stated in manual",
+    "kind": ""
+   }
+  ],
+  "notes": [
+   "Table 9.2 'Factory gas settings', natural gas (H). Full load mode: press '+' and '-' together; wait at least 5 minutes; measure at the flue gas measuring nozzle.",
+   "If needed, set the CO2 to the 'front removed' value with the adjusting screw: left = higher CO2, right = lower; natural gas in 1/8 turn steps, waiting about 1 minute after each.",
+   "The manual says CO2 checking/adjustment is required after replacing the gas valve, gas conversion, or if incorrect combustion is suspected.",
+   "Annual inspection (Table 7.1): check combustion by measuring CO and CO2 and compare with Table 9.2; if outside tolerance, carry out the maintenance column. If no analyser is available, check the ignition and burner flame picture through the sight glass.",
+   "No CO/CO2 ratio and no Benchmark flow-chart limits are printed in this edition."
+  ],
+  "ref": "Section 9.7 Check CO2 content and if necessary set, pages 51-52 (PDF pages 51-52, Table 9.2 on page 52); Table 7.1, page 38 (PDF page 38)",
+  "quote": "CO2 after 5 min. full load mode with appliance front closed 9.2 ±1,0 Vol.–% | CO2 after 5 min. full load mode with appliance front removed 9.0 ±1,0 Vol.–% | Set for Wobbe-Index W0 15 kWh/m3 | CO value with full load < 250 ppm | Table 9.2 Factory gas settings"
+ },
+ "gas": {
+  "inlet": "Inlet gas working pressure required (G20, natural gas) 20 mbar; do not proceed or put into service if the inlet working pressure lies outside the 17–25 mbar range",
+  "rates": [
+   {
+    "size": "plus 612",
+    "max": "1.29 m³/h nominal (+5% 1.36, −10% 1.16)",
+    "min": "not stated in manual"
+   },
+   {
+    "size": "plus 615",
+    "max": "1.62 m³/h nominal (+5% 1.70, −10% 1.46)",
+    "min": "not stated in manual"
+   },
+   {
+    "size": "plus 618",
+    "max": "1.95 m³/h nominal (+5% 2.04, −10% 1.75)",
+    "min": "not stated in manual"
+   },
+   {
+    "size": "plus 624",
+    "max": "2.59 m³/h nominal (+5% 2.72, −10% 2.33)",
+    "min": "not stated in manual"
+   },
+   {
+    "size": "plus 630",
+    "max": "3.24 m³/h nominal (+5% 3.40, −10% 2.91)",
+    "min": "not stated in manual"
+   },
+   {
+    "size": "plus 637",
+    "max": "4.00 m³/h nominal (+5% 4.20, −10% 3.60)",
+    "min": "not stated in manual"
+   },
+   {
+    "size": "plus 824",
+    "max": "2.49 m³/h nominal (+5% 2.61, −10% 2.24)",
+    "min": "not stated in manual"
+   },
+   {
+    "size": "plus 831",
+    "max": "3.34 m³/h nominal (+5% 3.51, −10% 3.01)",
+    "min": "not stated in manual"
+   },
+   {
+    "size": "plus 837",
+    "max": "4.00 m³/h nominal (+5% 4.20, −10% 3.60)",
+    "min": "not stated in manual"
+   },
+   {
+    "size": "pro 24",
+    "max": "2.49 m³/h nominal (+5% 2.61, −10% 2.24)",
+    "min": "not stated in manual"
+   },
+   {
+    "size": "pro 28",
+    "max": "3.03 m³/h nominal (+5% 3.18, −10% 2.72)",
+    "min": "not stated in manual"
+   }
+  ],
+  "ref": "Table 5.1 Gas rates and section 5.9.2, page 34 (PDF page 34); Technical data, pages 6-7 (PDF pages 6-7)",
+  "quote": "Inlet gas working pressure required (G20, natural gas) 20 mbar | DO NOT proceed with adjustment or attempt to put the unit into service if the inlet working pressure lies outside the 17–25 mbar range. | Table 5.1 Gas rates, natural gas in m3/h nominal/+5%/-10%: 612 1.29/1.36/1.16; 615 1.62/1.70/1.46; 618 1.95/2.04/1.75; 624 2.59/2.72/2.33; 630 3.24/3.40/2.91; 637 4.00/4.20/3.60; 824 2.49/2.61/2.24; 831 3.34/3.51/3.01; 837 4.00/4.20/3.60; pro 24 2.49/2.61/2.24; pro 28 3.03/3.18/2.72"
+ },
+ "service": {
+  "pdfPage": 37,
+  "ref": "Section 7 Inspection and maintenance, page 37; Table 7.1 Inspection and maintenance steps, page 38",
+  "replace": [
+   "Burner door seal and self-locking nuts on the burner module: replace each time the module is removed (fit a new burner door seal kit)",
+   "Burner flange insulation on the burner module: replace if damaged (printed: 'If the burner flange insulation on the burner module shows any signs of damage other small cracks it must also be replaced')",
+   "Gas supply to gas valve: refit with a new sealing washer",
+   "Burner: replace if the surface is damaged (it is maintenance-free, no cleaning)"
+  ],
+  "checklist": [
+   "Initial inspection: flue, pipework, electrical connections, air supply/ventilation, radiator valves and leaks",
+   "Check the air/gas flue system is not blocked, damaged and is fitted correctly",
+   "Measure the gas rate and compare with Table 5.1",
+   "Check combustion (CO and CO2) against Table 9.2, or the flame picture through the sight glass",
+   "Isolate electrics, gas and water; inspect heat exchanger area for corrosion, sooting or damage",
+   "If maintenance is needed: remove the burner module, clean the primary heat exchanger (water, vinegar if required), fit a new burner door seal kit, refit and tighten the nuts",
+   "Check electrical connections and the expansion vessel charge",
+   "Clean the condensate trap and hose; refill to about 10 mm below the upper edge",
+   "Reopen valves, test run heating and hot water, bleed; re-pressurise to 1.0-2.0 bar",
+   "Re-measure gas rate and re-check CO and CO2 against Table 9.2",
+   "Check for leaks and complete the Benchmark checklist"
+  ]
+ },
+ "parts": [],
+ "partsNote": "The manual prints no part numbers. Check Vaillant spares for the boiler’s type number (on the data badge).",
+ "faults": [
+  {
+   "code": "F. 0",
+   "meaning": "Flow-NTC open circuit",
+   "check": "Cause: NTC broken, NTC cable broken, defective connection at NTC, defective connection at electronics"
+  },
+  {
+   "code": "F. 1",
+   "meaning": "Return-NTC open circuit",
+   "check": "Cause: NTC broken, NTC cable broken, defective connection at NTC, defective connection at electronics"
+  },
+  {
+   "code": "F.10",
+   "meaning": "Flow NTC short circuit",
+   "check": "Cause: NTC defective, short circuit in cable harness, cable/casing shortcut"
+  },
+  {
+   "code": "F.11",
+   "meaning": "Return NTC short circuit",
+   "check": "Cause: NTC defective, short circuit in cable harness, cable/casing shortcut"
+  },
+  {
+   "code": "F.13",
+   "meaning": "Tank NTC short circuit",
+   "check": "Cause: NTC defective, short circuit in cable harness, cable/casing shortcut"
+  },
+  {
+   "code": "F.20",
+   "meaning": "Safety temperature limiter by NTC activated",
+   "check": "Cause: Flow-NTC not correctly thermal-connected or defective; appliance does not shut down"
+  },
+  {
+   "code": "F.22",
+   "meaning": "Dry fire",
+   "check": "Cause: Too little water in the appliance, water pressure sensor defective, cable to pump or water sensor defective, pump blocked or defective, pump output too low"
+  },
+  {
+   "code": "F.23",
+   "meaning": "Water shortage, temperature difference between flow and return NTC too large",
+   "check": "Cause: Pump blocked or defective, pump output too low, flow and return NTC interchanged"
+  },
+  {
+   "code": "F.24",
+   "meaning": "Water shortage, temperature rise too quick",
+   "check": "Cause: Pump blocked, insufficient pump output, air in appliance, water pressure too low"
+  },
+  {
+   "code": "F.25",
+   "meaning": "Interruption in the compact thermal module cable harness",
+   "check": "Cause: Compact thermal module cable harness defective"
+  },
+  {
+   "code": "F.27",
+   "meaning": "Incorrect sensing of flame",
+   "check": "Cause: Flame detector defective"
+  },
+  {
+   "code": "F.28",
+   "meaning": "Appliance does not start: Attempts to ignite during start failed",
+   "check": "Cause: Faults in the gas supply (gas meter or gas pressure detector defective, air in gas, gas flow pressure too low, fire protection tap has disengaged); faults in the gas valve, wrong gas setting, igniter (ignition transformer, ignition cable, ignition plug) defective, ionisation current stopped (cable, electrode), faulty earthing in appliance, electronics defective"
+  },
+  {
+   "code": "F.29",
+   "meaning": "Flame goes off during operation and subsequent ignition attempts failed",
+   "check": "Cause: Gas supply temporarily stopped, faulty earthing of appliance"
+  },
+  {
+   "code": "F.32",
+   "meaning": "Fan speed variation",
+   "check": "Cause: Fan blocked, plug not inserted correctly on fan, hall sensor defective, fault in cable harness, electronics defective"
+  },
+  {
+   "code": "F.49",
+   "meaning": "eBUS undervoltage",
+   "check": "Cause: Short circuit on eBUS, overload on eBUS or two power sources on eBUS with different polarity"
+  },
+  {
+   "code": "F.61",
+   "meaning": "Gas-valve control defective",
+   "check": "Cause: Short circuit/earth (ground) leak in cable harness to gas valves, gas valve assembly defective (earth/ground leak from coils), electronic control system defective"
+  },
+  {
+   "code": "F.62",
+   "meaning": "Gas valve shutoff delay",
+   "check": "Cause: Gas valve leaking, electronics defective"
+  },
+  {
+   "code": "F.63",
+   "meaning": "EEPROM error",
+   "check": "Cause: Electronics defective"
+  },
+  {
+   "code": "F.64",
+   "meaning": "Electronics/NTC fault",
+   "check": "Cause: Short-circuit in flow or return NTC or electronics defective"
+  },
+  {
+   "code": "F.65",
+   "meaning": "Electronics temperature too high",
+   "check": "Cause: Electronics too hot due to external effect, electronics defective"
+  },
+  {
+   "code": "F.67",
+   "meaning": "Flame detector input signal is outside the limits (0 or 5 V)",
+   "check": "Cause: Electronics defective"
+  },
+  {
+   "code": "F.70",
+   "meaning": "No valid DSN in display and/or mainboard",
+   "check": "Cause: Spare part failure: display and mainboard interchanged at same time and device specific number not adjusted"
+  },
+  {
+   "code": "F.71",
+   "meaning": "Flow NTC reports constant value (stuck at)",
+   "check": "Cause: Flow NTC is defective"
+  },
+  {
+   "code": "F.72",
+   "meaning": "Flow and/or return NTC fault",
+   "check": "Cause: Flow and/or return NTC is defective (tolerances too big)"
+  },
+  {
+   "code": "F.73",
+   "meaning": "Water pressure sensor signal out of range (too low)",
+   "check": "Cause: Cable to water pressure sensor is broken or has a short-circuit at 0 V or water pressure sensor defective"
+  },
+  {
+   "code": "F.74",
+   "meaning": "Water pressure sensor signal out of range (too high)",
+   "check": "Cause: Cable to water pressure sensor has a short-circuit at 5 V / 24 V or internal fault in water pressure sensor"
+  },
+  {
+   "code": "F.75",
+   "meaning": "No pressure rise was detected on turning on the pump",
+   "check": "Cause: Water pressure sensor or/and pump defective; air in the heating system, quick bleeder defective; too little water in appliance; check adjustable by-pass; connect external expansion vessel to return"
+  },
+  {
+   "code": "F.76",
+   "meaning": "Overheating protection on primary heat exchanger triggered",
+   "check": "Cause: Cable or cable connection of fuse in the primary heat exchanger defective, or primary heat exchanger defective"
+  },
+  {
+   "code": "F.77",
+   "meaning": "Condensate pump or feedback of accessory blocks heating",
+   "check": "Cause: Condensate pump defective or flue flap feedback triggered"
+  },
+  {
+   "code": "F.78",
+   "meaning": "Wrong configuration with accessory",
+   "check": "Cause: Link box VR65 connected to combination boiler"
+  },
+  {
+   "code": "con",
+   "meaning": "No communication to mainboard",
+   "check": "Cause: Connection error display mainboard"
+  }
+ ],
+ "faultsRef": "Section 8.1.3, Table 8.4 Error codes, page 47 (PDF page 47)",
+ "gaps": [
+  "Used the 2007 edition (839592_06) from Vaillant's archive instead of the app's 2006/2004 links, because only the 2007 edition prints exactly the app's GC list (incl. pro 24 = 47-044-36, 837 = 47-044-33, 637 = 41-044-49).",
+  "The app's 2006 manual lists different GCs: ecoTEC plus 837 = 47-044-35 and ecoTEC plus 637 = 41-044-52, and has no pro 24; the 2004 manual covers 612-630, 824, 831 and pro 28 only. Not added to addGc; check the data plate.",
+  "No CO/CO2 ratio and no minimum-rate CO2 in this edition.",
+  "No minimum gas rate in m³/h.",
+  "Spare part numbers are for ecoTEC pro 24/28 only and the catalogue's VUW 246/3-3 / 286/3-3 type numbers are not printed in the installation manual; the mapping to the app's pro 24/28 is by name and date, so treat them as a pointer to check.",
+  "Review: part numbers from the pro 24/28 spares catalogue dropped (matched by name only)."
+ ]
+}

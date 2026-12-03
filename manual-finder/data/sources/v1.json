@@ -1,0 +1,403 @@
+{
+ "id": "v1",
+ "new": null,
+ "addGc": [],
+ "manual": {
+  "url": "https://camdocs.camden.gov.uk/CMWebDrawer/Record/8296604/file/document",
+  "title": "Vaillant Installation and maintenance instructions ecoTEC plus VU, VUW ..6/5-5 (GB, IE)",
+  "edition": "0020244997_02 (28.03.2018)",
+  "official": true
+ },
+ "limits": {
+  "rows": [
+   {
+    "check": "CO2 (%) front casing closed",
+    "max": "9.2 ± 1.0 (full load, after 5 minutes)",
+    "min": "not stated in manual",
+    "kind": ""
+   },
+   {
+    "check": "CO2 (%) front casing removed",
+    "max": "9.0 ± 1.0 (full load, after 5 minutes)",
+    "min": "not stated in manual",
+    "kind": ""
+   },
+   {
+    "check": "O2 (%) front casing closed",
+    "max": "4.5 ± 1.8 (full load, after 5 minutes)",
+    "min": "not stated in manual",
+    "kind": ""
+   },
+   {
+    "check": "CO (ppm)",
+    "max": "250 or less (full load)",
+    "min": "not stated in manual",
+    "kind": "service"
+   },
+   {
+    "check": "CO (ppm)",
+    "max": "under 350",
+    "min": "under 350",
+    "kind": "commissioning"
+   },
+   {
+    "check": "CO/CO2 ratio",
+    "max": "0.0031 or less",
+    "min": "not stated in manual",
+    "kind": "service"
+   },
+   {
+    "check": "CO/CO2 ratio",
+    "max": "under 0.004",
+    "min": "under 0.004",
+    "kind": "commissioning"
+   }
+  ],
+  "notes": [
+   "Set values are for G20 natural gas. Run check programme P.01 (full load), wait at least 5 minutes, measure CO2 and CO/CO2 at the flue gas analysis point.",
+   "The CO2 is adjusted with the front casing removed (screw under the covering cap on the air intake pipe; anti-clockwise = higher CO2). Natural gas: adjust in 1-turn steps and wait about 1 minute after each.",
+   "If an adjustment is not possible in the specified range, do not start up the product; inform Customer Service.",
+   "Section 10.11 (completing maintenance) says to check gas flow pressure and check/adjust the CO2 content using the same table (page 24).",
+   "The 'service' rows are the manufacturer's set-value table (section 7.15.5), which section 10.11 uses after maintenance. The 'commissioning' rows come from the Benchmark commissioning flow chart in the appendix.",
+   "Flue integrity (flow chart): at the air inlet test point O2 should be 20.6% or more and CO2 under 0.2%. Section 7.15.2: if CO or CO2 is found in the supply air, find the flue leak or recirculation; do not start up if it cannot be fixed.",
+   "The flow chart's re-check box (after checking seals) is printed as 'CO less than 335ppm' while the other boxes say 350ppm; recorded as printed.",
+   "The table gives full-load figures only; no minimum-rate CO2 is given."
+  ],
+  "ref": "Section 7.15.5 Checking the CO2 content, pages 24-25 (PDF pages 24-25); Section 10.11, page 36 (PDF page 36); Appendix commissioning flow chart, page 60 (PDF page 60)",
+  "quote": "CO₂ after 5 minutes in full load mode with front casing closed Vol.–% 9.2 ± 1.0 | CO₂ after 5 minutes in full load mode with front casing removed Vol.–% 9.0 ± 1.0 | O₂ after 5 minutes in full load mode with front casing closed Vol.–% 4.5 ± 1.8 | CO value with full load ppm ≤ 250 | CO/CO₂ ≤ 0.0031 | Flow chart: 'Is CO less than 350ppm and CO/CO2 ratio less than 0.004'"
+ },
+ "gas": {
+  "inlet": "20 mbar nominal (G20 natural gas flow pressure 2.0 kPa (20.0 mbar)); permissible gas flow pressure 1.3 to 2.3 kPa (13.0 to 23.0 mbar), measured at the gas valve measuring nipple at full load (P.01)",
+  "rates": [
+   {
+    "size": "825 (VUW 196/5-5)",
+    "max": "2.7 m³/h",
+    "min": "not stated in manual (min heat input 4.0 kW)"
+   },
+   {
+    "size": "832 (VUW 246/5-5)",
+    "max": "3.4 m³/h",
+    "min": "not stated in manual (min heat input 5.5 kW)"
+   },
+   {
+    "size": "835 (VUW 306/5-5)",
+    "max": "3.8 m³/h",
+    "min": "not stated in manual (min heat input 6.2 kW)"
+   },
+   {
+    "size": "838 (VUW 286/5-5)",
+    "max": "4.2 m³/h",
+    "min": "not stated in manual (min heat input 6.8 kW)"
+   },
+   {
+    "size": "938 (VUI 286/5-5) - from separate manual 0020244998_06",
+    "max": "4.2 m³/h",
+    "min": "not stated in manual"
+   }
+  ],
+  "ref": "Technical data - General, pages 63-64 (PDF pages 63-64); Section 7.15.4 Checking the gas flow pressure, page 24 (PDF page 24); Section 7.15.3 gas flow rate table, page 23 (PDF page 23). 938: 0020244998_06 Technical data, page 8 (PDF page 8)",
+  "quote": "G20 natural gas flow pressure 2.0 kPa (20.0 mbar) | Gas flow rate at 15 °C and 1013 mbar (based on hot water generation, if applicable), G20: 2.7 m³/h (825), 3.4 m³/h (832), 3.8 m³/h (835), 4.2 m³/h (838) | Permissible gas flow pressure for operation with G20 natural gas: 1.3 … 2.3 kPa (13.0 … 23.0 mbar) | Gas rate check table (Qnw from data plate: Nom./+5%/−10%): 25.7 kW 2.72/2.86/2.45; 30.6 kW 3.24/3.40/2.92; 35.7 kW 3.78/3.97/3.40 m³/h"
+ },
+ "service": {
+  "pdfPage": 33,
+  "ref": "Section 10 Inspection and maintenance, page 33; Appendix H Inspection and maintenance work, page 56",
+  "replace": [
+   "Burner flange seal: replace each time you open the burner flange",
+   "Self-locking nuts on the burner flange: replace each time you open the burner flange",
+   "Insulating mat on the burner flange or back wall of the heat exchanger: replace if damaged",
+   "Gas line seal: reconnect the gas line using a new seal",
+   "Cold water inlet filter: always use new seals; replace the filter if damaged or it cannot be cleaned"
+  ],
+  "checklist": [
+   "Check the air/flue pipe for tightness, damage, fixing and correct set-up",
+   "Check the gas connection pressure at maximum heat input",
+   "Check the CO2 content and, if necessary, adjust it (air index setting)",
+   "Visually check burner door seal and combustion circuit seals",
+   "Remove the compact thermal module and check burner and heat exchanger for damage and dirt",
+   "Clean the heat exchanger (water or up to 5% vinegar for 20 minutes; plastic brush)",
+   "Check the burner surface for damage; fit a new burner flange seal",
+   "Clean the condensate trap and refill it to about 10 mm below the upper edge",
+   "Clean the filter in the cold water inlet (combi)",
+   "Check expansion vessel pre-charge (top up if under 0.075 MPa / 0.75 bar)",
+   "Refit the compact thermal module (nuts cross-wise, 6 Nm) and check for leaks",
+   "Check the gas flow pressure, then re-check CO2 and reset the maintenance interval",
+   "Check the product for gas, flue gas and water leaks"
+  ]
+ },
+ "parts": [],
+ "partsNote": "Manual has no part numbers (it only says to use original Vaillant spare parts); see Vaillant spares.",
+ "faults": [
+  {
+   "code": "F.00",
+   "meaning": "Interruption: Flow sensor",
+   "check": "Check: Flow temperature sensor, plug, cable harness, PCB."
+  },
+  {
+   "code": "F.01",
+   "meaning": "Interruption: Return sensor",
+   "check": "Check: Return temperature sensor, plug, cable harness, PCB."
+  },
+  {
+   "code": "F.02",
+   "meaning": "Interruption: DHW outlet sensor",
+   "check": "On the shift-load cylinder, check (only in conjunction with F.91): Plug, cable harness, temperature sensor."
+  },
+  {
+   "code": "F.03",
+   "meaning": "Interruption: Cylinder sensor",
+   "check": "On the shift-load cylinder, check (only in conjunction with F.91): Temperature sensor plug, temperature sensor, PCB plug, cable harness."
+  },
+  {
+   "code": "F.10",
+   "meaning": "Short circuit: Flow sensor",
+   "check": "Check: NTC plug, cable harness, cable/housing, PCB, NTC sensor."
+  },
+  {
+   "code": "F.11",
+   "meaning": "Short circuit: Return sensor",
+   "check": "Check: NTC plug, cable harness, housing, PCB, NTC sensor."
+  },
+  {
+   "code": "F.12",
+   "meaning": "Short circuit: DHW outlet sensor",
+   "check": "Check (only in conjunction with F.91): NTC plug, cable harness, NTC sensor, PCB."
+  },
+  {
+   "code": "F.13",
+   "meaning": "Short circuit: Cylinder sensor",
+   "check": "1. Check: NTC plug, earth connection, cable harness, NTC sensor, PCB. 2. Check the following on the shift-load cylinder (in conjunction with F.91): NTC plug, earth connection, cable harness, NTC sensor, connection to the PCB."
+  },
+  {
+   "code": "F.20",
+   "meaning": "Safety switch-off: Temperature limiter",
+   "check": "Check: Flow temperature sensor (correct thermal connection), cable harness, sufficient purging."
+  },
+  {
+   "code": "F.22",
+   "meaning": "Safety switch-off: Low water pressure",
+   "check": "1. Check: Plug, cable to heating pump or water pressure sensor, water pressure sensor, heating pump. 2. Activate and purge check programme P.0."
+  },
+  {
+   "code": "F.23",
+   "meaning": "Safety switch-off: Temp.spread too large",
+   "check": "Check: Plug, cable to heating pump/water pressure sensor, air/insufficient water in the heating circuit, flow and return temperature sensor inverted, strainer in the hydraulic block, water pressure sensor, heating pump (sufficient circulation, level 2: D.19, D.14, non-return valve). Activate check programme P.0."
+  },
+  {
+   "code": "F.24",
+   "meaning": "Safety switch-off: Temp. incr. too fast",
+   "check": "Check: Plug, cable to the heating pump, air/insufficient water in the heating circuit, internal air vent (function), heating pump (system pressure too low, temperature gradient too great on heating flow, non-return valve). Activate check programme P.0."
+  },
+  {
+   "code": "F.25",
+   "meaning": "Safety switch-off: Flue temp. too high",
+   "check": "Check: Plug, safety cut-out plug, cable harness, cable to the heating pump, internal air vent (function), flue gas route (blockage, adverse wind conditions, flue pipework too long), insufficient water in heating circuit, heating pump, activate check programme P.0."
+  },
+  {
+   "code": "F.26",
+   "meaning": "Fault: Fuel valve not working",
+   "check": "Check: Gas valve assembly stepper motor (plug, cable, passage for rinsing, voltage), multiple plug, cable harness."
+  },
+  {
+   "code": "F.27",
+   "meaning": "Safety switch-off: Flame simulation",
+   "check": "Check: Gas pressure at upper test opening, monitoring electrode, PCB, gas solenoid valve."
+  },
+  {
+   "code": "F.28",
+   "meaning": "Start-up failure: Ignit. unsuccessful",
+   "check": "Check: Gas stopcock, gas flow pressure, gas valve assembly, air intake pipe (blockage, loosened screw), condensate route (blockage), multiple plug, cable harness, ignition transformer, ignition cable, ignition plug, ignition electrode, monitoring electrode, electronics, earthing, CO₂ setting."
+  },
+  {
+   "code": "F.29",
+   "meaning": "Operating failure: Ignit. unsuccessful",
+   "check": "Check: Flue gas recirculation, condensate route (blockage), earthing, cable to the gas valve assembly and electrode (loose connection)."
+  },
+  {
+   "code": "F.32",
+   "meaning": "Fault: Fan",
+   "check": "Check: Plug, cable harness, fan (blockage, function, correct speed), Hall sensor, PCB, flue gas route (blockage)."
+  },
+  {
+   "code": "F.42",
+   "meaning": "Fault: Coding resistor",
+   "check": "Check: Plug, earth connection, cable, output coding resistor (in the cable harness)."
+  },
+  {
+   "code": "F.49",
+   "meaning": "Fault: eBUS",
+   "check": "Check: eBUS (overload, two power supplies with different polarities, short circuit)."
+  },
+  {
+   "code": "F.52",
+   "meaning": "Mass flow sensor not connected",
+   "check": "Check: Plug, cable harness, mass flow sensor."
+  },
+  {
+   "code": "F.53",
+   "meaning": "Fault: Mass flow sensor",
+   "check": "Check: Filter below Venturi filter cap wet or blocked, gas flow pressure too low, internal pressure measuring point in the Venturi is blocked (do not use any lubricants on the O-ring in the Venturi)."
+  },
+  {
+   "code": "F.54",
+   "meaning": "Fault: Boiler start",
+   "check": "Check (in conjunction with F.28/F.29): Gas stopcock, gas valve assembly, plug, cable harness."
+  },
+  {
+   "code": "F.55",
+   "meaning": "Fault: CO sensor",
+   "check": "Check: Plug, cable harness, all-gas sensor, PCB."
+  },
+  {
+   "code": "F.56",
+   "meaning": "Safety switch-off: CO limit exceeded",
+   "check": "Check: Gas valve assembly, plug, cable harness. If the fault occurs again after being cleared, the gas valve assembly is defective."
+  },
+  {
+   "code": "F.57",
+   "meaning": "Fault: Measuring program",
+   "check": "Check: Ignition electrode, PCB (microcontrol)."
+  },
+  {
+   "code": "F.61",
+   "meaning": "Fault: Fuel valve actuation",
+   "check": "Check: Cable harness, plug, gas valve assembly (rinse), PCB."
+  },
+  {
+   "code": "F.62",
+   "meaning": "Fault: Fuel valve switchoff delay",
+   "check": "Check: Gas valve, surface of the burner (dirt), plug, cable harness, PCB."
+  },
+  {
+   "code": "F.63",
+   "meaning": "Fault: EEPROM",
+   "check": "Replace: PCB."
+  },
+  {
+   "code": "F.64",
+   "meaning": "Fault: Electronics/sensor",
+   "check": "Check: Flow sensor, cable to the sensor, flame recording sensor (e.g. ionisation electrode) for an unstable signal, electronics."
+  },
+  {
+   "code": "F.65",
+   "meaning": "Fault: Electronics temp.",
+   "check": "1. Check: PCB. 2. If required, reduce the environmental temperature."
+  },
+  {
+   "code": "F.67",
+   "meaning": "Fault: Electronics/flame",
+   "check": "Check: Cable harness, flame monitor, PCB."
+  },
+  {
+   "code": "F.68",
+   "meaning": "Fault: Flame signal unstable",
+   "check": "Check: Air ratio, gas flow pressure, condensate route (blockage), gas injector, ionisation flow (cable, electrode), flue gas recirculation."
+  },
+  {
+   "code": "F.70",
+   "meaning": "Fault: Invalid Device Specific Number",
+   "check": "If the display and PCB have been replaced, change the Device Specific Number under D.93."
+  },
+  {
+   "code": "F.71",
+   "meaning": "Fault: Flow sensor",
+   "check": "Check: Flow temperature sensor (correct thermal connection)."
+  },
+  {
+   "code": "F.72",
+   "meaning": "Fault: Flow/return sensor",
+   "check": "Check: Flow temperature sensor/return temperature sensor (function, correct thermal connection)."
+  },
+  {
+   "code": "F.73",
+   "meaning": "Fault: Water press. sensor (signal too weak)",
+   "check": "Check: Water pressure, earth connection, cable, plug, water pressure sensor (short circuit to GDN)."
+  },
+  {
+   "code": "F.74",
+   "meaning": "Fault: Water press. sensor (signal too strong)",
+   "check": "Check: Water pressure (heating side, when heating pump is not active), drain water if required, cable, water pressure sensor (short circuit to 24/5 V)."
+  },
+  {
+   "code": "F.75",
+   "meaning": "Fault: Pump/ water shortage",
+   "check": "1. Check: Water pressure sensor, heating pump (blockage), heating circuit (air, sufficient water volume), adjustable bypass, external expansion vessel (must be connected at the return). Activate check programme P.0. 2. If a low loss header or heating pipes with a diameter greater than 1 1/2 inch are installed, replace the 3/4-inch seal in the heating flow with a screen. If required, install the F.75 service set."
+  },
+  {
+   "code": "F.77",
+   "meaning": "Fault: Flue non-ret. valve/condens. pump",
+   "check": "Check: Cable to VR40 accessory, flue non-return flap (wiring, feedback switch), condensate pump, bridge from the surfacemounted thermostat, 2 in 7 multi-functional module (bridge)."
+  },
+  {
+   "code": "F.78",
+   "meaning": "Interrupt.: DHW outlet sensor on ext. contr.",
+   "check": "1. Check: Accessory (configuration/electrical connection). 2. The unit displays a fault, but the unit has not malfunctioned."
+  },
+  {
+   "code": "F.80",
+   "meaning": "Fault: actoSTOR inlet sensor",
+   "check": "Check (only in conjunction with F.91): NTC sensor, plug, cable harness, PCB."
+  },
+  {
+   "code": "F.81",
+   "meaning": "Fault: cylinder charging pump",
+   "check": "Check (only in conjunction with F.91): Cylinder charging sensor, cylinder sensor, impeller sensor/limiter, prioritising diverter valve, pump, actoSTOR pump (air), cable harness, secondary heat exchanger (blockage)."
+  },
+  {
+   "code": "F.82",
+   "meaning": "Fault: Ext. current anode",
+   "check": "Check: Cable harness, external current anode. If the external current anode is not installed: Plug edge connector X43 with a bridge into the PCB."
+  },
+  {
+   "code": "F.83",
+   "meaning": "Fault: NTC temp. gradient",
+   "check": "Check: Flow/return temperature sensor (function, correct thermal connection), sufficient water volume."
+  },
+  {
+   "code": "F.84",
+   "meaning": "Fault: NTC temp. diff. implausible",
+   "check": "Check: Flow/return temperature sensor (correct thermal connection, sensors are inverted)."
+  },
+  {
+   "code": "F.85",
+   "meaning": "Fault: NTCs fitted incorrectly",
+   "check": "Check: Flow/return temperature sensor (correct thermal connection)."
+  },
+  {
+   "code": "F.90",
+   "meaning": "Fault: Communication",
+   "check": "1. Check: Plug, check cable harness to the actoSTOR module (PEBus). 2. If the product is to be operated without an actoSTOR: Set D.092=0, if required, plug edge connector X31 into the BMU, if required plug edge connector X1 into the actoSTOR."
+  },
+  {
+   "code": "F.91",
+   "meaning": "Fault: actoSTOR sensor",
+   "check": "Check: Plug, cable harness, sensor."
+  },
+  {
+   "code": "F.92",
+   "meaning": "Fault: Incorrect gas type",
+   "check": "1. Check: Coding resistor. 2. Carry out the gas family check again and enter the correct gas group."
+  },
+  {
+   "code": "F.93",
+   "meaning": "Fault: Check gas route",
+   "check": "Check: Gas injector (suitable for the gas group), flue gas recirculation, gas group, internal pressure measuring point in the Venturi (blockage). Do not use any lubricants on the O-ring in the Venturi."
+  },
+  {
+   "code": "F.94",
+   "meaning": "Fault: Vortex and differential pressure",
+   "check": "Check: Cable harness, plug, sensors."
+  },
+  {
+   "code": "Communication fault",
+   "meaning": "Communication fault between the display and the PCB in the electronics box",
+   "check": "Check: Cable/plug between the display and the PCB."
+  }
+ ],
+ "faultsRef": "Appendix D Overview of fault codes, pages 45-48 (PDF pages 45-48)",
+ "gaps": [
+  "The app links a product page that now redirects to the 2023 ecoTEC plus range; no Vaillant-hosted PDF of 0020244997 was found. Used the official Vaillant document (0020244997_02, 2018) hosted on the Camden Council records site. A later revision (_06, 2021) exists on third-party sites only; not checked.",
+  "This manual covers 825/832/835/838 (VUW) only. The 938 (VUI 286/5-5, GC 47-044-87) has its own manual: https://professional.vaillant.co.uk/downloads/product-manuals/ecotec-plus-1/ecotec-plus-storage-combi-installation-instructions-2422737.pdf (0020244998_06). Its CO2/O2/CO/ratio set-value table (page 32) and inlet pressure range are the same figures; its gas rate (4.2 m³/h) is listed above.",
+  "No minimum gas rate in m³/h is printed; only minimum heat input in kW.",
+  "Fault table also contains 'Communication fault' (no F code) and an actoSTOR LED status row (not a fault, omitted)."
+ ]
+}

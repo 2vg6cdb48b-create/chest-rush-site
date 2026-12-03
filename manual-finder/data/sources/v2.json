@@ -1,0 +1,511 @@
+{
+ "new": null,
+ "addGc": [],
+ "manual": {
+  "url": "https://www.vaillant.co.uk/product-images/0020308118-05.pdf.pdf",
+  "title": "Vaillant ecoTEC plus VU../VUW.. Installation and maintenance instructions",
+  "edition": "0020308118_05 - 31.05.2023",
+  "official": true
+ },
+ "limits": {
+  "rows": [
+   {
+    "check": "CO2 (%)",
+    "max": "not stated in manual",
+    "min": "not stated in manual",
+    "kind": ""
+   },
+   {
+    "check": "O2 (%)",
+    "max": "shown only as a graph of O2 against heat input for each model (section 9.13.4); no figures tabled",
+    "min": "shown only as a graph of O2 against heat input for each model (section 9.13.4); no figures tabled",
+    "kind": ""
+   },
+   {
+    "check": "CO (ppm)",
+    "max": "350 or less undiluted (over 350 needs action)",
+    "min": "not stated in manual",
+    "kind": "service"
+   },
+   {
+    "check": "CO (ppm)",
+    "max": "under 350",
+    "min": "under 350",
+    "kind": "commissioning"
+   },
+   {
+    "check": "CO/CO2 ratio",
+    "max": "under 0.004",
+    "min": "under 0.004",
+    "kind": "commissioning"
+   }
+  ],
+  "notes": [
+   "This manual checks combustion by O2, not CO2: 'it is no longer a requirement to check the CO2 value ... A standard-compliant check is carried out via the O2 value according BS 7967'. All combustion readings must still be recorded in the Benchmark checklist.",
+   "Measure only with the front casing fitted. Use chimney sweep mode at max. DHW heat input; wait until calibration (S.093) ends and status shows S.004, S.014 or S.024, let the reading stabilise, then compare with the model's O2 graph.",
+   "If O2 is outside the range: check flue length, recirculation and blockages; then correct the gas-air ratio via D.158; if still out, replace the control electrode and reset D.158; if still out, do not start up and contact customer service.",
+   "Appendix B: if CO is over 350 ppm undiluted, check flue length/diameter, installation and blockage; then replace the control electrode; then check the combustion chamber; then contact customer service. The note says the country-specific CO maximum may differ, so check local rules first.",
+   "Annual maintenance (Appendix B item 12): measure CO content, O2 content and the CO/O2 ratio.",
+   "Flue integrity (Benchmark flow chart): at the air inlet test point O2 should be 20.6% or more and CO2 under 0.2%.",
+   "The flow chart's re-check box (after checking seals) is printed as 'CO less than 335ppm' while the other boxes say 350ppm; recorded as printed."
+  ],
+  "ref": "Section 9.13.4 Checking the O2 content, page 46 (PDF page 46); Appendix B Inspection and maintenance work, page 69 (PDF page 69); Appendix N Commissioning Flow Chart, page 108 (PDF page 108)",
+  "quote": "As part of a combustion check that is carried out, (→ Section 9.13.4) a CO content of > 350 ppm undiluted is determined. | During a combustion analysis it is no longer a requirement to check the CO₂ value as the CO₂ value is not required for the correct verification of combustion. | Flow chart: 'Is CO less than 350ppm and CO/CO2 ratio less than 0.004' | 'Is O2 ≥ 20.6% and CO2 < 0.2%'"
+ },
+ "service": {
+  "pdfPage": 54,
+  "ref": "Section 12 Inspection and maintenance, page 54; Appendix B Inspection and maintenance work, pages 69-70",
+  "replace": [
+   "Burner flange seal: replace each time you open the burner flange",
+   "Self-locking nuts on the burner flange: replace each time you open the burner flange",
+   "Insulating mat on burner flange or heat exchanger back wall: replace if damaged",
+   "Seals and O-rings: use only new seals and O-rings, no additional compounds",
+   "Gas valve union nut: refit with a new seal",
+   "Control electrode: replace if required, at least every 5 years or 20,000 operating hours (whichever comes first)"
+  ],
+  "checklist": [
+   "Ask the user about problems and read the fault history",
+   "Check flue installation, flue seals and burner door seal integrity",
+   "Check gas inlet working pressure at maximum rate and the gas flow rate",
+   "Combustion analysis: measure CO, O2 and the CO/O2 ratio; check recirculation at the supply air test point",
+   "Remove the compact thermal module; check burner, burner insulating mat and heat exchanger",
+   "Clean the heat exchanger (plastic brush, vinegar up to 5% acid if needed, 20 min)",
+   "Fit a new burner flange seal; replace burner flange if burner or its mat is damaged",
+   "Clean the condensate siphon and refill to 10 mm below the discharge",
+   "Check expansion vessel pre-charge (0.075 MPa / 0.75 bar or more)",
+   "Clean the cold water inlet strainer (combi) using new O-rings",
+   "Check heating water quality and system pressure",
+   "Refit the compact thermal module (new nuts, 6 Nm, cross-wise) and check for leaks",
+   "After maintenance: test run, check gas pressure and O2 content, reset maintenance interval, fill in the Benchmark service record"
+  ]
+ },
+ "parts": [],
+ "partsNote": "Manual has no part numbers (it says to use original Vaillant spare parts); see Vaillant spares.",
+ "faults": [
+  {
+   "code": "F.000",
+   "meaning": "The signal for the flow temperature sensor has been interrupted.",
+   "check": "Check/replace PCB-sensor wiring incl. plugs. Check/replace flow temperature sensor."
+  },
+  {
+   "code": "F.001",
+   "meaning": "The signal for the return temperature sensor has been interrupted.",
+   "check": "Check/replace PCB-sensor wiring incl. plugs. Check/replace return temperature sensor."
+  },
+  {
+   "code": "F.002",
+   "meaning": "The signal for the domestic hot water connection temperature sensor has been interrupted.",
+   "check": "Check/replace PCB-sensor wiring incl. plugs. Check/replace domestic hot water temperature sensor."
+  },
+  {
+   "code": "F.003",
+   "meaning": "The signal for the cylinder temperature sensor has been interrupted.",
+   "check": "Check/replace PCB-sensor wiring incl. plugs. Check/replace cylinder temperature sensor."
+  },
+  {
+   "code": "F.010",
+   "meaning": "The flow temperature sensor has short-circuited.",
+   "check": "Check/replace PCB-sensor wiring incl. plugs. Check/replace flow temperature sensor."
+  },
+  {
+   "code": "F.011",
+   "meaning": "The return temperature sensor has short-circuited.",
+   "check": "Check/replace PCB-sensor wiring incl. plugs. Check/replace return temperature sensor."
+  },
+  {
+   "code": "F.012",
+   "meaning": "The domestic hot water connection temperature sensor has short-circuited.",
+   "check": "Check/replace PCB-sensor wiring incl. plugs. Check/replace domestic hot water temperature sensor."
+  },
+  {
+   "code": "F.013",
+   "meaning": "The cylinder temperature sensor has short-circuited.",
+   "check": "Check/replace PCB-sensor wiring incl. plugs. Check/replace cylinder temperature sensor."
+  },
+  {
+   "code": "F.020",
+   "meaning": "The safety cut-out (SCO) interrupts the gas valve control. The gas valve was closed because the temperature of the flow or return temperature sensor has exceeded the maximum limit.",
+   "check": "Fill the heating installation. Check the product and the system for leakages. Check/replace PCB-sensor wiring incl. plugs. Check/replace flow temperature sensor. Check/replace return temperature sensor. Check/replace pump. Check/replace 3-port diverter valve. Check/replace water pressure sensor. Check/replace volume flow sensor. Check the ignition cable, ignition plug and ignition electrode."
+  },
+  {
+   "code": "F.022",
+   "meaning": "No/insufficient water in the product or the water pressure is too low.",
+   "check": "Fill the heating installation. Check the product and the system for leakages. Check/replace PCB-sensor wiring incl. plugs. Check the cable for the pump/for the water pressure sensor. Check/replace water pressure sensor. Check/replace cable to the pump/to the water pressure sensor. Check the automatic filling device and replace it, if necessary. Check the internal expansion vessel and replace it, if necessary."
+  },
+  {
+   "code": "F.023",
+   "meaning": "The temperature spread between the flow/return is too great.",
+   "check": "Purge the heating installation. Check/replace PCB-sensor wiring incl. plugs. Check/replace flow temperature sensor. Check/replace return temperature sensor. Check that the pump is working correctly. Check/replace 3-port diverter valve. Check the internal expansion vessel and replace it, if necessary."
+  },
+  {
+   "code": "F.024",
+   "meaning": "The temperature increases too quickly.",
+   "check": "Purge the heating installation. Check the system pressure. Check/replace PCB-sensor wiring incl. plugs. Check/replace flow temperature sensor. Check/replace return temperature sensor. Check that the pump is working correctly. Check/replace 3-port diverter valve. Check the internal expansion vessel and replace it, if necessary."
+  },
+  {
+   "code": "F.025",
+   "meaning": "The flue gas temperature is too high.",
+   "check": "Check the wiring harness incl. plugs and, if required, replace it (PCB plug X20, contact 14/15). Check/replace flue gas temperature monitor."
+  },
+  {
+   "code": "F.027",
+   "meaning": "A flame signal has been detected while the burner is off.",
+   "check": "Check that the gas valve assembly is working correctly and, if required, replace it. Replace the PCB."
+  },
+  {
+   "code": "F.028",
+   "meaning": "The flame signal was not detected during the ignition phase.",
+   "check": "Check the heat exchanger, siphon, siphon adapter, siphon hose (connection between the primary heat exchanger and the siphon, and siphon hose outside of the product), flue pipe adapter, unit housing, front casing and side section for possible damage. If required, replace any damaged parts immediately. Open the gas isolator cock. Check the gas connection pressure. Reset the unit once. Check the gas type and the gas type setting under D.156 and D.157. Check the offset setting for the gas valve assembly. Check/replace air intake pipe. Check the ignition using check programme P.021. Product starts: Ignition electrode, ignition transformer, gas valve assembly and fan are working, gas is flowing and the gas volume is correct, no blockage or recirculation detected. Product does not start and displays F.028 again: Carry out the next check for the cause. Check the gas flow pressure and the external gas pressure switch. Check the clearance between the control electrode and the burner. Check/replace control electrode. Check/replace ignition electrode. Check/replace burner. Check/clean condensate pump. Replace condensate pump if needed. Check/replace gas valve assembly. Check the wiring harness incl. plugs and, if required, replace it. Check the product's earthing. Check the control electrode, the connection cable and the plug connection. Check the entire flue gas route. Check the plug and the plug connection. Check that the ignition transformer is working correctly and, if required, replace it. Replace the PCB. Check/clean condensate discharge pipe including the siphon. Check the combustion chamber (electrodes, insulating mats, burner). If required, replace the insulating mats in the combustion chamber."
+  },
+  {
+   "code": "F.029",
+   "meaning": "The ignition following a flame loss during operation was unsuccessful.",
+   "check": "Check the gas supply. Check the entire flue gas route. Check the product's earthing. Check/replace air intake pipe. Check that the ignition transformer works correctly. Check/clean condensate pump. Replace condensate pump if needed. Check the clearance between the control electrode and the burner. Check/replace control electrode. Check/replace burner. Check the wiring harness incl. plugs and, if required, replace it. Check/replace ignition electrode. Check/replace gas valve assembly. Check/clean condensate discharge pipe including the siphon. Check the combustion chamber (electrodes, insulating mats, burner). If required, replace the insulating mats in the combustion chamber."
+  },
+  {
+   "code": "F.032",
+   "meaning": "The fan speed is outside of the tolerance.",
+   "check": "Check the wiring harness between the PCB and fan incl. plugs. Check that the fan works correctly. Check/replace fan. Check the entire flue gas route. Replace the PCB."
+  },
+  {
+   "code": "F.035",
+   "meaning": "The air/flue pipe is blocked.",
+   "check": "Check the entire flue gas route and deactivate D.145. Check/replace air intake pipe. Check the gas flow pressure and the external gas pressure switch. Check the entire flue gas route. Check/clean condensate discharge pipe including the siphon. Check the combustion chamber (electrodes, insulating mats, burner). If required, replace the insulating mats in the combustion chamber. Check/clean condensate pump. Replace condensate pump if needed. Check the combustion air supply. Check/replace control electrode. Check/replace burner. Check/replace gas valve assembly."
+  },
+  {
+   "code": "F.040",
+   "meaning": "The air ratio is too low.",
+   "check": "Check the entire flue gas route. Check/replace air intake pipe. Check/clean condensate discharge pipe including the siphon. Check the combustion chamber (electrodes, insulating mats, burner). If required, replace the insulating mats in the combustion chamber. Check/clean condensate pump. Replace condensate pump if needed. Check the gas type and the gas type setting under D.156 and D.157. Check the offset setting for the gas valve assembly. Check/replace wiring harness for the gas valve assembly. Check the electrical connection to the gas valve assembly. Check/replace control electrode. Check/replace burner. Replace the PCB. Check/replace fan. Check the air-mass flow sensor for dirt. If required, replace the entire air intake pipe."
+  },
+  {
+   "code": "F.042",
+   "meaning": "The coding resistor (in the wiring harness) or the gas group resistor (on the PCB, if available) is invalid.",
+   "check": "Check the wiring harness between the PCB and gas valve assembly incl. plugs (especially on the PCB)."
+  },
+  {
+   "code": "F.044",
+   "meaning": "The ionisation signal for the control electrode is too low. The drift adaptation has failed.",
+   "check": "Check the entire flue gas route. Check/replace air intake pipe. Check/clean condensate discharge pipe including the siphon. Check the combustion chamber (electrodes, insulating mats, burner). If required, replace the insulating mats in the combustion chamber. Check/clean condensate pump. Replace condensate pump if needed. Check the gas flow pressure and the external gas pressure switch. Check the gas type and the gas type setting under D.156 and D.157. Check the wiring harness incl. plugs and, if required, replace it. Check/replace burner. Check/replace gas valve assembly. Check the offset setting for the gas valve assembly. Check/replace control electrode. Replace the gas valve. Replace the PCB."
+  },
+  {
+   "code": "F.047",
+   "meaning": "The signal for the domestic hot water temperature sensor at the output for the internal cylinder is implausible.",
+   "check": "Check the PCB-sensor wiring incl. plugs. Replace the cylinder outlet temperature sensor."
+  },
+  {
+   "code": "F.049",
+   "meaning": "The eBUS has short-circuited or two active eBUS sources have inverted polarity.",
+   "check": "Check all eBUS connections. Check the polarity (±) of the eBUS connections. Replace the PCB."
+  },
+  {
+   "code": "F.057",
+   "meaning": "The combustion regulation has failed and the associated limp home mode has failed.",
+   "check": "Check the limp home mode and fault history, and carry out the required measures. Check the entire flue gas route. Check/replace air intake pipe. Check/clean condensate discharge pipe including the siphon. Check the combustion chamber (electrodes, insulating mats, burner). If required, replace the insulating mats in the combustion chamber. Check/clean condensate pump. Replace condensate pump if needed. Check the gas flow pressure and the external gas pressure switch. Check the offset setting for the gas valve assembly. Check the wiring harness incl. plugs and, if required, replace it. Replace the PCB. Use D.033 and D.034 to check whether the fan speed deviates by more than 20–30 rpm. Check the air-mass flow sensor for dirt. If required, replace the entire air intake pipe."
+  },
+  {
+   "code": "F.061",
+   "meaning": "The ASIC or µControl does not run in the defined times.",
+   "check": "Check/replace wiring harness for the gas valve assembly. Replace the PCB."
+  },
+  {
+   "code": "F.062",
+   "meaning": "The flame switch-off was detected after a delay.",
+   "check": "Replace the gas valve. Replace the PCB. Check/replace ignition electrode."
+  },
+  {
+   "code": "F.063",
+   "meaning": "EEPROM reports faults during the read/write test.",
+   "check": "Replace the PCB."
+  },
+  {
+   "code": "F.064",
+   "meaning": "The sensor signal could not be converted correctly.",
+   "check": "Check the sensor displayed under D.166. If the displayed value for D.166 is > 20 and is not listed, replace the PCB."
+  },
+  {
+   "code": "F.065",
+   "meaning": "The permissible operating temperature range for an electronic component has been exceeded.",
+   "check": "Check the external heat effects on the electronics. Replace the PCB."
+  },
+  {
+   "code": "F.067",
+   "meaning": "The flame monitor is defective.",
+   "check": "Check the flame signal. Replace the PCB."
+  },
+  {
+   "code": "F.068",
+   "meaning": "The flame monitor reports an unstable signal.",
+   "check": "Replace the PCB."
+  },
+  {
+   "code": "F.070",
+   "meaning": "The Device Specific Number (DSN) is incorrect, missing or does not match the coding resistor.",
+   "check": "Set the correct Device Specific Number. Following simultaneous replacement of the PCB and display, replace the control electrode. Check the wiring harness between the PCB and gas valve assembly incl. plugs."
+  },
+  {
+   "code": "F.071",
+   "meaning": "Flow temperature sensor returns implausible values.",
+   "check": "Check the positioning of the flow temperature sensor. Check/replace flow temperature sensor."
+  },
+  {
+   "code": "F.072",
+   "meaning": "The temperature spread between the flow and return temperature sensor is invalid.",
+   "check": "Check/replace flow temperature sensor. Check/replace PCB-sensor wiring incl. plugs. Check/replace return temperature sensor."
+  },
+  {
+   "code": "F.074",
+   "meaning": "The signal for the water pressure sensor has been interrupted.",
+   "check": "Check the wiring harness incl. plugs and, if required, replace it. Check/replace water pressure sensor."
+  },
+  {
+   "code": "F.075",
+   "meaning": "The pressure change is too low when the heating pump is started up.",
+   "check": "Check/replace water pressure sensor. Replace the internal heating pump. Check the system pressure. Check the internal expansion vessel and replace it, if necessary. Fill the heating installation. Check the product and the system for leakages. Purge the heating installation. Check the wiring harness (LIN cable). Check the wiring harness incl. plugs and, if required, replace it."
+  },
+  {
+   "code": "F.076",
+   "meaning": "The overheating protection for the primary heat exchanger is active.",
+   "check": "Check the wiring harness incl. plugs and, if required, replace it (PCB plug X20, contact 3/14)."
+  },
+  {
+   "code": "F.077",
+   "meaning": "A condensate pump or an external flue non-return flap is blocking the burner operation.",
+   "check": "Check that the flue non-return flap functions correctly. Replace the flue non-return flap. Check the electrical connection to the condensate pump. Replace the condensate pump."
+  },
+  {
+   "code": "F.078",
+   "meaning": "The control centre is not supported by the unit.",
+   "check": "Check whether the control module is compatible with the product. For products without integrated domestic hot water generation: Check whether the bridge on plug X2 betwen contacts 2 and 5 is plugged in and is without interruption. If the bridge is working correctly, check and, if necessary, replace the PCB-sensor wiring."
+  },
+  {
+   "code": "F.080",
+   "meaning": "The cold water inlet temperature sensor in the internal cylinder is defective.",
+   "check": "Check/replace NTC sensor, plug, wiring harness and the PCB."
+  },
+  {
+   "code": "F.081",
+   "meaning": "Cylinder charging has failed.",
+   "check": "Check the wiring harness to the internal cylinder. Check the secondary heat exchanger for dirt. Check that the non-return valve for the pump in the internal cylinder is working correctly. Check the plug and the plug connection for the domestic hot water connection temperature sensor. Check whether the temperature sensor on the domestic hot water connection is correctly installed on the pipe. Check that the pump in the internal cylinder is working correctly. Replace the pump in the internal cylinder. Check/replace 3-port diverter valve. Check/replace impeller sensor in the shiftload cylinder."
+  },
+  {
+   "code": "F.083",
+   "meaning": "When the burner starts, no temperature increase is registered at the flow or return temperature sensor or the temperature increase here is too slow.",
+   "check": "Check the system pressure. Check whether the flow temperature sensor is lying against the flow pipe correctly. Check/replace PCB-sensor wiring incl. plugs. Check whether the return temperature sensor is lying against the return pipe correctly. Fill the heating installation. Check the product and the system for leakages."
+  },
+  {
+   "code": "F.084",
+   "meaning": "The temperature difference between the flow and return temperature sensors returns implausible values.",
+   "check": "Check whether the flow temperature sensor has been installed correctly. Check whether the return temperature sensor has been installed correctly. Check whether the flow and return temperature sensor has been installed correctly."
+  },
+  {
+   "code": "F.085",
+   "meaning": "The NTC sensors are installed incorrectly.",
+   "check": "Check that the flow and return temperature sensors have been installed on the correct pipe."
+  },
+  {
+   "code": "F.087",
+   "meaning": "The ignition transformer is not connected to the PCB.",
+   "check": "Check the wiring harness between the PCB and ignition transformer incl. plugs. Check that the ignition transformer is working correctly and, if required, replace it."
+  },
+  {
+   "code": "F.088",
+   "meaning": "The electrical connection to the gas valve has been interrupted.",
+   "check": "Check the connection to the gas valve assembly. Check the wiring harness and, if required, replace it."
+  },
+  {
+   "code": "F.089",
+   "meaning": "The installed heating pump does not match the unit type.",
+   "check": "Check whether the pump that is connected is the one that is recommended for the product."
+  },
+  {
+   "code": "F.090",
+   "meaning": "Communication with the internal cylinder has been interrupted.",
+   "check": "Check the wiring harness incl. plugs and, if required, replace it. Check the plug and the plug connection."
+  },
+  {
+   "code": "F.092",
+   "meaning": "The gas-type conversion was not completed correctly.",
+   "check": "Check the setting in D.156."
+  },
+  {
+   "code": "F.095",
+   "meaning": "The gas valve stepper motor has reached the minimum permissible step number.",
+   "check": "Check the entire flue gas route. Check/clean condensate discharge pipe including the siphon. Check the combustion chamber (electrodes, insulating mats, burner). If required, replace the insulating mats in the combustion chamber. Check/clean condensate pump. Replace condensate pump if needed. Check the gas type and the gas type setting under D.156 and D.157. Check the offset setting for the gas valve assembly. Check/replace burner. Check/replace gas valve assembly. Check the wiring harness between the PCB and gas valve assembly incl. plugs. Check/replace control electrode. Replace the PCB. Check the air-mass flow sensor for dirt. If required, replace the entire air intake pipe."
+  },
+  {
+   "code": "F.096",
+   "meaning": "The gas valve stepper motor has reached the maximum permissible step number.",
+   "check": "Check the gas connection pressure. Check the entire flue gas route. Check the gas type and the gas type setting under D.156 and D.157. Check the offset setting for the gas valve assembly. Check/clean condensate discharge pipe including the siphon. Check the combustion chamber (electrodes, insulating mats, burner). If required, replace the insulating mats in the combustion chamber. Check/clean condensate pump. Replace condensate pump if needed. Check the wiring harness between the PCB and gas valve assembly incl. plugs. Check/replace control electrode. Check/replace burner. Check/replace gas valve assembly. Replace the PCB. Check the air-mass flow sensor for dirt. If required, replace the entire air intake pipe."
+  },
+  {
+   "code": "F.097",
+   "meaning": "The self-test of the main PCB has failed.",
+   "check": "Replace the PCB."
+  },
+  {
+   "code": "F.105",
+   "meaning": "If the gas valve or the PCB and the unit interface are replaced, the gas valve offset must be set in accordance with the current gas valve.",
+   "check": "Check the offset setting for the gas valve assembly. Check the wiring harness between the PCB and gas valve assembly, incl. all plug connections."
+  },
+  {
+   "code": "F.194",
+   "meaning": "The power supply unit for the PCB is defective.",
+   "check": "Replace the PCB."
+  },
+  {
+   "code": "F.195",
+   "meaning": "The unit has detected significant undervoltage in the power supply.",
+   "check": "Check the mains voltage. If the mains voltage is not correct, contact the energy supply company. If the mains voltage is correct, replace the pump (voltage measurement via pump electronics). Check the wiring harness between the PCB and pump incl. plugs."
+  },
+  {
+   "code": "F.196",
+   "meaning": "The unit has detected significant overvoltage in the power supply.",
+   "check": "If the mains voltage is not correct, contact the energy supply company. If the mains voltage is correct, replace the pump (voltage measurement via pump electronics). Check the wiring harness between the PCB and pump incl. plugs."
+  },
+  {
+   "code": "F.317",
+   "meaning": "The signal for the volume flow sensor in the domestic hot water circuit is implausible.",
+   "check": "Check the wiring harness between the PCB and volume flow sensor incl. plugs. Replace the volume flow sensor in the domestic hot water circuit."
+  },
+  {
+   "code": "F.318",
+   "meaning": "The 3-port motorised valve does not move.",
+   "check": "Check the wiring harness between the PCB and 3-port diverter valve incl. plugs. Check/replace 3-port diverter valve."
+  },
+  {
+   "code": "F.320",
+   "meaning": "The heating pump is blocked. The unlocking function was not successful.",
+   "check": "Clean the pump and, if required, replace the pump."
+  },
+  {
+   "code": "F.321",
+   "meaning": "The pump electronics are defective.",
+   "check": "Check/replace pump."
+  },
+  {
+   "code": "F.322",
+   "meaning": "The heating pump has overheated. The temperature could not be lowered by the limp home mode.",
+   "check": "Check the pump and, if required, replace the pump."
+  },
+  {
+   "code": "F.323",
+   "meaning": "The heating pump is dry running.",
+   "check": "Purge the heating installation. Replace the pump."
+  },
+  {
+   "code": "F.324",
+   "meaning": "The electrical connection to the pump has been interrupted.",
+   "check": "Check the cable for the 230 V power supply to the pump and, if required, replace the cable for the 230 V power supply. Check/replace pump."
+  },
+  {
+   "code": "F.325",
+   "meaning": "The heating pump has a fault.",
+   "check": "Check that the pump is working correctly. Check/replace pump."
+  },
+  {
+   "code": "F.326",
+   "meaning": "The hydraulic sensor and actuator test has detected at least two hydraulic components that are not working.",
+   "check": "Check/replace 3-port diverter valve. Check the plug and the plug connection on the 3-port motorised valve. Check the wiring harness incl. plugs and, if required, replace it. Connect the domestic hot water circuit. Check the external pump and the system configuration. Check/replace pump."
+  },
+  {
+   "code": "F.327",
+   "meaning": "The minimum heating volume flow is limited due to there being no domestic hot water circuit connected.",
+   "check": "Check the cylinder connection pipes. Check the secondary heat exchanger for dirt."
+  },
+  {
+   "code": "F.330",
+   "meaning": "The pump is not responding to commands during the hydraulic test.",
+   "check": "Check the wiring harness between the PCB and pump incl. plugs. Check/replace pump."
+  },
+  {
+   "code": "F.334",
+   "meaning": "The configuration of the flue system was not completed.",
+   "check": "Check the flue gas configuration and complete this."
+  },
+  {
+   "code": "F.336",
+   "meaning": "The unit is not permitted in this configuration.",
+   "check": "Set the approved flue system configuration. Check the gas type and the gas type setting under D.156 and D.157."
+  },
+  {
+   "code": "F.337",
+   "meaning": "The multiple-flue configuration conversion set is not suitable for the heat cell.",
+   "check": "Check/replace conversion set comprising air intake pipe with integrated non-return valve and air-mass flow sensor."
+  },
+  {
+   "code": "F.338",
+   "meaning": "Incorrect multiple-flue configuration setting",
+   "check": "Set the approved flue system configuration."
+  },
+  {
+   "code": "F.342",
+   "meaning": "The air-mass flow is not within the permitted limits.",
+   "check": "Use D.033 and D.034 to check whether the fan speed deviates by more than 20–30 rpm. Check the plug and the plug connection. Check the wiring harness incl. plugs and, if required, replace it. Check the plug and the plug connection for the air-mass flow sensor. Replace the entire air intake pipe. Check the entire flue gas pipe."
+  },
+  {
+   "code": "F.343",
+   "meaning": "The signal for the air-mass flow sensor is not plausible.",
+   "check": "Check the plug and the plug connection for the air-mass flow sensor. Check the plug and the plug connection. Check the wiring harness incl. plugs and, if required, replace it. Check the air-mass flow sensor for dirt. Replace the entire air intake pipe. Replace the PCB."
+  },
+  {
+   "code": "F.344",
+   "meaning": "The control electrode can no longer be used.",
+   "check": "Replace the control electrode (D.146, D.147)."
+  },
+  {
+   "code": "F.347",
+   "meaning": "Condensate has been detected in the combustion chamber. The burner operation is interrupted.",
+   "check": "Check/clean condensate discharge pipe including the siphon. Check the combustion chamber (electrodes, insulating mats, burner). If required, replace the insulating mats in the combustion chamber."
+  },
+  {
+   "code": "F.363",
+   "meaning": "The display's EEPROM reports errors during the read/write test.",
+   "check": "Replace the display."
+  },
+  {
+   "code": "F.707",
+   "meaning": "No communication is possible between the display and the PCB.",
+   "check": "Check the connection between the display and the PCB. If required, replace the cable between the display and the PCB. If required, replace the display or the PCB."
+  },
+  {
+   "code": "F.905",
+   "meaning": "Communication interface switched off",
+   "check": "Check the connection between the PCB and the modules that are connected to the interface. Check the connected modules and replace these, if required."
+  }
+ ],
+ "faultsRef": "Appendix F Fault codes, pages 80-91 (PDF pages 80-91)",
+ "id": "v2",
+ "gas": {
+  "inlet": "Gas connection pressure, G20 natural gas 2.0 kPa; permissible gas flow pressure (natural gas H) 1.3 to 2.3 kPa (13.0 to 23.0 mbar), measured at max power in chimney sweep mode",
+  "rates": [
+   {
+    "size": "826 (VUW 20/26CS/1-5)",
+    "max": "2.80 m³/h",
+    "min": "not stated in manual (heating min. heat input 2.7 kW)"
+   },
+   {
+    "size": "832 (VUW 25/32CS/1-5)",
+    "max": "3.45 m³/h",
+    "min": "not stated in manual (heating min. heat input 3.7 kW)"
+   },
+   {
+    "size": "836 (VUW 30/36CS/1-5)",
+    "max": "3.88 m³/h",
+    "min": "not stated in manual (heating min. heat input 4.2 kW)"
+   },
+   {
+    "size": "840 (VUW 30/40CS/1-5)",
+    "max": "4.32 m³/h",
+    "min": "not stated in manual (heating min. heat input 4.8 kW)"
+   }
+  ],
+  "ref": "Technical data - G20 output/heat input, pages 11-12 (PDF pages 11-12); Section 9.13.3, page 46 (PDF page 46)",
+  "quote": "Gas connection pressure, G20 natural gas 2.0 kPa | Gas flow rate for max. gas volume at 15 °C and 1013 mbar, G20: VUW 20/26 2.80 m³/h, VUW 25/32 3.45 m³/h, VUW 30/36 3.88 m³/h, VUW 30/40 4.32 m³/h | Permissible gas flow pressure: Great Britain, Natural gas H, 1.3 to 2.3 kPa (13.0 to 23.0 mbar)"
+ },
+ "gaps": [
+  "The 940 (VUI 30/40CS/1-5, GC 47-044-96) is NOT covered by this manual; it has its own manual 0020308121 (rev _06 seen at https://waaminioprodfc9546ee.blob.core.windows.net/b2b-products/0020308121_06_1393075.pdf, linked from Vaillant's product page). Not extracted.",
+  "A newer revision 0020308118_07 (21.08.2026) is linked from Vaillant's product page. Spot-checked: same 350 ppm, gas pressure and gas rates, but its fault table has more codes. This file uses _05 (the app's link).",
+  "O2 limits are only drawn as graphs; no CO2 set value is given.",
+  "No minimum gas rate in m³/h; only min heat input in kW."
+ ]
+}
