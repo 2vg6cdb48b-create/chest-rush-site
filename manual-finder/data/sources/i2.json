@@ -1,0 +1,192 @@
+{
+ "id": "i2",
+ "new": null,
+ "addGc": [],
+ "manual": {
+  "url": "https://www.heatingspareparts.com/content/docs/ideal_47-348-65_logic%20plus%20combi%20user%20installation%20instructions.pdf",
+  "title": "Installation and Servicing Logic + Combi 24, 30, 35",
+  "edition": "February 2012, UIN 204978 A06",
+  "official": true
+ },
+ "limits": {
+  "rows": [
+   {
+    "check": "CO2 (%)",
+    "max": "not stated in manual",
+    "min": "not stated in manual",
+    "kind": ""
+   },
+   {
+    "check": "CO (ppm)",
+    "max": "not stated in manual",
+    "min": "not stated in manual",
+    "kind": ""
+   },
+   {
+    "check": "CO/CO2 ratio",
+    "max": "0.004 or less",
+    "min": "not stated in manual",
+    "kind": "service"
+   }
+  ],
+  "notes": [
+   "Servicing section gives only the CO/CO2 ratio: if over 0.004 AND flue/combustion seals, inlet gas pressure and gas rate have been verified, contact Ideal",
+   "This edition has no CO ppm limit, no CO2 % range and no Benchmark CO/combustion-ratio flowchart; commissioning text says 'No measurement of the combustion is necessary'",
+   "Measure CO and CO2 at the flue gas sampling point; analyser to BS7927 or BS-EN50379-3; do not adjust the air/gas ratio valve"
+  ],
+  "ref": "Frame 42 Servicing schedule, page 39 (PDF page 39); Frame 36 Commissioning, page 33",
+  "quote": "Servicing p39: \"10. Check combustion by connecting the flue gas analyser to the flue gas sampling point ... and measure CO & CO2. If the CO/CO2 ratio is greater than 0.004 AND the integrity of the complete flue system and combustion circuit seals have been verified and the inlet gas pressure (and gas rate) have been verified, then contact Ideal.\" Commissioning p33: \"No measurement of the combustion is necessary. Do not adjust the air/gas ratio valve.\""
+ },
+ "gas": {
+  "inlet": "G20 20mbar supply; minimum meter outlet 19mb; minimum permitted operating pressure 18mb at the appliance inlet (boiler delivers full output down to 14mb). Check working inlet pressure at the test point at maximum rate with all other gas appliances working",
+  "rates": [
+   {
+    "size": "24",
+    "max": "2.512 m³/h (CH and DHW)",
+    "min": "0.500 m³/h"
+   },
+   {
+    "size": "30",
+    "max": "3.135 m³/h (DHW); CH max 2.512 m³/h",
+    "min": "0.627 m³/h"
+   },
+   {
+    "size": "35",
+    "max": "3.657 m³/h (DHW); CH max 2.512 m³/h",
+    "min": "0.734 m³/h"
+   }
+  ],
+  "ref": "Table 1 General Data, Tables 2 & 3 Performance Data, page 4 (PDF page 4); Gas Supply, page 8 (PDF page 8)",
+  "quote": "\"Gas supply 2H - G20 - 20mbar\"; CH \"Gas Consumption m3/h 2.512 0.500 0.627 0.734\"; DHW \"Gas Consumption m3/h 2.512 3.135 3.657\"; p8 \"full output at inlet pressures as low as 14mb ... below the minimum meter outlet of 19mb ... a minimum permitted operating pressure of 18mb will be delivered to the inlet of the appliance\""
+ },
+ "service": {
+  "pdfPage": 39,
+  "ref": "Servicing, Frame 42 Servicing schedule, page 39 (Frames 42-48, pages 39-42)",
+  "replace": [
+   "Fan outlet sealing gasket: inspect and replace if necessary (Frame 44)",
+   "Burner sealing gasket: inspect for any signs of damage, replace as necessary (Frame 45)",
+   "Ignition and detection electrodes: ensure clean and in good condition, replace if necessary (Frame 47)"
+  ],
+  "checklist": [
+   "Light the boiler and carry out a pre-service check, noting any operational faults",
+   "Check the flue terminal (and guard) is undamaged and clear",
+   "Check all water and gas joints for leaks; remake suspect joints and gas tightness check",
+   "Isolate gas and electricity, remove the front panel",
+   "Remove fan/venturi, inspect injector and fan gasket; remove and clean the burner",
+   "Clean the heat exchanger and condensate trap/siphon",
+   "Check the main injector for blockage or damage",
+   "Check the flue terminal is unobstructed and the flue system sealed correctly",
+   "If DHW flow rate is in question, check the DHW filter",
+   "Test for gas tightness after servicing",
+   "Refit the front panel with a good seal; refill the condensate trap if removed",
+   "Check the gas consumption",
+   "Check combustion CO and CO2 at the flue sampling point (ratio 0.004 or less)",
+   "Complete the service section of the Benchmark checklist"
+  ]
+ },
+ "parts": [
+  {
+   "name": "Turret manifold gasket (key 232)",
+   "number": "175620",
+   "ref": "Short list of parts, page 64"
+  },
+  {
+   "name": "Heat engine gasket kit (key 403)",
+   "number": "175618",
+   "ref": "Short list of parts, page 64"
+  },
+  {
+   "name": "Siphon trap kit (key 229)",
+   "number": "175583",
+   "ref": "Short list of parts, page 64"
+  },
+  {
+   "name": "Ignition electrode kit (key 306)",
+   "number": "175591",
+   "ref": "Short list of parts, page 64"
+  },
+  {
+   "name": "Detection electrode kit (key 307)",
+   "number": "175592",
+   "ref": "Short list of parts, page 64"
+  }
+ ],
+ "partsNote": "Product numbers as printed in the manual's Short list of parts (page 64, 2012 edition); check current availability with Ideal Parts.",
+ "faults": [
+  {
+   "code": "Overheat lockout",
+   "meaning": "Flow temperature overheat lockout",
+   "check": "System full and valves open; pump rotating; flow/return differential over 30°C; flow and return thermistors (25°C 9,700-10,300 ohm; 60°C 2,400-2,600; 85°C 1,000-1,100)"
+  },
+  {
+   "code": "Ignition lockout",
+   "meaning": "Ignition lockout",
+   "check": "Inlet gas pressure (>18 mbar); approx 215Vdc (over 150V reading) at gas valve; gas valve about 4k ohm; electrodes, spark generator; condensate pipe/siphon blockage"
+  },
+  {
+   "code": "Too many resets",
+   "meaning": "5 resets within 15 minutes",
+   "check": "Turn power off and on"
+  },
+  {
+   "code": "Fault 8",
+   "meaning": "False flame lockout",
+   "check": "Internal wiring; flame detection electrode continuity/condition, replace if deteriorated"
+  },
+  {
+   "code": "Low water pressure",
+   "meaning": "Low water pressure",
+   "check": "Fill to 1 to 1.5 bar; water pressure sensor connections; replace sensor"
+  },
+  {
+   "code": "Flame loss",
+   "meaning": "Flame loss",
+   "check": "Inlet gas pressure (18 mbar); detection electrode; condensate pipe and flue blockage; 215Vdc at gas valve; spark generator; ignition electrode; gas valve"
+  },
+  {
+   "code": "Fan fault",
+   "meaning": "Fan fault",
+   "check": "Fan-to-PCB wiring; 230Vac at fan connector; replace fan or PCB"
+  },
+  {
+   "code": "Flow thermistor fault",
+   "meaning": "Flow thermistor fault",
+   "check": "Wiring; resistance (25°C 9,700-10,300 ohm; 60°C 2,400-2,600; 85°C 1,000-1,100); PCB 6 way connector; replace PCB"
+  },
+  {
+   "code": "Return thermistor fault",
+   "meaning": "Return thermistor fault",
+   "check": "Resistance (25°C 9,700-10,300 ohm; 60°C 2,400-2,600; 85°C 1,000-1,100); continuity to PCB; replace PCB"
+  },
+  {
+   "code": "Outside sensor fault",
+   "meaning": "Outside sensor fault",
+   "check": "Wiring; resistance (0°C 31,000-35,000; 15°C 15,000-16,500; 30°C 7,700-8,500 ohm); replace sensor or PCB"
+  },
+  {
+   "code": "Low mains voltage",
+   "meaning": "Low mains voltage",
+   "check": "Contact electricity provider"
+  },
+  {
+   "code": "PCB Fault",
+   "meaning": "PCB fault",
+   "check": "If PCB is a spare check Boiler Chip Card (BCC) fitted, otherwise replace PCB"
+  },
+  {
+   "code": "PCB Replaced",
+   "meaning": "PCB has been replaced",
+   "check": "Reset the boiler"
+  },
+  {
+   "code": "Boiler Chip Card Fault",
+   "meaning": "BCC fault (c2)",
+   "check": "Correct BCC fitted securely, TOP side up; replace BCC; reset after 'c0' shows; if 'c2' still shown replace PCB"
+  }
+ ],
+ "faultsRef": "Fault finding, Frames 77-90, pages 56-63 (PDF pages 56-63). Display shows text messages, not codes",
+ "gaps": [
+  "This 2012 edition (UIN 204978 A06, hosted on heatingspareparts.com) gives no CO ppm limit and no CO2 % range; only the 0.004 ratio in servicing. A later edition with a Benchmark CO flowchart may exist but was not found",
+  "Part numbers are from 2012 and may be superseded"
+ ]
+}

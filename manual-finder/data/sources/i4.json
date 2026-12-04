@@ -1,0 +1,202 @@
+{
+ "id": "i4",
+ "new": null,
+ "addGc": [
+  [
+   "24 NG",
+   "47-387-03"
+  ],
+  [
+   "30 NG",
+   "47-387-04"
+  ],
+  [
+   "35 NG",
+   "47-387-05"
+  ]
+ ],
+ "manual": {
+  "url": "https://idealheating.com/_gatsby/file/a8a01c4778b35976b86007a593b9b19f/Logic%20MAX%20Combi%20Installation%20&%20Servicing%20-%20November%202025%20UIN%20237660%20A05.pdf",
+  "title": "Installation & Servicing Logic MAX Combi2 C24 C30 C35",
+  "edition": "11/2025, UIN 237660 A05",
+  "official": true
+ },
+ "limits": {
+  "rows": [
+   {
+    "check": "CO2 (%) C24",
+    "max": "9.2 (±0.7) at max DHW",
+    "min": "8.5 (±0.7) at min CH",
+    "kind": ""
+   },
+   {
+    "check": "CO2 (%) C30",
+    "max": "9.3 (±0.7) at max DHW",
+    "min": "8.5 (±0.7) at min CH",
+    "kind": ""
+   },
+   {
+    "check": "CO2 (%) C35",
+    "max": "9.7 (±0.7) at max DHW",
+    "min": "8.8 (±0.7) at min CH",
+    "kind": ""
+   },
+   {
+    "check": "CO (ppm)",
+    "max": "under 350",
+    "min": "under 350",
+    "kind": "commissioning"
+   },
+   {
+    "check": "CO/CO2 ratio",
+    "max": "under 0.004 (over 0.004: do the cleaning procedure)",
+    "min": "not stated in manual",
+    "kind": "service"
+   },
+   {
+    "check": "CO/CO2 ratio",
+    "max": "under 0.0040",
+    "min": "under 0.0040",
+    "kind": "commissioning"
+   }
+  ],
+  "notes": [
+   "Service pre-check: measure CO and CO2 at maximum rate; set maximum and minimum heat inputs via the menu (Section 2.32). Ratio over 0.004 means carry out the full cleaning procedure; under 0.004 go to the check procedure",
+   "CO2 figures are from Table 1 General Data ('CO2 Content (± 0.7)'), not from the servicing section",
+   "No service-section CO ppm limit; 350 ppm is the commissioning flowchart limit",
+   "Commissioning flowchart: flue integrity OK at the air inlet test point if O2 is 20.6% or more OR CO2 is 0.2% or less",
+   "Max DHW rate and Minimum rate each run for 10 minutes from the menu (Section 2.32)",
+   "Analyser must conform to BS EN 50379-3:2012; do not adjust the air/gas ratio valve"
+  ],
+  "ref": "Section 3.1 Servicing schedule, page 39 (PDF page 39); Table 1 General Data, page 6 (PDF page 6); Flowchart for CO level and combustion ratio, pages 69-70 (PDF pages 69-70)",
+  "quote": "Table 1: \"CO2 Content (± 0.7) Max. DHW 9.2% 9.3% 9.7% / Min. CH 8.5% 8.5% 8.8%\" (24/30/35). 3.1: \"measure CO and CO2 at maximum rate ... If the CO / CO2 ratio is greater than 0.004 please proceed to 'Cleaning Procedure'. If the CO / CO2 ratio is less than 0.004 please proceed to 'Check Procedure'.\" Flowchart: \"Is CO level less than 350ppm AND CO/CO2 ratio less than 0.0040?\""
+ },
+ "gas": {
+  "inlet": "G20 20 mbar supply; minimum meter outlet 19 mb; minimum permitted operating pressure 18mb at the appliance inlet (boiler delivers full output down to 14 mb). Check working inlet pressure at the test point at maximum rate (hot tap fully open) with all other gas appliances working",
+  "rates": [
+   {
+    "size": "C24",
+    "max": "2.512 m³/h (CH and DHW)",
+    "min": "0.5 m³/h"
+   },
+   {
+    "size": "C30",
+    "max": "3.135 m³/h (DHW); CH max 2.512 m³/h",
+    "min": "0.627 m³/h"
+   },
+   {
+    "size": "C35",
+    "max": "3.657 m³/h (DHW); CH max 2.512 m³/h",
+    "min": "0.734 m³/h"
+   }
+  ],
+  "ref": "Table 1 General Data, Tables 2 & 3 Performance Data, page 6 (PDF page 6); Gas Supply, page 10 (PDF page 10); Section 2.24 Commissioning, page 31",
+  "quote": "\"Gas Supply 2H - G20 - 20 mbar\"; Table 2 \"Gas Consumption m3/h 2.512 0.5 0.627 0.734\"; Table 3 \"Gas Consumption m3/h 2.512 3.135 3.657\"; p10 \"full output at inlet pressures as low as 14 mb ... below the minimum meter outlet of 19 mb ... a minimum permitted operating pressure of 18mb will be delivered to the inlet of the appliance\""
+ },
+ "service": {
+  "pdfPage": 39,
+  "ref": "Section 3 Servicing, 3.1 Servicing schedule, page 39",
+  "replace": [
+   "Fan outlet sealing gasket: inspect and replace if necessary (3.6)",
+   "Ignition/detection electrode: clean with abrasive cloth, check spark gap (3.5 mm), replace if damaged; fit a new electrode with the new gasket supplied (3.9)",
+   "DHW filter: clean or replace as necessary (3.12)"
+  ],
+  "checklist": [
+   "Light the boiler and carry out a pre-service check",
+   "Check the flue terminal (and guard) for damage and obstruction",
+   "Measure CO and CO2 at maximum rate (set max/min via menu); ratio over 0.004 = full clean, under 0.004 = check procedure",
+   "Check all water and gas joints for leaks; remake and gas tightness check if needed",
+   "Cleaning: remove casing, check for leaks, remove flue manifold, fan and burner",
+   "Refit sump outlet cover and flush the heat exchanger with warm water, avoiding the electrode",
+   "Check/clean the electrode with abrasive cloth, check spark gap, replace if damaged",
+   "Clean out the sump outlet; remove, clean and re-prime the condensate trap",
+   "Check the DHW filter for blockage",
+   "Reassemble; clean the Ideal system filter",
+   "Gas soundness check up to the gas control valve; refit front panel with a good seal",
+   "Post-service checks: flue and seal integrity, working inlet pressure at max rate, gas rate, combustion performance",
+   "Check system water quality to BS7593:2019",
+   "Complete the Benchmark service record"
+  ]
+ },
+ "parts": [],
+ "partsNote": "Manual has no part numbers; Section 5 Spare Parts (page 64) refers to idealparts.com / Ideal Parts 01482 498665.",
+ "faults": [
+  {
+   "code": "Overheat Lockout",
+   "meaning": "Flow overheat lockout (display text)",
+   "check": "System full, valves and filter open; flow/return differential over 30°C - check pump; flow and return thermistors (25°C 9.7-10.3 kΩ, 60°C 2.4-2.6, 85°C 1.0-1.1)"
+  },
+  {
+   "code": "Ignition Lockout",
+   "meaning": "No ignition after 5 attempts",
+   "check": "Inlet gas pressure (>18 mbar); approx 24 Vdc at gas valve; gas valve about 4 kΩ; electrode, spark generator, harness; condensate trap/pipe blockage; replace gas valve"
+  },
+  {
+   "code": "Too Many Restarts",
+   "meaning": "Restart 5 times within 15 minutes",
+   "check": "not stated in manual beyond the message (Section 2.26)"
+  },
+  {
+   "code": "Flame On Before Gas Valve On",
+   "meaning": "False flame",
+   "check": "Internal wiring routing/integrity; electrode condition, replace if deteriorated"
+  },
+  {
+   "code": "Low Water Pressure",
+   "meaning": "Low CH water pressure",
+   "check": "Fill to 1 to 1.5 bar, open valves; water pressure switch connections; replace switch"
+  },
+  {
+   "code": "Flame Loss",
+   "meaning": "Flame lost during operation",
+   "check": "Inlet gas pressure (>18 mbar); electrode and harness; condensate pipe and flue blockage; 24 V DC at gas valve; spark generator; gas valve"
+  },
+  {
+   "code": "Fan Fault",
+   "meaning": "Fan fault",
+   "check": "Fan-to-PCB wiring; 230 VAC at fan connector; replace fan or PCB"
+  },
+  {
+   "code": "Flow Thermistor Fault",
+   "meaning": "Flow thermistor fault",
+   "check": "Wiring; resistance (25°C 9.7-10.3 kΩ etc.); 8 way connector X7; replace thermistor or PCB"
+  },
+  {
+   "code": "Return Thermistor Fault",
+   "meaning": "Return thermistor fault",
+   "check": "Resistance as flow thermistor; continuity to PCB; replace PCB"
+  },
+  {
+   "code": "Outside Sensor Fault",
+   "meaning": "Outside sensor fault",
+   "check": "Wiring; resistance (0°C 31.0-35.0 kΩ, 15°C 15.0-16.5, 30°C 7.7-8.5); replace sensor or PCB"
+  },
+  {
+   "code": "DHW Thermistor Fault",
+   "meaning": "DHW thermistor fault",
+   "check": "Resistance (25°C 9.7-10.3 kΩ, 60°C 2.4-2.6); continuity to PCB; replace PCB"
+  },
+  {
+   "code": "No CH, DHW OK",
+   "meaning": "No CH operation",
+   "check": "Mode not Off; timer/stat on; rad valves open; 230 V at SL1; OpenTherm link; diverter valve"
+  },
+  {
+   "code": "No DHW, CH OK",
+   "meaning": "No hot water",
+   "check": "Tap symbol changes; pipework crossed; DHW turbine wiring/debris; flow rate; diverter valve wiring, head and motor"
+  },
+  {
+   "code": "No Display",
+   "meaning": "No display",
+   "check": "230 V at L and N; terminal block to PCB wiring; replace PCB"
+  }
+ ],
+ "faultsRef": "Section 4 Fault Finding, 4.1-4.14, pages 57-63 (PDF pages 57-63). This boiler shows fault names in text on its LCD, not numeric codes",
+ "gaps": [
+  "GC MISMATCH: this official Logic MAX Combi2 manual lists GC 47-387-03 / 47-387-04 / 47-387-05 (natural gas). The app's i4 entry lists 47-349-99 / 47-387-01 / 47-387-02, which the official Logic+ Combi2 manual (UIN 237662 A05) prints as Logic+ Combi2 C24/C30/C35 GC numbers. The existing i4 'v' list looks wrong and should be checked/replaced",
+  "No numeric fault codes in this manual (text display); 'Too Many Restarts' has no check procedure",
+  "Manual gives no burner gasket replacement instruction in the servicing text",
+  "No service-section CO ppm limit; CO2 limits come from the General Data table (±0.7 tolerance as printed)"
+ ]
+}

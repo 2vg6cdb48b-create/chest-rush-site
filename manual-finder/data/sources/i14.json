@@ -1,0 +1,193 @@
+{
+ "id": "i14",
+ "new": null,
+ "addGc": [],
+ "manual": {
+  "url": "https://www.heatingspareparts.com/content/docs/ideal_41-750-29_user%20installation%20and%20service.pdf",
+  "title": "Ideal Logic + System 15, 18, 24, 30 Installation and Servicing",
+  "edition": "November 2010, UIN 206025 A02",
+  "official": true
+ },
+ "limits": {
+  "rows": [
+   {
+    "check": "CO2 (%)",
+    "max": "not stated in manual",
+    "min": "not stated in manual",
+    "kind": ""
+   },
+   {
+    "check": "CO (ppm)",
+    "max": "not stated in manual",
+    "min": "not stated in manual",
+    "kind": ""
+   },
+   {
+    "check": "CO/CO2 ratio",
+    "max": "0.004 or less",
+    "min": "not stated in manual",
+    "kind": "service"
+   }
+  ],
+  "notes": [
+   "Combustion is factory set; no measurement of combustion is needed at commissioning and the air/gas ratio valve must not be adjusted (this 2010 edition).",
+   "Servicing: if CO/CO2 ratio is over 0.004 after flue and combustion-circuit seals, inlet pressure and gas rate have been verified, contact Ideal.",
+   "During servicing and after any work on the combustion circuit check flue and seal integrity, working inlet pressure at maximum rate, gas rate and combustion.",
+   "Analyser must meet BS7927 / BS-EN50379-3 and be calibrated; competence e.g. CPA1."
+  ],
+  "ref": "Servicing schedule Frame 39, page 34 (PDF page 34)",
+  "quote": "If the CO/CO2 ratio is greater than 0.004 AND the integrity of the complete flue system and combustion circuit seals have been verified and the inlet gas pressure (and gas rate) have been verified, then contact Ideal."
+ },
+ "gas": {
+  "inlet": "G20 20 mbar supply; minimum permitted operating pressure of 18 mbar at the appliance inlet (boiler can deliver full output at inlet pressures as low as 14 mbar; minimum meter outlet 19 mbar)",
+  "rates": [
+   {
+    "size": "15",
+    "max": "0.427 l/s (54.7 ft3/h)",
+    "min": "0.139 l/s (17.8 ft3/h)"
+   },
+   {
+    "size": "18",
+    "max": "0.52 l/s (66.1 ft3/h)",
+    "min": "0.139 l/s (17.8 ft3/h)"
+   },
+   {
+    "size": "24",
+    "max": "0.698 l/s (89 ft3/h)",
+    "min": "0.139 l/s (17.8 ft3/h)"
+   },
+   {
+    "size": "30",
+    "max": "0.871 l/s (111 ft3/h)",
+    "min": "0.173 l/s (22 ft3/h)"
+   }
+  ],
+  "ref": "Table 1 General Data and Table 2 Performance Data, page 4 (PDF page 4); Gas Supply, page 8 (PDF page 8)",
+  "quote": "Gas supply 2H - G20 - 20mbar | Gas Consumption l/s 0.139 0.427 0.139 0.52 0.139 0.698 0.173 0.871 (ft3/h) (17.8) (54.7) (17.8) (66.1) (17.8) (89) (22) (111) | a minimum permitted operating pressure of 18mb will be delivered to the inlet of the appliance"
+ },
+ "service": {
+  "pdfPage": 34,
+  "ref": "Servicing, Frame 39 Servicing schedule, page 34",
+  "replace": [
+   "Fan outlet sealing gasket: inspect and replace if necessary",
+   "Burner sealing gasket: inspect for damage, replace as necessary",
+   "Ignition and detection electrodes: replace if not clean and in good condition"
+  ],
+  "checklist": [
+   "Light the boiler and carry out a pre-service check, noting any operational faults",
+   "Check the flue terminal (and guard) is undamaged and clear",
+   "Check all water and gas joints for leaks; remake suspect joints",
+   "Remove the front panel; remove fan/venturi and check the injector for blockage or damage",
+   "Remove and clean the burner with a soft brush; inspect the burner gasket",
+   "Clean the condensate trap/siphon and refill with water",
+   "Clean the heat exchanger",
+   "Check the flue terminal is unobstructed and the flue system is sealed",
+   "Refit the front panel with a good seal",
+   "Test for gas tightness",
+   "Check the gas consumption",
+   "Check combustion (CO and CO2) at the flue sampling point",
+   "Complete the service section of the Benchmark checklist"
+  ]
+ },
+ "parts": [
+  {
+   "name": "Turret Manifold Gasket",
+   "number": "175620",
+   "ref": "Short list of parts, key 232, page 54"
+  },
+  {
+   "name": "Heat Engine Gasket Kit",
+   "number": "175618",
+   "ref": "Short list of parts, key 403, page 54"
+  },
+  {
+   "name": "Siphon Trap Kit",
+   "number": "175583",
+   "ref": "Short list of parts, key 229, page 54"
+  }
+ ],
+ "partsNote": "Ideal product numbers from the manual's short list of parts (2010 edition); check against current Ideal spares.",
+ "faults": [
+  {
+   "code": "L1",
+   "meaning": "Flow temperature overheat lockout or no water flow lockout",
+   "check": "System filled and valves open; pump; flow/return differential; thermistors"
+  },
+  {
+   "code": "L2",
+   "meaning": "Ignition lockout",
+   "check": "Gas pressure at inlet (>18 mbar); gas valve; spark generator; electrodes; condensate blockage; flue"
+  },
+  {
+   "code": "L5",
+   "meaning": "5 resets within 15 minutes",
+   "check": "Turn power off and on"
+  },
+  {
+   "code": "L6",
+   "meaning": "False flame lockout",
+   "check": "Flame detection electrode and wiring"
+  },
+  {
+   "code": "F0",
+   "meaning": "BCC (boiler chip card) not fitted",
+   "check": "Fit the correct BCC (Frame 56)"
+  },
+  {
+   "code": "F1",
+   "meaning": "Low water pressure",
+   "check": "Fill and vent system; pressure sensor connections; replace sensor"
+  },
+  {
+   "code": "F2",
+   "meaning": "Flame loss",
+   "check": "Gas pressure (18 mbar); gas valve; detection electrode; condensate and flue blockage; spark generator; ignition electrode"
+  },
+  {
+   "code": "F3",
+   "meaning": "Fan fault",
+   "check": "Fan wiring and supply; replace fan or PCB"
+  },
+  {
+   "code": "F4",
+   "meaning": "Control / no flow thermistor fault",
+   "check": "Thermistor resistance and wiring; replace thermistor or PCB"
+  },
+  {
+   "code": "F5",
+   "meaning": "Return thermistor fault",
+   "check": "Thermistor resistance and wiring; replace thermistor or PCB"
+  },
+  {
+   "code": "F6",
+   "meaning": "Outside sensor fault",
+   "check": "Sensor wiring and resistance; replace sensor or PCB"
+  },
+  {
+   "code": "F7",
+   "meaning": "Low mains voltage",
+   "check": "Contact electricity provider"
+  },
+  {
+   "code": "F9",
+   "meaning": "PCB fault",
+   "check": "Replace PCB (ensure BCC fitted)"
+  },
+  {
+   "code": "C2",
+   "meaning": "BCC (boiler chip card) fault",
+   "check": "Correct BCC securely inserted in PCB"
+  },
+  {
+   "code": "C0",
+   "meaning": "Reset boiler",
+   "check": "Reset the boiler"
+  }
+ ],
+ "faultsRef": "Fault finding, Frames 68-78, pages 49-52 (PDF pages 49-52)",
+ "gaps": [
+  "Used the November 2010 edition (UIN 206025 A02) hosted on heatingspareparts.com; the app's linked February 2019 edition (UIN 215353 A08, S15-S30 naming) is on idealboilers.com which cannot be reached here. The 2019 edition likely adds the Benchmark CO flowchart (350 ppm / 0.0040 commissioning limits as in other Logic manuals) but this was NOT verified for this model, so no commissioning CO row is given.",
+  "Manual gives no CO2 % range and no CO ppm figure; only the 0.004 servicing ratio.",
+  "Gas rates are given in l/s and ft3/h only (no m3/h)."
+ ]
+}

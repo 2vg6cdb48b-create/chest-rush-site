@@ -1,0 +1,815 @@
+{
+ "id": "x2",
+ "new": null,
+ "addGc": [],
+ "manual": {
+  "url": "https://www.plumbnation.co.uk/documents/viessmann-vitodens-100-w-gas-boiler-installation-guide.pdf",
+  "title": "Vitodens 100-W Type B1HF, B1KF Installation and service instructions for contractors",
+  "edition": "6167586 GB 5/2024",
+  "official": true
+ },
+ "limits": {
+  "rows": [
+   {
+    "check": "CO2 (%) 11 kW (41-819-51)",
+    "max": "7.3 to 10.5",
+    "min": "7.3 to 10.5",
+    "kind": ""
+   },
+   {
+    "check": "CO2 (%) 19 kW (41-819-48)",
+    "max": "7.5 to 10.5",
+    "min": "7.5 to 10.5",
+    "kind": ""
+   },
+   {
+    "check": "CO2 (%) 25 kW (41-819-49)",
+    "max": "7.5 to 10.5",
+    "min": "7.5 to 10.5",
+    "kind": ""
+   },
+   {
+    "check": "CO2 (%) 32 kW (41-819-50)",
+    "max": "7.3 to 10.0",
+    "min": "7.3 to 10.5",
+    "kind": ""
+   },
+   {
+    "check": "CO (ppm)",
+    "max": "under 1000",
+    "min": "under 1000",
+    "kind": ""
+   },
+   {
+    "check": "CO/CO2 ratio",
+    "max": "not stated in manual",
+    "min": "not stated in manual",
+    "kind": ""
+   }
+  ],
+  "notes": [
+   "Always carry out a CO test before and after work on gas appliances (Danger note, static/supply pressure step)",
+   "During commissioning the combustion controller self-calibrates: allow approx. 50 s after burner start before testing emissions",
+   "Measure CO2 at lower heating output first, then upper heating output (service menu b.6: 1 = min, 2 = max); analyser at flue gas port A on the boiler flue connection; re-seal and leak-check port A afterwards",
+   "At upper output the manual says act if CO2 deviates from the permissible range 'by more than 1 %'; at lower output act if it deviates from the range",
+   "If CO, CO2 or O2 are out of range: check the balanced flue for leaks and check the ionisation electrode and its cable",
+   "Annular gap (flue tightness) test: if CO2 in the combustion air is less than 0.2 % or O2 more than 20.6 %, the flue is sufficiently gas-tight; otherwise pressure test the flue at 200 Pa",
+   "Self-calibration lasts approx. 20 s, during which higher than normal CO emissions may occur briefly (Electronic combustion control unit, specification section)",
+   "O2 alternative (natural gas) upper/lower: 11 kW 2.1 to 7.9 / 2.1 to 7.9; 19 and 25 kW 2.1 to 7.6 / 2.1 to 7.6; 32 kW 3.1 to 7.9 / 2.1 to 7.9",
+   "max = upper heating output, min = lower heating output",
+   "GC numbers per kW from the manual's Gas Council No. table (page 11)"
+  ],
+  "ref": "Ch. 4 'Checking the combustion quality', pages 61-62 (PDF pages 61-62); annular gap test page 50; report page 125",
+  "quote": "Permissible CO content The CO content must be < 1000 ppm for all gas types. | Operation with natural gas, Rated heating output (kW) / CO2 content (%) Upper heating output / Lower heating output: 11 7.3 to 10.5 7.3 to 10.5; 19 7.5 to 10.5 7.5 to 10.5; 25 7.5 to 10.5 7.5 to 10.5; 32 7.3 to 10.0 7.3 to 10.5 | O2 content (%) upper/lower: 11 2.1 to 7.9 / 2.1 to 7.9; 19 2.1 to 7.6 / 2.1 to 7.6; 25 2.1 to 7.6 / 2.1 to 7.6; 32 3.1 to 7.9 / 2.1 to 7.9"
+ },
+ "gas": {
+  "inlet": "Gas supply pressure 20 mbar nominal (natural gas). Supply (flow) pressure 13 to 25 mbar: start the boiler; under 13 mbar: do not start, notify gas supplier; over 25 mbar: fit a separate governor upstream set to 20 mbar. Static pressure max. 57.5 mbar. Manual also says: allowing up to 1 mbar pressure drop in the installation pipes, a minimum of 18 mbar can be assumed at the appliance gas connection (BS 6400-1); if operating pressure falls below the measuring device minimum outlet of 19 mbar, check the gas pressure is sufficient.",
+  "rates": [
+   {
+    "size": "B1HF 11 kW",
+    "max": "1.88 m³/h (Natural gas E)",
+    "min": "not stated in manual"
+   },
+   {
+    "size": "B1HF 19 kW",
+    "max": "1.88 m³/h (Natural gas E)",
+    "min": "not stated in manual"
+   },
+   {
+    "size": "B1HF 25 kW",
+    "max": "2.48 m³/h (Natural gas E)",
+    "min": "not stated in manual"
+   },
+   {
+    "size": "B1HF 32 kW",
+    "max": "3.16 m³/h (Natural gas E)",
+    "min": "not stated in manual"
+   }
+  ],
+  "ref": "Checking the static pressure and supply pressure, pages 45-46 (PDF 45-46); Specification B1HF supply values, page 128 (PDF 128)",
+  "quote": "Supply pressure (flow pressure) For natural gas < 13 mbar (1.3 kPa) Do not start the boiler. ... 13 to 25 mbar (1.3 to 2.5 kPa) Start the boiler. > 25 mbar (2.5 kPa) Install a separate gas pressure governor upstream of the system. Set the pre-charge pressure to 20 mbar (2.0 kPa) for natural gas | Measure the static pressure and record it in the report: Max. 57.5 mbar (5.75 kPa). | it can be assumed that a permissible minimum pressure of 18 mbar is present at the appliance's gas connection (reference BS 6400-1 Section 6.2, Pressure absorption) | Supply values Relative to the max. load and 1013 mbar/15 °C Natural gas E m3/h 1.88 1.88 2.48 3.16 (B1HF 11/19/25/32 kW columns)"
+ },
+ "service": {
+  "pdfPage": 36,
+  "ref": "Ch. 4 Commissioning, inspection, maintenance: 'Steps - commissioning, inspection and maintenance', page 36 (maintenance steps pages 51-62)",
+  "replace": [
+   "Burner gasket, burner gauze assembly, thermal insulation ring and electrodes: check for damage; 'Only remove and replace components if they are damaged or worn.' The burner-gasket procedure then says 'Install new burner gasket G'",
+   "Burner gauze assembly: if replaced, also replace the gauze assembly gasket and the fixing screw",
+   "Electrodes: if the gaps are out of tolerance or the electrodes are damaged, replace them with new gaskets (fixing screws 4.5 Nm)",
+   "Gas connection pipe on the burner: refit with a new gasket (30 Nm), then check gas tightness to BS 6891",
+   "Thermal insulation mat in the heat exchanger (if fitted): replace if damaged",
+   "Back draught safety device (multiple connection/cascade only): check damper and gasket, replace if necessary"
+  ],
+  "checklist": [
+   "Carry out a CO test before and after working on the appliance",
+   "Check static pressure (max. 57.5 mbar) and supply (flow) pressure (13 to 25 mbar natural gas)",
+   "Remove the burner (isolate power, wait at least 4 min, close gas valve)",
+   "Check burner gasket, burner gauze assembly, thermal insulation ring and electrodes for damage",
+   "Clean the electrodes (small brush, not wire, or sandpaper) and check electrode gaps (Fig. in manual)",
+   "Check back draught safety devices (only for multiple connection / flue gas cascade)",
+   "Clean the heating surfaces: vacuum, then flush with water; never use brushes",
+   "Check the condensate drain; clean the trap and refill it with water before starting",
+   "Refit the burner (screws 6.5 Nm diagonally; gas pipe with new gasket, 30 Nm) and leak-check gas connections",
+   "Check the expansion vessel pre-charge and system pressure (on a cold system), and the safety valve",
+   "Check electrical connections for firm seating, and all gas equipment for leaks at operating pressure",
+   "Check combustion quality: CO and CO2 (or O2) at lower then upper heating output; record in the report",
+   "Check the flue system for unrestricted flow and leaks"
+  ]
+ },
+ "parts": [],
+ "partsNote": "Manual prints no part numbers; it says maintenance and spare parts can be identified and ordered online (Viessmann Partnershop https://shop.viessmann.com/ or the Viessmann spare part app www.viessmann.com/etapp).",
+ "faults": [
+  {
+   "code": "7",
+   "meaning": "Lead break, cylinder temperature sensor (No DHW heating)",
+   "check": "Check DHW setting in the commissioning assistant and correct if necessary; Check the cylinder temperature sensor (terminal 2); Measure voltage at sensor input on HBMU heat management unit. Setpoint: 3.3 V with sensor disconnected. ..."
+  },
+  {
+   "code": "8",
+   "meaning": "Short circuit, cylinder temperature sensor (No DHW heating)",
+   "check": "Check the cylinder temperature sensor (terminal 2). Replace faulty component if required."
+  },
+  {
+   "code": "11",
+   "meaning": "Lead break, collector temperature sensor (No solar DHW heating or central heating backup)",
+   "check": "Check collector temperature sensor; Measure voltage at sensor input on electronics module (ADIO). Setpoint: 3.3 V with sensor disconnected."
+  },
+  {
+   "code": "12",
+   "meaning": "Short circuit, collector temperature sensor (No solar DHW heating)",
+   "check": "Check collector temperature sensor; Measure voltage at sensor input on electronics module (ADIO). Setpoint: 3.3 V with sensor disconnected."
+  },
+  {
+   "code": "13",
+   "meaning": "Lead break, outside temperature sensor (Controls as if the outside temperature were 0 °C)",
+   "check": "Check operating mode setting in commissioning assistant and remedy if necessary; Check outside temperature sensor and connection to sensor (terminal 4); Measure voltage at sensor input on HBMU heat management unit. Setpoint: 3.3 V with sensor disconnected. ..."
+  },
+  {
+   "code": "14",
+   "meaning": "Short circuit, outside temperature sensor (Regulates as if the outside temperature were 0 °C.)",
+   "check": "Check outside temperature sensor and connection to sensor (terminal 4). Replace faulty components if necessary."
+  },
+  {
+   "code": "15",
+   "meaning": "Lead break, solar cylinder temperature sensor (bottom) (No solar DHW heating)",
+   "check": "Check cylinder temperature sensor. Measure voltage at sensor input on ADIO electronics module. Setpoint: 3.3 V with sensor disconnected."
+  },
+  {
+   "code": "16",
+   "meaning": "Short circuit, solar cylinder temperature sensor (bottom) (No solar DHW heating)",
+   "check": "Check cylinder temperature sensor. Measure voltage at sensor input on ADIO electronics module. Setpoint: 3.3 V with sensor disconnected."
+  },
+  {
+   "code": "29",
+   "meaning": "Lead break, low loss header sensor (Regulates without flow temperature sensor for low loss header.)",
+   "check": "Check commissioning assistant setting, low loss header; Check flow temperature sensor, low loss header; Measure voltage at sensor input on electronics module. Setpoint: 3.3 V with sensor disconnected."
+  },
+  {
+   "code": "30",
+   "meaning": "Short circuit, low loss header sensor (Regulates without flow temperature sensor for low loss header.)",
+   "check": "Check flow temperature sensor, low loss header. Measure voltage at sensor input on electronics module. Set value: 3.3 V with sensor disconnected"
+  },
+  {
+   "code": "49",
+   "meaning": "Lead break, flue gas temperature sensor (Burner in a fault state)",
+   "check": "Check flue gas temperature sensor. Reset the appliance."
+  },
+  {
+   "code": "50",
+   "meaning": "Short circuit, flue gas temperature sensor (Burner in a fault state)",
+   "check": "Check flue gas temperature sensor. Reset the appliance."
+  },
+  {
+   "code": "57",
+   "meaning": "Lead break, room temperature sensor (Normal operation without room influence)",
+   "check": "Check commissioning setting of remote control; Check plug and cable of external room temperature sensor, heating circuit; If no external room temperature sensor installed, replace Vitotrol programming unit."
+  },
+  {
+   "code": "58",
+   "meaning": "Short circuit, room temperature sensor (Normal operation without room influence)",
+   "check": "Check plug and cable of external room temperature sensor, heating circuit. If no external room temperature sensor installed, replace Vitotrol programming unit."
+  },
+  {
+   "code": "59",
+   "meaning": "Power supply, undervoltage",
+   "check": "Check mains voltage. If voltage is correct and the fault occurs repeatedly, replace the fan unit."
+  },
+  {
+   "code": "62",
+   "meaning": "High limit safety cut-out has responded. (Burner in a fault state)",
+   "check": "Check heating system fill level; Check pre-charge pressure in diaphragm expansion vessel. Adjust to required system pressure; Check whether flow rate is sufficient (circulation pump); Check function of 3-way diverter valve. Vent the system. ..."
+  },
+  {
+   "code": "63",
+   "meaning": "Flue gas temperature limiter has responded. (Burner in a fault state)",
+   "check": "Check heating system fill level; Check pre-charge pressure in diaphragm expansion vessel. Adjust to required system pressure; Check whether flow rate is sufficient (circulation pump); Check function of 3-way diverter valve. Vent the system. ..."
+  },
+  {
+   "code": "64",
+   "meaning": "Flame loss during stabilisation or operating phase (Normal operation; burner restarts.)",
+   "check": "Check gas supply (gas pressure and gas flow switch); Check balanced flue system for flue gas recirculation; Check ionisation electrode (replace if necessary); Check the distance of the electrode to the burner gauze assembly and its contamination level."
+  },
+  {
+   "code": "65",
+   "meaning": "Flame signal not present or insufficient at burner start (Burner in a fault state)",
+   "check": "Check gas supply (gas pressure and gas flow switch); Check gas solenoid valve; Check the system for condensate backup; check the condensate drain."
+  },
+  {
+   "code": "67",
+   "meaning": "Ionisation current lies outside the permissible range (Burner in a fault state)",
+   "check": "Check gas supply (gas pressure and gas flow switch), check gas solenoid valve and inlet strainer. Check ionisation electrode for the following: Distance to burner gauze assembly; Check electrode/burner gauze assembly for contamination. ..."
+  },
+  {
+   "code": "68",
+   "meaning": "Flame signal is already present at burner start. (Burner in a fault state)",
+   "check": "Close the gas shut-off valve. Remove connecting cable of the ionisation electrode. Reset the appliance. If the fault persists, replace the HBMU heat management unit"
+  },
+  {
+   "code": "69",
+   "meaning": "Ionisation current lies outside the permissible range (Burner in a fault state)",
+   "check": "Check ionisation electrode for the following: Check whether insulation block is touching electrode ceramic; Check gas solenoid valve: In the service menu under \"b.6\", set the burner output to the lower heating output for approx. 4 min. ..."
+  },
+  {
+   "code": "70",
+   "meaning": "HBMU heat management unit internal fault (Burner in a fault state)",
+   "check": "Replacing the HBMU heat management unit"
+  },
+  {
+   "code": "71",
+   "meaning": "Fan speed too low (Burner in a fault state)",
+   "check": "Check fan for blockage; Check setting for gas type and flue system. Reset the appliance."
+  },
+  {
+   "code": "72",
+   "meaning": "Fan idle state not reached (Burner in a fault state)",
+   "check": "Reset the appliance; If the fault occurs repeatedly, replace the fan unit."
+  },
+  {
+   "code": "73",
+   "meaning": "Internal communication error (Burner in a fault state)",
+   "check": "Reset the appliance. If the fault re-occurs, replace the HBMU heat management unit"
+  },
+  {
+   "code": "74",
+   "meaning": "System pressure too low",
+   "check": "Top up with water. Vent the system. If the fault occurs repeatedly: Check system pressure sensor with external pressure gauge; Check diaphragm expansion vessel pre-charge pressure; Check settings for set system pressure and range."
+  },
+  {
+   "code": "75",
+   "meaning": "No flow rate (System in a fault state)",
+   "check": "Top up with water. Vent the system. If the fault occurs repeatedly: Check/open the BDF valves; Check/replace the flow sensor (if installed); Check/replace the circulation pump."
+  },
+  {
+   "code": "77",
+   "meaning": "HBMU heat management unit data memory (Burner in a fault state)",
+   "check": "Reset the appliance. If the fault re-occurs, replace the HBMU heat management unit"
+  },
+  {
+   "code": "78",
+   "meaning": "No communication between heat management unit and programming unit (Normal operation)",
+   "check": "Check cables and plug-in connections between central control unit and programming unit. Check that the cables are correctly routed and positioned."
+  },
+  {
+   "code": "87",
+   "meaning": "System pressure too high",
+   "check": "Check the system pressure and correct if necessary. Check pre-charge pressure of diaphragm expansion vessel. Check whether BDF valves are open. Check the system pressure sensor with an external pressure gauge."
+  },
+  {
+   "code": "89",
+   "meaning": "Internal circulation pump blocked. (No central heating and no DHW heating)",
+   "check": "Check circulation pump. Replace if necessary."
+  },
+  {
+   "code": "91",
+   "meaning": "DIO electronics module communication error (Function of affected extension in emergency mode)",
+   "check": "Check connections to DIO electronics module and connection to HBMU heat management unit."
+  },
+  {
+   "code": "92",
+   "meaning": "ADIO electronics module communication error (Function of the relevant electronics module in emergency mode)",
+   "check": "Check setting in the commissioning assistant and correct if required; Check connections and leads to the ADIO electronics module; Check PlusBus voltage level (24 to 28 V); Check subscriber number on rotary switch S1 and correct if required."
+  },
+  {
+   "code": "95",
+   "meaning": "OpenTherm remote control not connected (Burner not operational)",
+   "check": "Check connection to the OpenTherm remote control; If OpenTherm is not required, set C.7 in the commissioning assistant to a value not equal to 14."
+  },
+  {
+   "code": "100",
+   "meaning": "PlusBus voltage error (Electronics modules connected to PlusBus not functioning)",
+   "check": "Check whether the PlusBus power supply on the HBMU heat management unit is OK: Remove all connected PlusBus components and reconnect one by one. Check that no more than 1 Vitotrol 200-E is connected to the HBMU. ..."
+  },
+  {
+   "code": "102",
+   "meaning": "Error with communication module (No internet connection)",
+   "check": "Check cables and plug-in connections between heat management unit and communication module."
+  },
+  {
+   "code": "103",
+   "meaning": "Internal communication error, programming unit (Normal operation)",
+   "check": "Check cables and plug-in connections between heat management unit and HMI programming unit."
+  },
+  {
+   "code": "104",
+   "meaning": "External fault message input active",
+   "check": "Check connected external device."
+  },
+  {
+   "code": "142",
+   "meaning": "Communication restriction on CAN bus. INR. (Burner in a fault state)",
+   "check": "Check the fan unit for correct function. For this, check the stepper motor of the fan unit (reference run with mains ON). If the fault persists, check the plug-in connections and cables of the CAN bus. Check further CAN bus subscribers. ..."
+  },
+  {
+   "code": "161",
+   "meaning": "HBMU heat management unit data memory access fault (Burner in a fault state)",
+   "check": "Reset the appliance. If the fault re-occurs, replace the HBMU heat management unit"
+  },
+  {
+   "code": "162",
+   "meaning": "Processor low voltage (Burner in a fault state)",
+   "check": "Reset the appliance. If the fault re-occurs, replace the HBMU heat management unit"
+  },
+  {
+   "code": "163",
+   "meaning": "Checksum error, data memory access, HBMU heat management unit (Burner in a fault state)",
+   "check": "Reset the appliance. If the fault re-occurs, replace the HBMU heat management unit"
+  },
+  {
+   "code": "176",
+   "meaning": "Condensate backup in the heat cell (Burner in a fault state)",
+   "check": "Remove condensate backup. Replace insulation blocks, electrodes and burner gauze assembly."
+  },
+  {
+   "code": "182",
+   "meaning": "Short circuit, outlet temperature sensor (if installed) (No DHW heating)",
+   "check": "Check outlet temperature sensor (plug X7, cores 3 and 4). Measure sensor input on HBMU heat management unit. Setpoint: 3.3 V with sensor disconnected."
+  },
+  {
+   "code": "183",
+   "meaning": "Lead break, outlet temperature sensor (if installed) (No DHW heating)",
+   "check": "Check outlet temperature sensor (plug X7, cores 3 and 4)."
+  },
+  {
+   "code": "184",
+   "meaning": "Short circuit, flow temperature sensor/high limit safety cut-out (Burner in a fault state)",
+   "check": "Check the flow temperature sensor/high limit safety cut-out. Check sensor lead. Replace faulty component if required. Reset the appliance."
+  },
+  {
+   "code": "185",
+   "meaning": "Lead break, flow temperature sensor/high limit safety cut-out (Burner in a fault state)",
+   "check": "Check the flow temperature sensor/high limit safety cut-out. Replace faulty component if required. Reset the appliance."
+  },
+  {
+   "code": "299",
+   "meaning": "Real-time clock fault (Date/time wrong)",
+   "check": "Check the date and time; amend if necessary."
+  },
+  {
+   "code": "345",
+   "meaning": "Temperature limiter has responded.",
+   "check": "Ensure adequate heat transfer; Check heating system fill level; Check pre-charge pressure in diaphragm expansion vessel. Adjust to required system pressure; Check whether flow rate is sufficient (circulation pump); Check function of 3-way diverter valve. ..."
+  },
+  {
+   "code": "346",
+   "meaning": "Ionisation current calibration error (Burner in a fault state)",
+   "check": "Check the gas supply pressure; Check gas solenoid valve strainer on the inlet side for contamination; Check ionisation electrode for contamination; Check flue system. Remove flue gas recirculation if required; Check the condensate drain (condensate blockage). ..."
+  },
+  {
+   "code": "347",
+   "meaning": "Flue gas recirculation (Burner in a fault state)",
+   "check": "Check the flue system for leaks; remedy if necessary; Check the flue system for flue gas back pressure, e.g. caused by an insufficient fall in the flue system, constrictions or blockages. Rectify if necessary. Reset the appliance."
+  },
+  {
+   "code": "348",
+   "meaning": "Gas modulation valve (Burner in a fault state)",
+   "check": "If several heat generators are connected to a common flue system: Check whether \"Multiple connections\" is set in the commissioning assistant. Check the flue system for unrestricted flow. If fault remains, replace gas fan unit."
+  },
+  {
+   "code": "349",
+   "meaning": "Air mass rate flow not detected correctly in fan unit. (Burner in a fault state)",
+   "check": "Check for dust contamination in the supply air; Check burner gauze assembly for contamination. Reset the appliance. If the fault occurs repeatedly, replace the gas fan unit."
+  },
+  {
+   "code": "350, 351",
+   "meaning": "Ionisation current lies outside the permissible range (Burner in a fault state)",
+   "check": "Replace the HBMU heat management unit"
+  },
+  {
+   "code": "352",
+   "meaning": "Combustion CO limit exceeded (Burner in a fault state)",
+   "check": "Check entire flue gas path for the following: Leaks; Flue gas back pressure caused by water pocket (if flue system fall is insufficient); Constrictions; Blockages Repair flue system if necessary. Reset the appliance."
+  },
+  {
+   "code": "353",
+   "meaning": "Insufficient gas supply, burner output reduced (Shutdown with restart if demand exists)",
+   "check": "Check the gas supply. Optically check input-side screen in the gas solenoid valve for contamination. Reset the appliance."
+  },
+  {
+   "code": "354",
+   "meaning": "Gas modulation valve tolerance outside permissible range (Burner in a fault state)",
+   "check": "Replace gas fan unit."
+  },
+  {
+   "code": "355",
+   "meaning": "Analogue signal reference check: Flame signal is already present at burner start (Burner in a fault state)",
+   "check": "Replace the HBMU heat management unit"
+  },
+  {
+   "code": "357",
+   "meaning": "Insufficient gas supply (Burner in a fault state)",
+   "check": "Check that the main gas valve and the gas shut-off valve are open; Test static gas pressure and gas flow pressure; Check that on-site gas line and gas flow switch are correctly sized."
+  },
+  {
+   "code": "359",
+   "meaning": "No ignition spark (Burner in a fault state)",
+   "check": "Check whether the ignition electrode insulation is damaged; Check for a voltage of 230 V ∼ at the ignition module during the ignition phase. If not, replace the HBMU heat management unit ..."
+  },
+  {
+   "code": "361",
+   "meaning": "Flame signal is not present or insufficient at burner start. (Burner in a fault state)",
+   "check": "Check ionisation electrode and connecting cable. Check plug-in connections for loose contacts."
+  },
+  {
+   "code": "364",
+   "meaning": "Internal fault (Burner in a fault state)",
+   "check": "Replace the HBMU heat management unit."
+  },
+  {
+   "code": "365",
+   "meaning": "Feedback from gas valve relay contact implausible (relay contact is \"welded up\"). (Burner in a fault state)",
+   "check": "Replace the HBMU heat management unit."
+  },
+  {
+   "code": "366, 367",
+   "meaning": "Gas valve electricity supply does not turn off. (Burner in a fault state)",
+   "check": "Replacing the HBMU heat management unit"
+  },
+  {
+   "code": "368",
+   "meaning": "Gas pressure switch fault. Forced ventilation time expired. (Burner locked out)",
+   "check": "Check gas supply (gas pressure); If installed: Check gas pressure switch for correct function. If necessary, disconnect the gas pressure switch and check whether the burner starts."
+  },
+  {
+   "code": "369",
+   "meaning": "Flame is lost immediately after flame formation (during safety time) (Burner in a fault state)",
+   "check": "Check gas supply (gas pressure and gas flow switch). Check balanced flue system for flue gas recirculation. Check ionisation electrode for the following: Clearance to burner gauze assembly; Contamination on electrode. Reset the appliance."
+  },
+  {
+   "code": "370",
+   "meaning": "Gas valve or modulation valve will not close. (Burner in a fault state)",
+   "check": "Reset the appliance. If fault occurs repeatedly, replace fan unit."
+  },
+  {
+   "code": "371",
+   "meaning": "Fan speed too low (Burner in a fault state)",
+   "check": "Check the fan. Check the fan connecting cables. Check the fan power supply. Reset the appliance."
+  },
+  {
+   "code": "372",
+   "meaning": "Repeated flame loss during calibration (Burner in a fault state)",
+   "check": "Check ionisation electrode and connecting cable; Check plug-in connections for loose contacts; Check flue system. Remove flue gas recirculation if required; Check system for condensate backup ..."
+  },
+  {
+   "code": "373",
+   "meaning": "Heat transfer too low during calibration Temperature limiter has shut down. (Burner in a fault state)",
+   "check": "Ensure adequate heat transfer; Check circulation pump for faults, scale or blockages; Check function of 3-way diverter valve. Vent the system; Check function of flow sensor. Reset the appliance."
+  },
+  {
+   "code": "374",
+   "meaning": "Preparation for calibration of ionisation current: Stabilisation conditions for pre-calibration not met. (Burner restarts.)",
+   "check": "Check ionisation electrode and connecting cable; Check plug-in connections for loose contacts; Check flue system; remove flue gas recirculation if necessary; Check system for condensate backup ..."
+  },
+  {
+   "code": "375",
+   "meaning": "Performing ionisation current calibration: Calibration not performed. Minimum value or termination criterion not reached. (Burner restarts.)",
+   "check": "Check ionisation electrode and connecting cable; Check plug-in connections for loose contacts; Check flue system; remove flue gas recirculation if necessary; Check system for condensate backup ..."
+  },
+  {
+   "code": "376",
+   "meaning": "Ionisation current differential compared to previous value not plausible (Burner restarts.)",
+   "check": "Check ionisation electrode and connecting cable; Check plug-in connections for loose contacts; Check flue system; remove flue gas recirculation if necessary; Check system for condensate backup ..."
+  },
+  {
+   "code": "377",
+   "meaning": "Post-processing of ionisation current calibration: Stabilisation conditions for post-calibration not met. (Burner in a fault state)",
+   "check": "Check gas type setting. If the fault occurs repeatedly, replace the HBMU heat management unit. Reset the appliance."
+  },
+  {
+   "code": "378",
+   "meaning": "Flame loss during stabilisation or operating phase (Burner in a fault state)",
+   "check": "Check gas supply (gas pressure and gas flow switch); Check flue gas recirculation; Check for contamination of ionisation electrode and burner gauze assembly. Reset the appliance."
+  },
+  {
+   "code": "379",
+   "meaning": "Flame signal not present or insufficient (Burner in a fault state)",
+   "check": "Check ionisation electrode connecting cable for damage and firm seating; Check ionisation electrode, replace if necessary. Reset the appliance."
+  },
+  {
+   "code": "380",
+   "meaning": "Flame is lost immediately after flame formation (during safety time) (Burner in a fault state)",
+   "check": "Check gas supply (gas pressure and gas flow switch). Check balanced flue system for flue gas recirculation. Check ionisation electrode, burner gauze assembly: Distance to burner gauze assembly; Contamination on electrode. Reset the appliance."
+  },
+  {
+   "code": "381",
+   "meaning": "Flame loss during operating phase (Burner in a fault state)",
+   "check": "Check gas supply (gas pressure and gas flow switch). Check balanced flue system for flue gas recirculation. Check ionisation electrode, burner gauze assembly: Clearance to burner gauze assembly; Contamination on electrode. Reset the appliance."
+  },
+  {
+   "code": "382",
+   "meaning": "Fault counter has exceeded limit. (Burner in a fault state)",
+   "check": "Reset the appliance. Work through fault analysis using fault history."
+  },
+  {
+   "code": "383, 384",
+   "meaning": "Possible contamination of gas line (Burner in a fault state)",
+   "check": "Check gas line for contamination; Check the gas supply pressure; Replace gas fan if required. Reset the appliance."
+  },
+  {
+   "code": "385",
+   "meaning": "Short circuit, signal 1, ionisation current HBMU heat management unit faulty. (Burner in a fault state)",
+   "check": "Check IO electrode for earth fault. If the fault persists, replace the HBMU heat management unit. Reset the appliance."
+  },
+  {
+   "code": "386",
+   "meaning": "HBMU heat management unit faulty. (Burner in a fault state)",
+   "check": "Replace the HBMU heat management unit: Reset the appliance."
+  },
+  {
+   "code": "387",
+   "meaning": "Earth fault, ionisation current. HBMU heat management unit faulty. (Burner in a fault state)",
+   "check": "Check ionisation electrode and connecting cable. If the fault persists, replace the HBMU heat management unit: Reset the appliance."
+  },
+  {
+   "code": "388",
+   "meaning": "HBMU heat management unit faulty. (Burner in a fault state)",
+   "check": "Replace the HBMU heat management unit: Reset the appliance."
+  },
+  {
+   "code": "393",
+   "meaning": "Short circuit, second flue gas temperature sensor. (Burner in a fault state)",
+   "check": "Check sensor and leads to sensor. Replace sensor if necessary. Reset the appliance."
+  },
+  {
+   "code": "394",
+   "meaning": "Lead break, second flue gas temperature sensor. (Burner in a fault state)",
+   "check": "Check sensor and leads to sensor. Replace sensor if necessary. Reset the appliance."
+  },
+  {
+   "code": "395",
+   "meaning": "IO electrode earth fault, HBMU heat management unit faulty. (Burner in a fault state)",
+   "check": "Check ignition electrode for earth fault. If the fault persists, replace the HBMU heat management unit. Reset the appliance."
+  },
+  {
+   "code": "396",
+   "meaning": "HBMU heat management unit faulty. (Burner in a fault state)",
+   "check": "Replace the HBMU heat management unit: Reset the appliance."
+  },
+  {
+   "code": "399",
+   "meaning": "IO electrode earth fault, HBMU heat management unit faulty. (Burner in a fault state)",
+   "check": "Check IO electrode for earth fault. If the fault persists, replace the HBMU heat management unit: Reset the appliance."
+  },
+  {
+   "code": "400",
+   "meaning": "HBMU heat management unit faulty. (Burner in a fault state)",
+   "check": "Replace the HBMU heat management unit: Reset the appliance."
+  },
+  {
+   "code": "401",
+   "meaning": "IO electrode earth fault, HBMU heat management unit faulty (Burner in a fault state)",
+   "check": "Check IO electrode for earth fault. If the fault persists, replace the HBMU heat management unit: Reset the appliance."
+  },
+  {
+   "code": "402",
+   "meaning": "HBMU heat management unit faulty (Burner in a fault state)",
+   "check": "Replace the HBMU heat management unit: Reset the appliance."
+  },
+  {
+   "code": "403",
+   "meaning": "Ionisation electrode earth fault, HBMU heat management unit faulty (Burner in a fault state)",
+   "check": "Check IO electrode for earth fault. If the fault persists, replace the HBMU heat management unit: Reset the appliance."
+  },
+  {
+   "code": "404",
+   "meaning": "HBMU heat management unit faulty (Burner in a fault state)",
+   "check": "Replace the HBMU heat management unit: Reset the appliance."
+  },
+  {
+   "code": "405",
+   "meaning": "Ionisation electrode earth fault, HBMU heat management unit faulty (Burner in a fault state)",
+   "check": "Check IO electrode for earth fault. If the fault persists, replace the HBMU heat management unit: Reset the appliance."
+  },
+  {
+   "code": "406, 408, 410",
+   "meaning": "HBMU heat management unit faulty (Burner in a fault state)",
+   "check": "Replace the HBMU heat management unit: Reset the appliance."
+  },
+  {
+   "code": "416",
+   "meaning": "Flue gas temperature sensor incorrectly positioned (Burner locked out)",
+   "check": "Fit flue gas temperature sensor correctly. See \"Repairs\". Carry out mains reset after fault has been remedied."
+  },
+  {
+   "code": "417, 418",
+   "meaning": "HBMU heat management unit faulty (Burner in a fault state)",
+   "check": "Replace the HBMU heat management unit: Reset the appliance."
+  },
+  {
+   "code": "425",
+   "meaning": "Time synchronisation failed.",
+   "check": "Set the time."
+  },
+  {
+   "code": "446",
+   "meaning": "Deviation, heat generator flow temperature sensor/ high limit safety cut-out (Burner in a fault state)",
+   "check": "Check the flow temperature sensor/high limit safety cut-out. Check plug-in connection and lead to sensor. Reset the appliance."
+  },
+  {
+   "code": "447, 448",
+   "meaning": "Deviation, ionisation voltage/ionisation current signal. (Burner in a fault state)",
+   "check": "Replace the HBMU heat management unit: Reset the appliance."
+  },
+  {
+   "code": "449, 451, 452",
+   "meaning": "Error in scheduled program run monitoring (Burner in a fault state)",
+   "check": "Reset the appliance. If this occurs repeatedly, replace the HBMU heat management unit"
+  },
+  {
+   "code": "453",
+   "meaning": "Synchronisation error, sequence (Burner in a fault state)",
+   "check": "Reset the appliance. If this occurs repeatedly, replace the HBMU heat management unit"
+  },
+  {
+   "code": "454",
+   "meaning": "Incorrect parameter set of HBMU heat management unit. (Burner in a fault state)",
+   "check": "Flash correct HBMU heat management unit parameter set."
+  },
+  {
+   "code": "455, 456",
+   "meaning": "Error in program run monitoring (Burner in a fault state)",
+   "check": "Reset the appliance. If this occurs repeatedly, replace the HBMU heat management unit"
+  },
+  {
+   "code": "457",
+   "meaning": "Fan sluggish or blocked. (Burner in a fault state)",
+   "check": "Reset the appliance. Check fan for sluggishness. In the case of severe contamination or grinding noises, replace fan unit."
+  },
+  {
+   "code": "458",
+   "meaning": "Faulty reset sequence (Burner in a fault state)",
+   "check": "Check connecting cable between HBMU heat management unit and HMI programming unit. Reset the appliance."
+  },
+  {
+   "code": "461",
+   "meaning": "Flue gas damper fault (Burner in a fault state)",
+   "check": "Check flue gas damper."
+  },
+  {
+   "code": "462",
+   "meaning": "Feedback input of the external gas safety valve causes the burner start to be aborted. (Burner in a fault state)",
+   "check": "Check the external gas safety valve and connection"
+  },
+  {
+   "code": "463",
+   "meaning": "Contaminated combustion air, flue gas recirculation (Burner in a fault state)",
+   "check": "Check flue system for contamination and flue gas recirculation. Clean flue system if required. Reset the burner."
+  },
+  {
+   "code": "464",
+   "meaning": "Ionisation current too low during calibration. Differential compared to previous value not plausible. (Burner in a fault state)",
+   "check": "Check ionisation electrode and connecting cable. Check plug-in connections for loose contacts; Check whether there is a lot of dust in the ventilation air (e.g. from construction work); Check flue system. Remove flue gas recirculation if required ..."
+  },
+  {
+   "code": "467",
+   "meaning": "Gas supply insufficient during calibration. Contaminated or insufficiently sized gas line. (Burner in a fault state)",
+   "check": "Test static gas pressure and gas flow pressure; Check that on-site gas line and gas flow switch are correctly sized; Visually inspect gas solenoid valve inlet and strainer on the inlet side for contamination. Reset the appliance."
+  },
+  {
+   "code": "468",
+   "meaning": "Ionisation current too high during calibration (Burner in a fault state)",
+   "check": "Check gap between ionisation electrode and burner gauze assembly. Check whether there is a lot of dust in the ventilation air (e.g. from construction work). Reset the appliance."
+  },
+  {
+   "code": "471",
+   "meaning": "System pressure sensor not available, lead break or short circuit. (No heat demand.)",
+   "check": "Check system pressure sensor (plug aND ); Check lead and plug-in connection; Check whether the supply voltage to the sensor is 5 V."
+  },
+  {
+   "code": "474",
+   "meaning": "Error in scheduled program run monitoring (Burner in a fault state)",
+   "check": "Reset the appliance. If the fault re-occurs, replace the HBMU heat management unit"
+  },
+  {
+   "code": "517",
+   "meaning": "Lead break, PlusBus cable, incorrect appliance address set, remote control faulty (Normal operation, remote control not functioning)",
+   "check": "Check setting in the commissioning assistant and correct as necessary; Check remote control cable; Check remote control subscriber number. Replace faulty remote control if applicable."
+  },
+  {
+   "code": "527, 528",
+   "meaning": "Incorrect HBMU heat management unit parameter set (Burner in a fault state)",
+   "check": "Overwrite (flash) the HBMU heat management unit with the correct parameter set."
+  },
+  {
+   "code": "540",
+   "meaning": "Condensate backup in the heat cell (Burner in a fault state)",
+   "check": "Check system for condensate backup; Check the condensate drain and trap; Replace insulation blocks, electrodes and burner gauze assembly if required."
+  },
+  {
+   "code": "544",
+   "meaning": "Lead break, flow temperature sensor, heating circuit 2 with mixer. Incorrect setting during commissioning.",
+   "check": "Check flow temperature sensor, mixer 2. Measure voltage at sensor input on electronics module. Setpoint: 3.3 V with sensor disconnected. Check setting in the commissioning assistant and correct if required. Checking setting of ADIO rotary switch."
+  },
+  {
+   "code": "545",
+   "meaning": "Short circuit, flow temperature sensor, heating circuit 2 with mixer.",
+   "check": "Check flow temperature sensor, mixer 2. Measure voltage at sensor input on electronics module. Set value: 3.3 V with sensor disconnected"
+  },
+  {
+   "code": "574",
+   "meaning": "Room temperature sensor, heating circuit 1 not available. (Normal operation without room influence.)",
+   "check": "Check external room temperature sensor for heating circuit or room temperature sensor on remote control unit."
+  },
+  {
+   "code": "575",
+   "meaning": "Lead break, room temperature sensor, heating circuit 1. (Normal operation without room influence)",
+   "check": "Check external room temperature sensor for heating circuit or room temperature sensor on remote control unit."
+  },
+  {
+   "code": "576",
+   "meaning": "Short circuit, room temperature sensor, heating circuit 1. (Normal operation without room influence)",
+   "check": "Check external room temperature sensor for heating circuit or room temperature sensor on remote control unit."
+  },
+  {
+   "code": "577",
+   "meaning": "Room temperature sensor, heating circuit 2 not available (Normal operation without room influence)",
+   "check": "Check external room temperature sensor for heating circuit or room temperature sensor on remote control unit."
+  },
+  {
+   "code": "578",
+   "meaning": "Lead break, room temperature sensor, heating circuit 2. (Normal operation without room influence)",
+   "check": "Check external room temperature sensor for heating circuit or room temperature sensor on remote control unit."
+  },
+  {
+   "code": "579",
+   "meaning": "Short circuit, room temperature sensor, heating circuit 1. (Normal operation without room influence)",
+   "check": "Check external room temperature sensor for heating circuit or room temperature sensor on remote control unit."
+  },
+  {
+   "code": "682",
+   "meaning": "Air mass flow rate sensor not available (Burner in a fault state)",
+   "check": "Check air mass flow rate sensor."
+  },
+  {
+   "code": "683",
+   "meaning": "Air mass flow rate sensor faulty (Burner in a fault state)",
+   "check": "Check air mass flow rate sensor."
+  },
+  {
+   "code": "684",
+   "meaning": "Back draught safety device faulty (Burner in a fault state)",
+   "check": "Check back draught safety device."
+  },
+  {
+   "code": "694",
+   "meaning": "Signal comparison, deviation, flue gas high limit safety cut-out (Burner in a fault state)",
+   "check": "Check plug-in connection and lead to sensor. Check sensor. Replace sensor if necessary. Reset the appliance."
+  },
+  {
+   "code": "738",
+   "meaning": "OpenTherm remote control connected but not configured (Normal operation)",
+   "check": "Set C.7 in the commissioning assistant to a value of 14."
+  },
+  {
+   "code": "799",
+   "meaning": "Central heating circuit pump reports an electrical fault. No flow rate. (No DHW heating, no central heating)",
+   "check": "Perform a power reset. If this occurs repeatedly, replace the heating circuit pump."
+  },
+  {
+   "code": "979",
+   "meaning": "Both inputs – plug 96 and OpenTherm – are occupied and reporting a heat demand. (Constant heat demand. Set room temperature is exceeded.)",
+   "check": ""
+  },
+  {
+   "code": "980",
+   "meaning": "Minimum flow rate not achieved before the start of DHW heating: ■ Shut-off or too much constriction ■ Scaling or sludge ■ Incorrect hydraulic configuration ■ Circulation pump faulty, air in the heating circuit ■ System pressure unstable or too low (No DHW heating)",
+   "check": "Check that all cylinder shut-off devices are fully open; Check the set hydraulic scheme and correct if necessary; Ensure that the system is fully vented. If necessary, run the entire venting program of the heating circuit again (select via service menu) ..."
+  },
+  {
+   "code": "981",
+   "meaning": "Minimum flow rate not achieved during DHW heating: ■ Shut-off or too much constriction ■ Scaling, sludge ■ Incorrect hydraulic configuration ■ Faulty circulation pump, air in the heating circuit ■ Unstable or excessively low system pressure (No DHW heating)",
+   "check": "Check that all cylinder shut-off devices are fully open; Check the set hydraulic scheme and correct if necessary; Ensure that the system is fully vented. If necessary, run the entire venting program of the heating circuit again (select via service menu) ..."
+  },
+  {
+   "code": "982",
+   "meaning": "Circulation pump heating circuit 1 running dry. (No central heating, no DHW heating)",
+   "check": "Check the DEV; check the circulation pump."
+  }
+ ],
+ "faultsRef": "Ch. 8 Troubleshooting, Fault messages, pages 75-104 (PDF 75-104); fault display page 73",
+ "gaps": [
+  "Only one CO limit (< 1000 ppm, all gas types); no service/commissioning split, no CO/CO2 ratio.",
+  "Gas rates are 'relative to the max. load' (the 11 kW figure 1.88 m³/h equals the 19 kW figure, as the system boiler's DHW heat input is 17.8 kW for both); no minimum gas rate given. 'Natural gas E' taken as G20.",
+  "Manual has no burner pressure/gas valve adjustment figures (electronic combustion control).",
+  "Fault 'check' text is shortened from the manual's Measures column (notes left out)."
+ ]
+}

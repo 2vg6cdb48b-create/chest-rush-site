@@ -1,0 +1,188 @@
+{
+ "id": "i24",
+ "new": {
+  "b": "id",
+  "r": "i-mini 24 / 30 (first gen)",
+  "t": "Combi",
+  "v": [
+   [
+    "24 NG",
+    "47-348-77"
+   ],
+   [
+    "30 NG",
+    "47-348-78"
+   ]
+  ],
+  "d": [
+   [
+    "Installation & servicing",
+    "https://dhsspares.co.uk/userfiles/boiler_manuals/IDE507.pdf"
+   ]
+  ],
+  "s": "https://dhsspares.co.uk/userfiles/boiler_manuals/IDE507.pdf"
+ },
+ "addGc": [],
+ "manual": {
+  "url": "https://dhsspares.co.uk/userfiles/boiler_manuals/IDE507.pdf",
+  "title": "i-mini 24, 30 Installation and Servicing",
+  "edition": "UIN 206743 A07, February 2014",
+  "official": true
+ },
+ "limits": {
+  "rows": [
+   {
+    "check": "CO2 (%)",
+    "max": "not stated in manual",
+    "min": "not stated in manual",
+    "kind": ""
+   },
+   {
+    "check": "CO/CO2 ratio",
+    "max": "under 0.0040",
+    "min": "under 0.0040",
+    "kind": "service"
+   },
+   {
+    "check": "CO (ppm)",
+    "max": "under 350",
+    "min": "under 350",
+    "kind": "commissioning"
+   }
+  ],
+  "notes": [
+   "No CO2 % figures in the technical data.",
+   "The only CO ppm figure is in the commissioning flowchart (pages 62-63); the servicing schedule (Frame 33) gives only the CO/CO2 ratio: contact Ideal if over 0.004 after checking flue, seals, inlet pressure and gas rate.",
+   "Commissioning flowchart: check CO and ratio at maximum rate then minimum rate.",
+   "Flue integrity check at the air sample point: O2 20.6% or more, or CO2 0.2% or less, means OK.",
+   "Do not adjust the air/gas ratio valve; combustion is factory set."
+  ],
+  "ref": "Frame 33 Servicing Schedule, page 33 (PDF page 33); Flowchart for CO level and combustion ratio, pages 62-63 (PDF pages 62-63)",
+  "quote": "If the CO/CO2 ratio is greater than 0.004 AND the integrity of the complete flue system and combustion circuit seals have been verified and the inlet gas pressure (and gas rate) have been verified, then contact Ideal Stelrad Group. | Is CO level less than 350ppm AND CO/CO2 ratio less than 0.0040? | O2 more than or equal to 20.6% OR CO2 less than or equal to 0.2%"
+ },
+ "gas": {
+  "inlet": "G20 20 mbar supply. Minimum permitted operating pressure at the appliance inlet 18 mbar (minimum meter outlet 19 mbar less 1 mbar pipework loss); boiler can give full output at inlet pressures as low as 14mb. Fault finding: gas pressure at boiler inlet over 18 mbar.",
+  "rates": [
+   {
+    "size": "24",
+    "max": "2.512 m³/h (DHW and CH max)",
+    "min": "0.500 m³/h"
+   },
+   {
+    "size": "30",
+    "max": "3.135 m³/h (DHW max); CH max 2.512 m³/h",
+    "min": "0.627 m³/h"
+   }
+  ],
+  "ref": "Table 1 and Tables 2/3 Performance Data, page 4 (PDF page 4); Gas Supply, page 8 (PDF page 8)",
+  "quote": "Gas supply 2H - G20 - 20mbar | (CH) Gas Consumption m3/h 2.512 0.500 0.627 | (DHW) Gas Consumption m3/h 2.512 3.135 | as low as 14mb ... minimum meter outlet of 19mb ... operating pressure of 18mb will be delivered to the inlet of the appliance."
+ },
+ "service": {
+  "pdfPage": 33,
+  "ref": "Servicing, Frame 33 Servicing Schedule, page 33",
+  "replace": [
+   "Fan outlet sealing gasket: inspect, replace if necessary (Frame 35)",
+   "Burner sealing gasket: inspect for damage, replace as necessary (Frame 36); refit correctly positioned and free from damage (Frame 39)",
+   "Flue manifold bottom sealing gasket: check when refitting (Frame 36)"
+  ],
+  "checklist": [
+   "Light the boiler and do a pre-service check, noting any faults",
+   "Check the flue terminal (and guard) is undamaged and clear",
+   "Check all water and gas joints for leaks; remake suspect joints",
+   "Clean the main burner (Frame 36)",
+   "Clean the condensate trap/siphon and heat exchanger (Frames 37, 38)",
+   "Check the main injector for blockage or damage",
+   "Check the flue terminal is unobstructed and the flue system sealed",
+   "If DHW flow rate is in question, check the DHW filter",
+   "Test for gas tightness after servicing",
+   "Refit the front panel with a good seal; refill the trap with water if removed",
+   "Check the gas consumption",
+   "Measure CO and CO2 at the flue sampling point; contact Ideal if ratio over 0.004",
+   "Complete the Benchmark service record"
+  ]
+ },
+ "parts": [],
+ "partsNote": "Spare Parts pages (57-58) give no part numbers; they refer to Ideal Parts (01482 498665).",
+ "faults": [
+  {
+   "code": "L 1",
+   "meaning": "Flow temperature overheat lockout",
+   "check": "System full, valves open; differential over 30°C: check pump; thermistor 9,700-10,300 ohm at 25°C"
+  },
+  {
+   "code": "L 2",
+   "meaning": "Ignition lockout",
+   "check": "Gas pressure at boiler inlet over 18 mbar; 215Vdc at gas valve; gas valve outside pins 4KΩ (±2); spark generator; electrodes; condensate"
+  },
+  {
+   "code": "L 5",
+   "meaning": "5 resets within 15 minutes",
+   "check": "Turn power off and on"
+  },
+  {
+   "code": "L 6",
+   "meaning": "False flame lockout",
+   "check": "Internal wiring; flame detection electrode, replace if needed"
+  },
+  {
+   "code": "F 1",
+   "meaning": "Low water pressure",
+   "check": "Fill and vent system, open valves; pressure sensor"
+  },
+  {
+   "code": "F 2",
+   "meaning": "Flame loss",
+   "check": "Gas pressure at inlet 18 mbar; 215Vdc at gas valve; electrodes; condensate; spark generator"
+  },
+  {
+   "code": "F 3",
+   "meaning": "Fan fault",
+   "check": "Fan wiring; 230Vac at fan blue/brown, then replace fan or PCB"
+  },
+  {
+   "code": "F 4",
+   "meaning": "Flow thermistor fault",
+   "check": "9,700-10,300 ohm at 25°C, 2,400-2,600 at 60°C, 1,000-1,100 at 85°C; wiring; else replace PCB"
+  },
+  {
+   "code": "F 5",
+   "meaning": "Return thermistor fault",
+   "check": "Same values as flow thermistor; wiring; else replace PCB"
+  },
+  {
+   "code": "F 6",
+   "meaning": "Outside sensor fault",
+   "check": "31,000-35,000 ohm at 0°C, 15,000-16,500 at 15°C, 7,700-8,500 at 30°C; wiring; else replace PCB"
+  },
+  {
+   "code": "F 7",
+   "meaning": "Low mains voltage",
+   "check": "Contact electricity provider"
+  },
+  {
+   "code": "F 9",
+   "meaning": "PCB fault",
+   "check": "Ensure the BCC (boiler chip card) is fitted, otherwise replace PCB"
+  },
+  {
+   "code": "c 2",
+   "meaning": "BCC fault (boiler chip card)",
+   "check": "Correct BCC securely fitted, correct orientation; replace BCC; else replace PCB"
+  },
+  {
+   "code": "c 0",
+   "meaning": "Low mains voltage",
+   "check": "Reset boiler"
+  }
+ ],
+ "faultsRef": "Fault Finding, Frames 68-81, pages 50-55 (PDF pages 50-55). Codes show as a letter alternating with a number.",
+ "gaps": [
+  "No CO2 % figures in this manual.",
+  "One CO ppm limit only (350 ppm, commissioning flowchart); no separate in-service CO ppm figure.",
+  "The i-mini (first gen) was made in 24 and 30 only per this manual; no 35.",
+  "The servicing schedule text cross-refers to Frames 39-44 and 69, but the cleaning frames in this edition are numbered 34-39; checklist uses the actual frame numbers.",
+  "Copy hosted on dhsspares.co.uk; official Ideal document UIN 206743 A07. Not found on idealheating.com.",
+  "No part numbers printed in this manual.",
+  "Review: CO 350 ppm relabelled commissioning (flowchart); CO/CO2 ratio labelled service (servicing schedule uses 0.004)."
+ ]
+}

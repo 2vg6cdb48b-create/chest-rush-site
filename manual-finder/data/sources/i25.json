@@ -1,0 +1,198 @@
+{
+ "id": "i25",
+ "new": {
+  "b": "id",
+  "r": "Isar HE24 / HE30 / HE35",
+  "t": "Combi",
+  "v": [
+   [
+    "HE24 NG",
+    "47-348-31"
+   ],
+   [
+    "HE30 NG",
+    "47-348-30"
+   ],
+   [
+    "HE35 NG",
+    "47-348-29"
+   ]
+  ],
+  "d": [
+   [
+    "Installation & servicing",
+    "https://www.dhsspares.co.uk/userfiles/Boiler_Manuals/IDE568.pdf"
+   ]
+  ],
+  "s": "https://www.dhsspares.co.uk/userfiles/Boiler_Manuals/IDE568.pdf"
+ },
+ "addGc": [],
+ "manual": {
+  "url": "https://www.dhsspares.co.uk/userfiles/Boiler_Manuals/IDE568.pdf",
+  "title": "Ideal isar (V3 Flue System) HE24, HE30, HE35 Installation and Servicing",
+  "edition": "February 2008, UIN 203319 A03",
+  "official": true
+ },
+ "limits": {
+  "rows": [
+   {
+    "check": "CO2 (%)",
+    "max": "not stated in manual",
+    "min": "not stated in manual",
+    "kind": ""
+   },
+   {
+    "check": "CO (ppm)",
+    "max": "not stated in manual",
+    "min": "not stated in manual",
+    "kind": ""
+   },
+   {
+    "check": "CO/CO2 ratio",
+    "max": "0.004 or less",
+    "min": "not stated in manual",
+    "kind": "service"
+   }
+  ],
+  "notes": [
+   "Gas input is set by the 1:1 gas valve from the fan air flow and is not adjustable; do not interfere with sealed settings.",
+   "Analyser connects to the sampling point on top of the boiler (Frame 45), or into the flue terminal if access is possible (optional test).",
+   "Do not operate the boiler unless the sealing panel is correctly fitted with a good seal."
+  ],
+  "ref": "Frame 48 Servicing schedule, page 38 (PDF page 38)",
+  "quote": "For correct boiler operation, the CO/CO2 content of the flue gas should not be greater than 0.004 ratio."
+ },
+ "gas": {
+  "inlet": "G20 20 mbar supply; boiler can deliver full output at inlet pressures down to 14 mb, but if dynamic pressures below 20 mb are found ensure this is adequate for all other gas appliances",
+  "rates": [
+   {
+    "size": "HE24",
+    "max": "DHW 0.7 l/s (89.0 ft3/h); CH 0.70 l/s (89.0 ft3/h)",
+    "min": "CH 0.26 l/s (33.1 ft3/h)"
+   },
+   {
+    "size": "HE30",
+    "max": "DHW 0.87 l/s (110 ft3/h); CH 0.70 l/s (89.0 ft3/h)",
+    "min": "CH 0.26 l/s (33.1 ft3/h)"
+   },
+   {
+    "size": "HE35",
+    "max": "DHW 1.03 l/s (131 ft3/h); CH 0.70 l/s (89.0 ft3/h)",
+    "min": "CH 0.26 l/s (33.1 ft3/h)"
+   }
+  ],
+  "ref": "Table 1 General Data, Table 2 (CH) and Table 3 (DHW) Performance Data, page 4 (PDF page 4); Gas Supply, page 8 (PDF page 8)",
+  "quote": "Gas supply 2H - G20 - 20mbar | Table 2 CH: Gas Consumption l/s 0.70 0.26 (ft3/h) (89.0) (33.1) | Table 3 DHW: Gas Consumption l/s 0.7 0.87 1.03 (ft3/h) (89.0) (110) (131) | able to deliver it's full output at inlet pressures down to 14mb. However if dynamic pressures below 20mb are experienced ensure this is adequate for ALL other gas appliances in the property."
+ },
+ "service": {
+  "pdfPage": 38,
+  "ref": "Servicing, Frame 48 Servicing schedule, page 38",
+  "replace": [
+   "Burner sealing gasket and combustion chamber insulation: inspect, replace as necessary",
+   "Combustion chamber insulation: any cracked, damaged or displaced pieces must be replaced",
+   "Ignition and detection electrodes: replace if not clean and in good condition"
+  ],
+  "checklist": [
+   "Light the boiler and carry out a pre-service check, noting any operational faults",
+   "Remove front panel and sealing panel; put the control box in the servicing position",
+   "Remove fan/venturi and check the main injector for blockage or damage",
+   "Remove and clean the burner with a soft brush; inspect the burner gasket and insulation",
+   "Remove and clean the condensate 'S' trap and check the drain for blockage",
+   "Clean the heat exchanger fins and sump; check electrodes and gaps",
+   "Check the flue terminal is unobstructed and the flue system is sealed",
+   "Check the DHW filter for blockage",
+   "Reassemble, refilling the 'S' trap; refit the sealing panel with a good seal",
+   "Test for gas soundness",
+   "Check the gas consumption",
+   "Check CO/CO2 ratio with an analyser at the sampling point",
+   "Complete the service section of the Benchmark checklist"
+  ]
+ },
+ "parts": [
+  {
+   "name": "Gasket kit (servicing)",
+   "number": "170 938 (G.C. E67-527)",
+   "ref": "Short list of parts, key 45, page 61"
+  },
+  {
+   "name": "Seal kit (sealing panel)",
+   "number": "171 014 (G.C. E68-376)",
+   "ref": "Short list of parts, key 52, page 61"
+  },
+  {
+   "name": "Turret gasket",
+   "number": "171 022 (G.C. E68-380)",
+   "ref": "Short list of parts, key 53, page 61"
+  },
+  {
+   "name": "Kit - Trap and Seal",
+   "number": "174 244 (G.C. H40-140)",
+   "ref": "Short list of parts, key 32, page 61"
+  }
+ ],
+ "partsNote": "Ideal product numbers from the manual's 2008 short list of parts; check against current Ideal spares (many isar parts may now be superseded).",
+ "faults": [
+  {
+   "code": "LF",
+   "meaning": "Flame detection error (ignition failure)",
+   "check": "Gas pressure at inlet; about 200V DC at gas valve; detection electrode; spark generator; ignition electrode; syphon/condensate blockage"
+  },
+  {
+   "code": "LE / HE",
+   "meaning": "Internal PCB error",
+   "check": "Hold reset 2 s; power off 5 s and on; replace PCB"
+  },
+  {
+   "code": "LA",
+   "meaning": "Overheat error",
+   "check": "Reset when cold; system full and valves open; pump and flow/return differential (over 25 C); control thermistor; overheat thermostat"
+  },
+  {
+   "code": "L8",
+   "meaning": "Fan error",
+   "check": "Nominal 330V DC red/blue and 14V DC yellow/pink at fan connector; harness; replace fan or PCB"
+  },
+  {
+   "code": "H1",
+   "meaning": "Control thermistor (flow) error",
+   "check": "Thermistor resistance (9,700-10,300 ohm at 25 C) and wiring; replace thermistor or PCB"
+  },
+  {
+   "code": "H2",
+   "meaning": "Control thermistor (return) error",
+   "check": "Thermistor resistance and wiring; replace thermistor or PCB"
+  },
+  {
+   "code": "H3",
+   "meaning": "DHW thermistor error",
+   "check": "Thermistor resistance and wiring; replace thermistor or PCB"
+  },
+  {
+   "code": "H4",
+   "meaning": "Dry fire thermistor error",
+   "check": "Wiring and dry fire thermistor resistance"
+  },
+  {
+   "code": "H9 / L9",
+   "meaning": "Heat exchanger overheat",
+   "check": "System filled and vented, valves open; pump operating; flow through system; dry fire thermistor"
+  },
+  {
+   "code": "HF",
+   "meaning": "Flame detection error (false flame)",
+   "check": "Continuity of flame detection electrode terminals; replace electrode or PCB"
+  },
+  {
+   "code": "Hn",
+   "meaning": "Phase reversal error",
+   "check": "Check supply wiring for reversed live and neutral"
+  }
+ ],
+ "faultsRef": "Fault finding, Frames 84-94, pages 56-60 (PDF pages 56-60)",
+ "gaps": [
+  "Covers the isar HE24/HE30/HE35 with V3 flue system (Feb 2008 A03), copy hosted on dhsspares.co.uk; no copy on Ideal's own site was found. Earlier isar editions / the 'isar + programmer' HE24+P/HE30+P/HE35+P (GC 47 348 43/44/45, separate manual UIN 202851) are not covered.",
+  "Manual prints GC numbers with spaces (47 348 31); written here with hyphens to match the app.",
+  "Manual gives no CO2 % range and no CO ppm limit; only the 0.004 CO/CO2 ratio in the servicing schedule. No commissioning combustion check figures in this 2008 edition.",
+  "CH input is the same for all three sizes (24.4 kW max net); higher sizes only differ on DHW gas rate."
+ ]
+}

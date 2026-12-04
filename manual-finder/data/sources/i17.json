@@ -1,0 +1,200 @@
+{
+ "id": "i17",
+ "new": null,
+ "addGc": [
+  [
+   "S15 NG",
+   "41-796-97"
+  ],
+  [
+   "S18 NG",
+   "41-796-98"
+  ],
+  [
+   "S24 NG",
+   "41-796-99"
+  ],
+  [
+   "S30 NG",
+   "41-860-01"
+  ]
+ ],
+ "manual": {
+  "url": "https://idealheating.com/_gatsby/file/77fc1119c8a2a08621cdfe256978ae8b/Logic%20MAX%20System%20Installation%20&%20Servicing%20-%20October%202025%20UIN%20237661%20A05.pdf",
+  "title": "Ideal Logic Max System2 S15 S18 S24 S30 Installation & Servicing (listed on idealheating.com as 'Logic MAX System Installation & Servicing')",
+  "edition": "10/2025, UIN 237661 A05",
+  "official": true
+ },
+ "limits": {
+  "rows": [
+   {
+    "check": "CO2 (%) 15 kW",
+    "max": "9.5 (± 0.7)",
+    "min": "8.9 (± 0.7)",
+    "kind": ""
+   },
+   {
+    "check": "CO2 (%) 18 kW",
+    "max": "9.3 (± 0.7)",
+    "min": "8.3 (± 0.7)",
+    "kind": ""
+   },
+   {
+    "check": "CO2 (%) 24 kW",
+    "max": "9.2 (± 0.7)",
+    "min": "8.5 (± 0.7)",
+    "kind": ""
+   },
+   {
+    "check": "CO2 (%) 30 kW",
+    "max": "9.6 (± 0.7)",
+    "min": "8.7 (± 0.7)",
+    "kind": ""
+   },
+   {
+    "check": "CO (ppm)",
+    "max": "not stated in manual",
+    "min": "not stated in manual",
+    "kind": "service"
+   },
+   {
+    "check": "CO (ppm)",
+    "max": "under 350",
+    "min": "under 350",
+    "kind": "commissioning"
+   },
+   {
+    "check": "CO/CO2 ratio",
+    "max": "0.004 or less (over 0.004: carry out cleaning procedure)",
+    "min": "not stated in manual",
+    "kind": "service"
+   },
+   {
+    "check": "CO/CO2 ratio",
+    "max": "under 0.0040",
+    "min": "under 0.0040",
+    "kind": "commissioning"
+   }
+  ],
+  "notes": [
+   "Combustion is factory set; do not adjust the air/gas ratio valve.",
+   "Service: measure CO and CO2 at maximum rate first; ratio over 0.004 means do the full Cleaning Procedure, under 0.004 means do the Check Procedure.",
+   "Max/min rate is set from the menu (Section 2.30) and runs for 10 minutes.",
+   "Flue integrity check at the air inlet test point: O2 20.6% or more, or CO2 0.2% or less; otherwise investigate the flue.",
+   "Let combustion stabilise before inserting the probe (avoid flooding the sensor); check at maximum rate then minimum rate.",
+   "Analyser to BS EN 50379-3:2012."
+  ],
+  "ref": "Table 1 General Data, page 6 (PDF page 6); Section 3.1 Servicing Schedule, page 37 (PDF page 37); Flowchart for CO level and combustion ratio, pages 62-63 (PDF pages 62-63)",
+  "quote": "CO2 Content (± 0.7) Max. CH 9.5% 9.3% 9.2% 9.6% Min. CH 8.9% 8.3% 8.5% 8.7% | If the CO / CO2 ratio is greater than 0.004 please proceed to \"Cleaning Procedure\". If the CO / CO2 ratio is less than 0.004 please proceed to \"Check Procedure\". | CO level less than 350ppm AND CO/CO2 ratio less than 0.0040?"
+ },
+ "gas": {
+  "inlet": "G20 20 mbar supply; minimum permitted operating pressure of 18 mbar at the appliance inlet (can deliver full output at inlet pressures as low as 14 mb; minimum meter outlet 19 mb)",
+  "rates": [
+   {
+    "size": "S15",
+    "max": "1.537 m3/h",
+    "min": "0.500 m3/h"
+   },
+   {
+    "size": "S18",
+    "max": "1.872 m3/h",
+    "min": "0.500 m3/h"
+   },
+   {
+    "size": "S24",
+    "max": "2.512 m3/h",
+    "min": "0.500 m3/h"
+   },
+   {
+    "size": "S30",
+    "max": "3.136 m3/h",
+    "min": "0.623 m3/h"
+   }
+  ],
+  "ref": "Table 1 General Data and Table 2 Performance Data, page 6 (PDF page 6); Gas Supply, page 10 (PDF page 10)",
+  "quote": "Gas Supply 2H-G20 - 20 mbar | Gas Consumption m3/h 0.500 1.537 0.500 1.872 0.500 2.512 0.623 3.136 | it can be assumed that a minimum permitted operating pressure of 18mb will be delivered to the inlet of the appliance."
+ },
+ "service": {
+  "pdfPage": 37,
+  "ref": "Section 3 Servicing, 3.1 Servicing Schedule, page 37",
+  "replace": [
+   "Fan outlet sealing gasket: inspect and replace if necessary",
+   "Electrode: replace if damaged (fit with the new gasket supplied)",
+   "Heat engine: replace any gaskets or seals if any sign of damage is evident"
+  ],
+  "checklist": [
+   "Light the boiler and carry out a pre-service check",
+   "Check the flue terminal and guard for damage and obstruction",
+   "Measure CO and CO2 at maximum and minimum rate; ratio over 0.004 means full cleaning, otherwise check procedure",
+   "Check all water and gas joints for leaks",
+   "Cleaning: remove casing, check for leaks, remove flue manifold, fan and burner",
+   "Refit sump outlet cover and flush the heat exchanger with warm water (avoid the electrode)",
+   "Check and clean the electrode, check spark gap; replace if damaged",
+   "Clean out the sump outlet",
+   "Remove, clean and re-prime the condensate trap",
+   "Clean the Ideal system filter (per the filter's own guide)",
+   "Reassemble and carry out post-service combustion circuit checks",
+   "Check system water quality to BS7593:2019",
+   "Gas soundness check up to the gas valve; refit front panel with a good seal",
+   "Complete the Benchmark service record"
+  ]
+ },
+ "parts": [],
+ "partsNote": "Manual has no part numbers; Section 5 refers to idealparts.com / Ideal Parts 01482 498665.",
+ "faults": [
+  {
+   "code": "Overheat Lockout",
+   "meaning": "Flow temperature overheat",
+   "check": "System filled, valves and filter open; flow/return differential; pump; flow and return thermistors"
+  },
+  {
+   "code": "Ignition Lockout",
+   "meaning": "Boiler failed to light",
+   "check": "Inlet gas pressure (>18 mbar); approx 24V DC at gas valve; gas valve coil 4k ohm; spark generator; electrode; condensate blockage"
+  },
+  {
+   "code": "Flame On Before Gas Valve On",
+   "meaning": "False flame",
+   "check": "Internal wiring; electrode condition; replace electrode"
+  },
+  {
+   "code": "Low Water Pressure",
+   "meaning": "CH pressure too low",
+   "check": "Fill and vent (1 to 1.5 bar); pressure switch connections; replace switch"
+  },
+  {
+   "code": "Flame Loss",
+   "meaning": "Flame lost during operation",
+   "check": "Inlet gas pressure (>18 mbar); electrode; condensate and flue blockage; 24V DC at gas valve; spark generator"
+  },
+  {
+   "code": "Fan Fault",
+   "meaning": "Fan not running correctly",
+   "check": "Fan wiring; 230Vac at fan; replace fan or PCB"
+  },
+  {
+   "code": "Flow Thermistor Fault",
+   "meaning": "Flow thermistor fault",
+   "check": "Resistance (9.7-10.3k ohm at 25 C) and wiring; replace thermistor or PCB"
+  },
+  {
+   "code": "Return Thermistor Fault",
+   "meaning": "Return thermistor fault",
+   "check": "Resistance and wiring; replace thermistor or PCB"
+  },
+  {
+   "code": "Outside Sensor Fault",
+   "meaning": "Outside sensor fault",
+   "check": "Sensor wiring and resistance; replace sensor or PCB"
+  }
+ ],
+ "faultsRef": "Section 4 Fault Finding, 4.1-4.13, pages 51-56 (PDF pages 51-56)",
+ "gaps": [
+  "GENERATION MISMATCH: the only official manual found is for the Logic Max System2 (UIN 237661), which Ideal's site lists as 'Logic MAX System'. The first-generation Logic Max System (S24 etc., since replaced by System2) has its own manual, which could not be found. Figures here are for System2; confirm the boiler badge says 'System2' before relying on them.",
+  "GC numbers in this manual (System2, not added to addGc because the entry may be the first-generation model): S15 41-796-97, S18 41-796-98, S24 41-796-99, S30 41-860-01. If the entry is meant to be System2, rename it and add these.",
+  "This boiler shows text fault messages, not numeric codes; the 'code' field holds the message name. 'No CH operation', 'No DHW operation' and 'No display' charts also exist (4.11-4.13).",
+  "No CO ppm limit in the servicing section; the 350 ppm limit is from the Benchmark commissioning flowchart (pages 62-63).",
+  "No part numbers printed in the manual.",
+  "Review: app entry renamed to Logic Max System2 to match this manual, and its GC numbers added."
+ ]
+}

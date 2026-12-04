@@ -1,0 +1,650 @@
+{
+ "id": "w3",
+ "new": null,
+ "addGc": [],
+ "manual": {
+  "url": "https://worcester-bosch.co.uk/support/literature/download/6721835943",
+  "title": "Greenstar 1000 GR1000W C Installation and Maintenance Instructions",
+  "edition": "6721835943 (2024/01) UK",
+  "official": true
+ },
+ "limits": {
+  "rows": [
+   {
+    "check": "CO2 (%)",
+    "max": "8.6 to 10.5",
+    "min": "at least 0.5 lower than the max reading and above 8.1",
+    "kind": ""
+   },
+   {
+    "check": "CO (ppm)",
+    "max": "under 250",
+    "min": "under 250",
+    "kind": "service"
+   },
+   {
+    "check": "CO (ppm)",
+    "max": "under 350",
+    "min": "under 350",
+    "kind": "commissioning"
+   },
+   {
+    "check": "CO/CO2 ratio",
+    "max": "under 0.004",
+    "min": "under 0.004",
+    "kind": "commissioning"
+   }
+  ],
+  "notes": [
+   "Max-output CO2 should be measured 10 minutes after firing (Table 32 footnote).",
+   "At minimum output the offset pressure needs to be adjusted to -5 Pa (± 3 Pa).",
+   "Service section gives no CO/CO2 ratio figure; 0.004 is from the commissioning flow chart (6.9).",
+   "Flue integrity (air inlet sample point, case on, max output): O2 equal to or greater than 20.6%, CO2 less than 0.2%.",
+   "If CO2 is out of tolerance check gas inlet pressure, gas rate, flue/air intake and condensate, burner, exhaust paths and injector before contacting Worcester about gas valve adjustment.",
+   "After servicing: both flue test point plugs in place, front cover fitted and its screws fully tightened."
+  ],
+  "ref": "6.9 CO and combustion check, page 46 (PDF page 46); 6.10 Checking flue integrity, page 46 (PDF page 46); 9.5 Flue gas analysis, Table 32, page 54 (PDF page 54)",
+  "quote": "Natural Gas - Maximum rated Output 1) Between 8.6 and 10.5 % <250ppm; Natural Gas - Minimum rated Output A minimum of 0.5 lower than the maximum reading taken but above 8.1 %. Offset pressure needs to be adjusted according to - 5 Pa (± 3 Pa) pressure at minimum output. <250ppm; 1) Should be measured 10 minutes after firing the appliance. Flow chart: CO < 350ppm CO/CO2 ratio < 0.004. O2 is equal to, or greater than 20.6% / CO2 is less than 0.2%"
+ },
+ "gas": {
+  "inlet": "20 mbar nominal. Natural gas: supply (meter) 18.5 to 23 mbar, appliance inlet 17.5 to 22 mbar, gas valve inlet test point 16 to 20.5 mbar (allowed drop 1 mbar across pipework, 1.5 mbar across appliance)",
+  "rates": [
+   {
+    "size": "24 C",
+    "max": "2.47 m³/h",
+    "min": "9.4 l/min (5.4 kW input, 22% setting, Table 40)"
+   },
+   {
+    "size": "30 C",
+    "max": "3.02 m³/h",
+    "min": "11.6 l/min (6.6 kW input, 22% setting, Table 41)"
+   }
+  ],
+  "ref": "6.6 Checking gas inlet pressure, Table 25, page 45 (PDF page 45); 14.1 Technical data, page 98 (PDF page 98); 14.5.1 Gas setting values, page 101 (PDF page 101)",
+  "quote": "Supply pressure [A] (mbar range) 18.5 -23; Across pipework permitted pressure drop [B] 1; Appliance inlet [C] (mbar range) 17.5 - 22; Across appliance permitted pressure drop [D] 1.5; Gas valve inlet test point [E] (mbar range) 16 - 20.5. Gas inlet pressure (nominal) mbar 20.0 20.0; Natural gas m3/h 2.47 3.02 (24kW NG, 30kW NG)"
+ },
+ "service": {
+  "pdfPage": 53,
+  "ref": "Section 9 Inspection and maintenance, page 53",
+  "replace": [
+   "Burner door lip seal: must be replaced if disturbed (replace the lip seal with a new one when re-assembling the burner door)",
+   "Other gaskets/seals: check and replace where necessary; do not start cleaning unless new gaskets and seals are available",
+   "After heat exchanger servicing, check the back-flow prevention valve (non-return flap) and gas-air pipe seal on the burner door interface"
+  ],
+  "checklist": [
+   "Check the gas valve, all gas joints and test points for leaks with an analyser/sniffer",
+   "Check system joints; do an expansion vessel check if water often needs adding",
+   "Check the condensate system is not obstructed; clean and refill the trap",
+   "Check the flue (and terminal guard) is unobstructed and undamaged",
+   "Check working gas inlet pressure at max output (9.4)",
+   "Flue gas analysis at max and min: CO, CO/CO2 ratio and CO2 (9.5)",
+   "Check flue integrity (9.6)",
+   "Remove the burner door; vacuum and soft-brush the heat exchanger, rinse the bottom with mains water; no chemicals or steel brushes (9.7)",
+   "Check burner, burner door insulation and electrodes; fit a new lip seal (9.7, 9.8)",
+   "Clean the condensate trap (9.9)",
+   "Check ionisation/ignition electrode gap, replace if needed (9.10); check flow/return NTC positions (9.11)",
+   "Clean the rain protection on the flue outlet (9.13); check the expansion vessel (9.14)",
+   "Refit flue test point plugs and front cover with screws fully tightened; complete the service record"
+  ]
+ },
+ "parts": [],
+ "partsNote": "Manual has no spare parts list or gasket/seal part numbers.",
+ "faults": [
+  {
+   "code": "200",
+   "meaning": "Boiler in heating mode (operating code)",
+   "check": "Operating message, not a fault"
+  },
+  {
+   "code": "201",
+   "meaning": "Boiler in hot water mode (operating code)",
+   "check": "Operating message, not a fault"
+  },
+  {
+   "code": "202",
+   "meaning": "Boiler in anti-cycle mode (operating code)",
+   "check": "Operating message, not a fault"
+  },
+  {
+   "code": "203",
+   "meaning": "Boiler in standby, no heat energy demand (operating code)",
+   "check": "Operating message, not a fault"
+  },
+  {
+   "code": "204",
+   "meaning": "Current primary water temperature higher than set val. (operating code)",
+   "check": "The actual boiler water temperature is higher than the target boiler water temperature. The boiler is switched off"
+  },
+  {
+   "code": "208",
+   "meaning": "Chimney sweep demand (operating code)",
+   "check": "Operating message, not a fault"
+  },
+  {
+   "code": "213",
+   "meaning": "Temp difference between supply and return exceeding limit (locking)",
+   "check": "Check the flow and return temperature sensor; Check circulation pump"
+  },
+  {
+   "code": "214",
+   "meaning": "Fan shut down during safety time (locking)",
+   "check": "Reset the appliance; Create a heat demand; check if the boiler fires up; Check the voltage to the fan and the continuity of the fan harness; Check the power modulation on the fan; PCB may be defective"
+  },
+  {
+   "code": "219",
+   "meaning": "Supply or return water too hot (locking)",
+   "check": "Check the supply and return water pipes"
+  },
+  {
+   "code": "222",
+   "meaning": "Interruption of the NTC cabling (locking)",
+   "check": "Check the wiring of the flow temperature sensor"
+  },
+  {
+   "code": "223",
+   "meaning": "Interruption of the NTC cabling (locking)",
+   "check": "Check the wiring of the flow temperature sensor"
+  },
+  {
+   "code": "224",
+   "meaning": "Safety temp. limiter has tripped (blocking/locking)",
+   "check": "Check if lead is disconnected from the temperature limiter; Check the high limit of the temperature limiter and the harness for continuity"
+  },
+  {
+   "code": "227",
+   "meaning": "No flame signal after ignition (blocking/locking)",
+   "check": "Tip: Check the ceramic insulator is not damaged, this can cause the spark to earth, twist and pull the ceramic insulator to ensure it is not broken"
+  },
+  {
+   "code": "228",
+   "meaning": "Flame signal without flame present (locking)",
+   "check": "Tip: Check the ceramic insulator is not damaged, this can cause the spark to earth, twist and pull the ceramic insulator to ensure it is not broken; Check the flame sense and the lead and replace if required"
+  },
+  {
+   "code": "229",
+   "meaning": "Flame failed during burner operation (blocking)",
+   "check": "Tip: Check the ceramic insulator is not damaged, this can cause the spark to earth, twist and pull the ceramic insulator to ensure it is not broken"
+  },
+  {
+   "code": "232",
+   "meaning": "Boiler locked by external switching contact (blocking)",
+   "check": "External cut off switch not used in UK: Ensure nothing is plugged into red I3 connection; Connection plug for external switch contact is not plugged into control unit"
+  },
+  {
+   "code": "233",
+   "meaning": "Boiler identification module or device electronics faulty (locking)",
+   "check": "If code plug is present:; Check that correct plug is inserted; Check the code plug is not damaged; Replace the code plug if required. If code plug is not present:; Check appliance electronics (PCB), replace if necessary"
+  },
+  {
+   "code": "234",
+   "meaning": "Gas valve electrical fault (locking)",
+   "check": "Check the gas supply to the property and the inlet on the gas valve (check drop on inlet); Check the connections on the gas valve and the board (loose connection); Check the continuity down harness and replace if required"
+  },
+  {
+   "code": "235",
+   "meaning": "Conflicting versions of boiler electr. and boiler identification (locking)",
+   "check": "If code plug is present:; Check that correct plug is inserted; Check the code plug is not damaged; Check the code plug software version; Replace the code plug if required. If code plug is not present:"
+  },
+  {
+   "code": "237",
+   "meaning": "System fault (locking)",
+   "check": "If code plug is present:; Check that correct plug is inserted; Check the code plug is not damaged; Replace the code plug if required. If code plug is not present:; Check appliance electronics (PCB), replace if necessary"
+  },
+  {
+   "code": "238",
+   "meaning": "Boiler electronics faulty (locking)",
+   "check": "Check the gas supply to the property and the inlet on the gas valve (check drop on inlet); Check the connections on the gas valve and the board (loose connection); Check the continuity down harness and replace if required"
+  },
+  {
+   "code": "240",
+   "meaning": "Interruption of the NTC cabling (locking)",
+   "check": "Check the wiring of the return temperature sensor"
+  },
+  {
+   "code": "241",
+   "meaning": "Interruption of the NTC cabling (locking)",
+   "check": "Check the wiring of the return temperature sensor"
+  },
+  {
+   "code": "245",
+   "meaning": "State out of range (locking)",
+   "check": "Restart the appliance to see if the problem re-occurs; Check the electrical connections on the board (check for loose wires etc.); Check the code plug, if present, is not damaged; Replace the code plug, if present and required"
+  },
+  {
+   "code": "249",
+   "meaning": "Internal software error (locking)",
+   "check": "Restart the appliance to see if the problem re-occurs; Check the electrical connections on the board (check for loose wires etc.); Check the code plug, if present, is not damaged; Replace the code plug, if present and required"
+  },
+  {
+   "code": "250",
+   "meaning": "Default software error (locking)",
+   "check": "Restart the appliance to see if problem re-occurs; Check the electrical connections on the board (check for loose wires etc.); Check the code plug, if present, is not damaged; Replace the code plug, if present and required"
+  },
+  {
+   "code": "251",
+   "meaning": "Flash test error (locking)",
+   "check": "Restart the appliance to see if the problem re-occurs; Check the electrical connections on the board (check for loose wires etc.); Check the code plug, if present, is not damaged; Replace the code plug, if present and required"
+  },
+  {
+   "code": "252",
+   "meaning": "Stack overflow (locking)",
+   "check": "Restart the appliance to see if the problem re-occurs; Check the electrical connections on the board (check for loose wires etc.); Check the code plug, if present, is not damaged; Replace the code plug, if present and required"
+  },
+  {
+   "code": "253",
+   "meaning": "RAM test error (locking)",
+   "check": "Restart the appliance to see if the problem re-occurs; Check the electrical connections on the board (check for loose wires etc.); Check the code plug, if present, is not damaged; Replace the code plug, if present and required"
+  },
+  {
+   "code": "254",
+   "meaning": "Eeprom test error (locking)",
+   "check": "Restart the appliance to see if the problem re-occurs; Check the electrical connections on the board (check for loose wires etc.); Check the code plug, if present, is not damaged; Replace the code plug, if present and required"
+  },
+  {
+   "code": "258",
+   "meaning": "Internal watchdog error (locking)",
+   "check": "Restart the appliance to see if the problem re-occurs; Check the electrical connections on the board (check for loose wires etc.); Check the code plug, if present, is not damaged; Replace the code plug, if present and required"
+  },
+  {
+   "code": "259",
+   "meaning": "AD reference error (locking)",
+   "check": "Restart the appliance to see if the problem re-occurs; Check the electrical connections on the board (check for loose wires etc.); Check the code plug, if present, is not damaged; Replace the code plug, if present and required"
+  },
+  {
+   "code": "262",
+   "meaning": "Internal OS error (locking)",
+   "check": "Restart the appliance to see if the problem re-occurs; Check the electrical connections on board (check for loose wires etc.); Check the code plug, if present, is not damaged; Replace the code plug, if present and required"
+  },
+  {
+   "code": "263",
+   "meaning": "Program sequence error (locking)",
+   "check": "Restart the appliance to see if the problem re-occurs; Check the electrical connections on the board (check for loose wires etc.); Check the code plug, if present, is not damaged; Replace the code plug, if present and required"
+  },
+  {
+   "code": "265",
+   "meaning": "Heat demand lower than energy supplied (operating code)",
+   "check": "Operating message, not a fault"
+  },
+  {
+   "code": "268",
+   "meaning": "Relay test was activated (operating code)",
+   "check": "Operating message, not a fault"
+  },
+  {
+   "code": "269",
+   "meaning": "Flame monitoring (locking)",
+   "check": "Restart the appliance to see if the problem re-occurs; Check the electrical connections on the board (check for loose wires etc.); Replace the control unit (PCB)"
+  },
+  {
+   "code": "270",
+   "meaning": "Starting up boiler (operating code)",
+   "check": "Operating message, not a fault"
+  },
+  {
+   "code": "273",
+   "meaning": "Operation of burner and fan interrupted (operating code)",
+   "check": "Operating message, not a fault"
+  },
+  {
+   "code": "275",
+   "meaning": "Boiler electronics in test mode (operating code)",
+   "check": "Operating message, not a fault"
+  },
+  {
+   "code": "278",
+   "meaning": "Sensor test failed: DHW mode and heating mode do not function (locking)",
+   "check": "Check the sensor cables"
+  },
+  {
+   "code": "283",
+   "meaning": "Burner starting (operating code)",
+   "check": "Operating message, not a fault"
+  },
+  {
+   "code": "284",
+   "meaning": "Opening air/gas ratio control valve/oil solenoid valves (operating code)",
+   "check": "Operating message, not a fault"
+  },
+  {
+   "code": "285",
+   "meaning": "Return temperature is too hot (blocking)",
+   "check": "Check the return temperature sensor; Check circulation pump"
+  },
+  {
+   "code": "305",
+   "meaning": "Heat exchanger in hot water anti-cycle mode (operating code)",
+   "check": "Anti-fast cycle mode, domestic hot water keep warm function; Diverter valve is held in the hot water position for a period of time; Check for false demands on the cold water inlet"
+  },
+  {
+   "code": "306",
+   "meaning": "Flame signal after closing the fuel supply (locking)",
+   "check": "Tip: Ensure the working pressure returns immediately to the standing pressure when the gas valve closes; Check the gas supply to the property and the inlet on the gas valve (check drop on inlet)"
+  },
+  {
+   "code": "341",
+   "meaning": "Temperature rise at heat exchanger too rapid (blocking)",
+   "check": "Open isolation valves; Confirm sufficient flow; Connect plug to pump; Replace pump"
+  },
+  {
+   "code": "347",
+   "meaning": "Return temp exceeds flow temp for over 20 sec (blocking)",
+   "check": "Check the flow and return temperature sensor; Check circulation pump"
+  },
+  {
+   "code": "351",
+   "meaning": "Flow temperature sensor interrupted (blocking)",
+   "check": "Connect the plug to the flow temperature sensor; Check and replace flow temperature sensor and harness; Check and replace the connecting lead to the flow temperature sensor; Check and replace control unit/burner control unit"
+  },
+  {
+   "code": "353",
+   "meaning": "Test non-volatile lockout",
+   "check": "Device may not start temporarily, never been off for 20 min for 24 h"
+  },
+  {
+   "code": "357",
+   "meaning": "Ventilation program (operating code)",
+   "check": "Operating message, not a fault"
+  },
+  {
+   "code": "358",
+   "meaning": "Anti-seizing functn. active (operating code)",
+   "check": "Operating message, not a fault"
+  },
+  {
+   "code": "360",
+   "meaning": "Incomparable code plug (locking)",
+   "check": "If code plug is present:; Check that correct plug is inserted; Check the code plug is not damaged; Replace the code plug if required. If code plug is not present:; Check appliance electronics (PCB), replace if necessary"
+  },
+  {
+   "code": "362",
+   "meaning": "Boiler identification module or boiler electronics faulty (locking)",
+   "check": "Wrong code plug is inserted; Check the code plug is not damaged; Replace the code plug if required"
+  },
+  {
+   "code": "363",
+   "meaning": "Ionisation current did not drop during ionisation test (locking)",
+   "check": "Check and replace the ionisation cable electrode assembly; Check and replace the electrodes if required; Check and replace the control unit"
+  },
+  {
+   "code": "364",
+   "meaning": "Solenoid valve ev2 leaking. (locking)",
+   "check": "Check the gas valve, replace if required; Check electrodes and connecting leads, replace if required; Check and replace the control unit"
+  },
+  {
+   "code": "365",
+   "meaning": "Solenoid valve ev1 leaking. (locking)",
+   "check": "Check the gas valve, replace if required; Check electrodes and connecting leads, replace if required; Check and replace the control unit"
+  },
+  {
+   "code": "568",
+   "meaning": "Water Pressure Sensor not connected or defect (locking)",
+   "check": "Check water pressure sensor and cables"
+  },
+  {
+   "code": "578",
+   "meaning": "NTC is damaged (locking)",
+   "check": "Change NTC"
+  },
+  {
+   "code": "522",
+   "meaning": "NTC Drift Test is running (operating code)",
+   "check": "Check the difference between return and supply temperature value"
+  },
+  {
+   "code": "604",
+   "meaning": "System fault burner control unit (locking)",
+   "check": "Reset appliance - factory reset; If the fault persists following a reset, the burner control unit is faulty and must be replaced"
+  },
+  {
+   "code": "1010",
+   "meaning": "No BUS communication (operating code)",
+   "check": "Check the HMI for display and remove the HMI and the test voltage to the HMI; Check the HMI plug on far right of the control unit (low voltage connection)"
+  },
+  {
+   "code": "1013",
+   "meaning": "Max. combustion point reached (non-blocking)",
+   "check": "Check the maintenance menu; Reset the maintenance code via the reset menu"
+  },
+  {
+   "code": "1018",
+   "meaning": "Maintenance interval expired (maintenance/warning)",
+   "check": "Check the maintenance date set in the menu; Reset the maintenance code via the reset menu"
+  },
+  {
+   "code": "1019",
+   "meaning": "Incorrect pump type detected",
+   "check": "Pump communication failure or wrong pump is fitted (non-ErP); Check the pump communication wire is connected and has continuity; Replace the pump for correct modulating pump"
+  },
+  {
+   "code": "1021",
+   "meaning": "Cylinder charging or hot water temperature sensor faulty (blocking)",
+   "check": "Check the domestic hot water temperature sensor connected and the plug connected to temperature sensor; Check the resistance of the temperature sensor and replace if required; Check the continuity of harness and replace if required"
+  },
+  {
+   "code": "1023",
+   "meaning": "Maximum run time including standby time reached (non-blocking)",
+   "check": "Check the maintenance menu; Reset the maintenance code via the reset menu"
+  },
+  {
+   "code": "1025",
+   "meaning": "Return temp. sensor is faulty",
+   "check": "Not fitted on the boiler"
+  },
+  {
+   "code": "1068",
+   "meaning": "Outside temp. sensor or lambda probe faulty (maintenance/warning)",
+   "check": "Check the outdoor sensor plug is connected; Check the resistance of the sensor and replace if required; Check the continuity of harness and replace if required; Replace the outdoor sensor"
+  },
+  {
+   "code": "1073",
+   "meaning": "Short circuit of the flow temperature sensor (maintenance/warning)",
+   "check": "Check the flow temperature sensor plug is connected; Check the resistance of the flow temperature sensor and replace if required; Check the continuity of harness and replace if required; Replace the flow temperature sensor"
+  },
+  {
+   "code": "1074",
+   "meaning": "No signal from flow temperature sensor (maintenance/warning)",
+   "check": "Check the flow temperature sensor plug is connected; Check the resistance of the flow temperature sensor and replace if required; Check the continuity of harness and replace if required; Replace the flow temperature sensor"
+  },
+  {
+   "code": "2085",
+   "meaning": "Internal fault (locking)",
+   "check": "Reset the appliance; Switch off the appliance for 30 s then turn back on; Check the incoming mains voltage; Check the polarity; Replace the PCB"
+  },
+  {
+   "code": "2207",
+   "meaning": "Low level/ no PWM signal from the calculation pump (blocking)",
+   "check": "Check pump; Check the valve position in the heating circuit, open the valve if necessary; Check the communication socket of the pump"
+  },
+  {
+   "code": "2908",
+   "meaning": "System fault boiler electronics/basic controller (locking)",
+   "check": "Restart the appliance to see if the problem re-occurs; If the fault remains after resetting: the control unit is defective and must be replaced"
+  },
+  {
+   "code": "2910",
+   "meaning": "Fault in flue system (locking)",
+   "check": "Check the flue for obstructions and remove any found. (→ ; Check the flue integrity Chapter 9.6, page 54); check for water in the sump and check the condensate trap operation"
+  },
+  {
+   "code": "2915",
+   "meaning": "The fan keeps running after the post purge (locking)",
+   "check": "Reset the appliance; Create a heat demand; check if the boiler is operating; Check the voltage to the fan and the continuity of the fan harness; Check the power modulation on the fan; PCB may be defective"
+  },
+  {
+   "code": "2916",
+   "meaning": "Gas valve was detected to be open during post purge (locking)",
+   "check": "Carry out a localised tightness test on the gas valve and replace if required; Check the voltage to gas valve; The gas valve or the control unit may have a fault"
+  },
+  {
+   "code": "2920",
+   "meaning": "Fault in flame monitoring (locking)",
+   "check": "Possible control unit fault, no checks available"
+  },
+  {
+   "code": "2923",
+   "meaning": "Unexpected feedback from the modulating/ current controlled gas valve (locking)",
+   "check": "Possible control unit fault, check the control unit"
+  },
+  {
+   "code": "2924",
+   "meaning": "No feedback from the gas valve (locking)",
+   "check": "Check the voltage to the gas valve; Check the resistance of the gas valve coils; Check the continuity of harness and replace if required; The gas valve or the PCB may have a fault; Check gas valve cable and connectors"
+  },
+  {
+   "code": "2925",
+   "meaning": "Too low feedback from the modulating gas valve (locking)",
+   "check": "Check the voltage to the gas valve; Check the resistance of the gas valve coils; Check the continuity of harness and replace if required"
+  },
+  {
+   "code": "2926",
+   "meaning": "Too high feedback from the modulating/ current controlled gas valve (locking)",
+   "check": "Check the voltage to the gas valve; Check the resistance of the gas valve coils; Check the continuity of harness and replace if required; The gas valve or the PCB may have a fault"
+  },
+  {
+   "code": "2927",
+   "meaning": "Flame failed during operation (blocking)",
+   "check": "Check the gas supply to the property and the inlet on the gas valve (check drop on inlet) and replace if required; Check the flame sense probe and the ignition transformer to the heat exchanger"
+  },
+  {
+   "code": "2928",
+   "meaning": "Internal error",
+   "check": "Restart the appliance to see if the problem re-occurs; If the fault remains after resetting: the burner controller (PCB) is defective; Perform a factory reset on the appliance to see if the problem re-occurs"
+  },
+  {
+   "code": "2930",
+   "meaning": "System fault heat exchanger electronics / basic controller (locking)",
+   "check": "If the fault persists following a reset, the control unit is faulty and must be replaced"
+  },
+  {
+   "code": "2931",
+   "meaning": "Illegal instruction executed by microcontroller",
+   "check": "Restart the appliance to see if the problem re-occurs; If the fault remains after resetting: the burner controller (PCB) is defective; Perform a factory reset on the appliance to see if the problem re-occurs"
+  },
+  {
+   "code": "2940",
+   "meaning": "Low voltage (locking)",
+   "check": "Restart the appliance to see if the problem re-occurs; If the fault remains after resetting: the burner controller (PCB) is defective"
+  },
+  {
+   "code": "2946",
+   "meaning": "Incorrect code plug detected (locking)",
+   "check": "If code plug is present:; Check that correct plug is inserted; Check the code plug is not damaged; Check code plug against the part number; Replace the code plug if required. If code plug is not present:"
+  },
+  {
+   "code": "2948",
+   "meaning": "No flame signal with low output (blocking)",
+   "check": "The burner starts automatically after purging. It may cause strong winds; If the fault occurs repeatedly: check the settings of the CO values; Check the flue integrity; Check the flue terminal"
+  },
+  {
+   "code": "2949",
+   "meaning": "No flame signal with high output (blocking)",
+   "check": "It may cause strong winds or flue gas recirculation. The burner starts automatically after purging; Check the flue integrity; Check the flue terminal position; Check the CO settings and adjust"
+  },
+  {
+   "code": "2950",
+   "meaning": "No flame signal following starting procedure (blocking)",
+   "check": "Check the CO settings and adjust; Check the burner and the heat exchanger gaskets; Check the gas pressure during operation at full load"
+  },
+  {
+   "code": "2951",
+   "meaning": "Loss of flame too many times (locking)",
+   "check": "Note: Front cover sealing issues can cause this fault; Refer to blocking errors(s) that lead to this locking error. Check the fault history on the appliance; Possibly the purging of the gas pipe is incomplete"
+  },
+  {
+   "code": "2952",
+   "meaning": "Internal fault when testing ionisation signal (locking)",
+   "check": "Restart the appliance to see if the problem re-occurs; If the fault remains after resetting: the burner controller (PCB) is defective"
+  },
+  {
+   "code": "2955",
+   "meaning": "Heat exchanger does not support the parameters set for the hydraulic configuration (blocking)",
+   "check": "Verify that the following settings are correct. This can only be reset by powering off the appliance; Internal DHW hydraulic = 1/ON; Heat circuit 1 hydraulic = 1/ON; CH hydraulic = 1/ON"
+  },
+  {
+   "code": "2956",
+   "meaning": "Hydraulic configuration at the heat exchanger activated (operating code)",
+   "check": "Verify that the following settings are correct. This can only be reset by powering off the appliance; Internal DHW hydraulic = 1/ON; Heat circuit 1 hydraulic = 1/ON; CH hydraulic = 1/ON"
+  },
+  {
+   "code": "2957",
+   "meaning": "Internal control error (locking)",
+   "check": "Restart the appliance to see if the problem re-occurs; If the fault remains after resetting: the controller (PCB) is defective and must be replaced"
+  },
+  {
+   "code": "2958",
+   "meaning": "System fault, appliance electronics (locking)",
+   "check": "Perform factory reset; Check electrical connections; Check and replace the control unit"
+  },
+  {
+   "code": "2959",
+   "meaning": "System fault, appliance electronics (blocking)",
+   "check": "Check and replace the control unit and code plug, if fitted"
+  },
+  {
+   "code": "2960",
+   "meaning": "System fault, appliance electronics (blocking)",
+   "check": "Check and replace the control unit and code plug, if fitted"
+  },
+  {
+   "code": "2961",
+   "meaning": "No fan signal available (locking)",
+   "check": "Check the mains voltage to the fan; Check the fan harness for continuity and replace if required; Replace the fan; Replace the control unit"
+  },
+  {
+   "code": "2962",
+   "meaning": "Fan not running (locking)",
+   "check": "Check the mains voltage to the fan; Check the fan harness for continuity and replace if required; Replace the fan; Replace the control unit"
+  },
+  {
+   "code": "2963",
+   "meaning": "Signal from flow and heat exchanger temperature sensor outside the permissible range (blocking)",
+   "check": "Check the flow through the appliance and that the system is filled; Check for air locks in the system and purge if required; Check the heat exchanger sensor (primary thermistor) and the plug connected to the temperature sensor"
+  },
+  {
+   "code": "2964",
+   "meaning": "Flow rate in heat exchanger too low (blocking)",
+   "check": "Check the flow through the appliance and that the system is filled; Check for air locks in the system and purge if required; Check the heat exchanger sensor (primary thermistor) and the plug connected to the temperature sensor"
+  },
+  {
+   "code": "2965",
+   "meaning": "Flow temperature too high (blocking)",
+   "check": "Check the flow through the appliance and the system is filled; Check for the air locks in the system and purge if required; Check the isolation valves"
+  },
+  {
+   "code": "2966",
+   "meaning": "Flow temperature rise in heat exchanger too rapid (blocking)",
+   "check": "Check the flow through the appliance and the system is filled; Check for the air locks in the system and purge if required; Check the isolation valves; Check the pump is operating freely and check the voltage to the pump"
+  },
+  {
+   "code": "2972",
+   "meaning": "Mains voltage too low",
+   "check": "Check the mains voltage on the appliance (L and N)"
+  },
+  {
+   "code": "2973",
+   "meaning": "System fault boiler electronics / basic controller",
+   "check": "Perform factory reset; Check and replace control unit"
+  },
+  {
+   "code": "2974",
+   "meaning": "Internal fault",
+   "check": "Restart the appliance and check if fault remains; Check and replace control unit"
+  },
+  {
+   "code": "2980",
+   "meaning": "Super lock out fault: The appliance has been reset 6 times within 15 minutes. (Boiler locked. Contact a qualified heating engineer) (locking)",
+   "check": "After power cycle 2980 will switch to 2981; Diagnose and remedy the locking fault. Check the complete system, including sensors and harnesses; When remedied and system checked, turn the boiler power off and on again"
+  },
+  {
+   "code": "2981",
+   "meaning": "Super lock out fault: The appliance has been reset 6 times within 15 minutes. (Boiler locked. Contact a qualified heating engineer) (locking)",
+   "check": "After power cycle 2980 will switch to 2981; Diagnose and remedy the locking fault. Check the complete system, including sensors and harnesses; When remedied and system checked, turn the boiler power off and on again"
+  }
+ ],
+ "faultsRef": "11.2 Fault code table, pages 88-95 (PDF pages 88-95)",
+ "gaps": [
+  "Technical data gives no minimum gas rate in m³/h; min values given are the gas flow rates at the lowest setting in the 14.5.1 gas setting tables (l/min).",
+  "Note: the 24 C gas setting table shows 43.4 l/min (about 2.60 m³/h) at 100% while the technical data table states 2.47 m³/h; both are as printed.",
+  "Manual gives no CO/CO2 ratio in the service section; the 0.004 figure is the commissioning flow-chart value."
+ ]
+}

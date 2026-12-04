@@ -1,0 +1,347 @@
+{
+ "id": "v4",
+ "new": null,
+ "addGc": [
+  [
+   "412 (VU 126/6-5 OVZ) NG",
+   "41-694-13"
+  ],
+  [
+   "415 (VU 156/6-5 OVZ) NG",
+   "41-694-14"
+  ],
+  [
+   "418 (VU 186/6-5 OVZ) NG",
+   "41-694-15"
+  ],
+  [
+   "424 (VU 246/6-5 OVZ) NG",
+   "41-694-16"
+  ],
+  [
+   "430 (VU 306/6-5 OVZ) NG",
+   "41-694-17"
+  ]
+ ],
+ "manual": {
+  "url": "https://vaillant.co.uk/product-images/0020238195-08.pdf.pdf",
+  "title": "Vaillant ecoTEC plus VU ..6/6-5 OVZ (H-GB) Installation and maintenance instructions",
+  "edition": "0020238195_08 - 30.03.2021",
+  "official": true
+ },
+ "limits": {
+  "rows": [
+   {
+    "check": "CO2 (%) front casing fitted",
+    "max": "9.2 ± 1.0 (full load)",
+    "min": "not stated in manual",
+    "kind": "service"
+   },
+   {
+    "check": "CO2 (%) front casing removed",
+    "max": "9.0 ± 1.0 (full load)",
+    "min": "not stated in manual",
+    "kind": "service"
+   },
+   {
+    "check": "CO2 (%) setting, front casing fitted",
+    "max": "9.2 ± 0.2 (full load, when adjusting)",
+    "min": "not stated in manual",
+    "kind": ""
+   },
+   {
+    "check": "CO2 (%) setting, front casing removed",
+    "max": "9.0 ± 0.2 (full load, when adjusting)",
+    "min": "not stated in manual",
+    "kind": ""
+   },
+   {
+    "check": "O2 (%) front casing fitted (setting table)",
+    "max": "4.5 ± 1.8 (full load)",
+    "min": "not stated in manual",
+    "kind": ""
+   },
+   {
+    "check": "CO (ppm)",
+    "max": "250 or less (full load)",
+    "min": "not stated in manual",
+    "kind": "service"
+   },
+   {
+    "check": "CO (ppm)",
+    "max": "under 350",
+    "min": "under 350",
+    "kind": "commissioning"
+   },
+   {
+    "check": "CO/CO2 ratio",
+    "max": "0.0031 or less (check table); 0.0028 or less in the setting table",
+    "min": "not stated in manual",
+    "kind": "service"
+   },
+   {
+    "check": "CO/CO2 ratio",
+    "max": "under 0.004",
+    "min": "under 0.004",
+    "kind": "commissioning"
+   }
+  ],
+  "notes": [
+   "Natural gas H. Run check programme P.01, wait about 5 min for a stable reading, measure at the flue gas analysis point and compare with the 'Checking the CO2 content' table.",
+   "If the value is not OK, set the CO2 with the front casing removed (screw under the sticker; anti-clockwise = more CO2), in 1/8 turn steps, waiting about 1 minute after each; compare with the tighter 'Setting the CO2 content' table. If it cannot be set in range, do not start up; inform Customer Service.",
+   "After setting, the manual says to check whether the air-quality requirements for carbon monoxide are met.",
+   "Annual maintenance: measure CO, CO2 and CO/CO2 ratio, and again after reassembly (Appendix A items 12 and 33). For products with a rear air/flue connection, the analysis can only be done with the casing removed.",
+   "Flue integrity (Benchmark flow chart): at the air inlet test point O2 should be 20.6% or more and CO2 under 0.2%.",
+   "The flow chart's re-check box (after checking seals) is printed as 'CO less than 335ppm' while the other boxes say 350ppm; recorded as printed.",
+   "Appendix A note: appliances not on an annual service agreement must be maintained at least every 5 years."
+  ],
+  "ref": "Section 9.10.4 Checking the CO2 content, pages 28-29 (PDF pages 28-29); Section 12.4/12.5, page 31 (PDF page 31); Commissioning flow chart, page 51 (PDF page 51)",
+  "quote": "Checking the CO₂ content: CO₂ at full load 9.0 ±1.0 vol. % (removed front casing) 9.2 ±1.0 vol. % (fitted front casing); CO at full load ≤ 250 ppm; CO/CO₂ ≤ 0.0031 | Setting the CO₂ content: CO₂ at full load 9.0 ±0.2 vol. % / 9.2 ±0.2 vol. %; O₂ at full load 4.5 ±1.8 vol. %; CO at full load ≤ 250 ppm; CO/CO₂ ≤ 0.0028 | Flow chart: 'Is CO less than 350ppm and CO/CO2 ratio less than 0.004'"
+ },
+ "gas": {
+  "inlet": "G20 gas supply pressure 2.0 kPa (20.0 mbar); permissible gas flow pressure (natural gas H) 1.3 to 2.3 kPa (13.0 to 23.0 mbar) at full load at the reference test point",
+  "rates": [
+   {
+    "size": "412 (VU 126/6-5 OVZ)",
+    "max": "1.3 m³/h heating; 1.9 m³/h hot water",
+    "min": "0.480 m³/h"
+   },
+   {
+    "size": "415 (VU 156/6-5 OVZ)",
+    "max": "1.6 m³/h heating; 1.9 m³/h hot water",
+    "min": "0.480 m³/h"
+   },
+   {
+    "size": "418 (VU 186/6-5 OVZ)",
+    "max": "1.9 m³/h heating; 2.7 m³/h hot water",
+    "min": "0.533 m³/h"
+   },
+   {
+    "size": "424 (VU 246/6-5 OVZ)",
+    "max": "2.6 m³/h heating; 3.2 m³/h hot water",
+    "min": "0.646 m³/h"
+   },
+   {
+    "size": "430 (VU 306/6-5 OVZ)",
+    "max": "3.2 m³/h heating; 3.8 m³/h hot water",
+    "min": "0.762 m³/h"
+   },
+   {
+    "size": "435 (VU 356/6-5 OVZ)",
+    "max": "3.8 m³/h heating; 3.8 m³/h hot water",
+    "min": "0.762 m³/h"
+   }
+  ],
+  "ref": "Technical data - General, page 7 (PDF page 7); Section 9.10.3, page 28 (PDF page 28)",
+  "quote": "G20 gas supply pressure 2.0 kPa (20.0 mbar) | Gas flow at P max. – domestic hot water (G20) 1.9 / 1.9 / 2.7 / 3.2 / 3.8 / 3.8 m³/h | Gas flow at P max. – heating mode (G20) 1.3 / 1.6 / 1.9 / 2.6 / 3.2 / 3.8 m³/h | Gas flow at P min. (G20) 0.480 / 0.480 / 0.533 / 0.646 / 0.762 / 0.762 m³/h | Permissible gas flow pressure for operation with Natural gas H 1.3 to 2.3 kPa (13.0 to 23.0 mbar)"
+ },
+ "service": {
+  "pdfPage": 31,
+  "ref": "Section 12 Inspection and maintenance, page 31; Appendix A Inspection and maintenance work, pages 36-37",
+  "replace": [
+   "Burner seals: install two new burner seals in the burner hood when refitting the gas-air mixture unit",
+   "Ignition electrode seal: replace if necessary (check it is free from damage)",
+   "Insulating mat in the burner area: check and, if required, replace",
+   "Seals: use only the enclosed original seals; no additional sealing materials"
+  ],
+  "checklist": [
+   "Ask the user about problems and check the fault history",
+   "Check air/flue pipe, connections and condensate pipe",
+   "Check the gas flow rate against the data plate",
+   "Combustion analysis: measure CO, CO2 and CO/CO2 ratio; check recirculation at the supply air test point",
+   "Visually inspect the heat exchanger and burner seals",
+   "Remove the gas-air mixture unit and check the burner surface for damage",
+   "Clean the heat exchanger ribs with water",
+   "Check the ignition electrode ends and gap (3.5 to 4.5 mm) and its seal",
+   "Clean the condensate trap (check the float is present) and refill it",
+   "Refit the burner with two new burner seals; tighten cross-wise (7 Nm)",
+   "Check heating water quality, refill and leak-test",
+   "Check the gas flow pressure and the CO2 content, then fill in the Benchmark service record"
+  ]
+ },
+ "parts": [],
+ "partsNote": "Manual has no part numbers (it says to use original Vaillant spare parts); see Vaillant spares.",
+ "faults": [
+  {
+   "code": "F.00",
+   "meaning": "Fault: Flow temperature sensor",
+   "check": "Possible cause: NTC plug not plugged in or has come loose, multiple plug on the PCB not plugged in correctly, interruption in cable harness, NTC sensor defective"
+  },
+  {
+   "code": "F.01",
+   "meaning": "Fault: Return temperature sensor",
+   "check": "Possible cause: NTC plug not plugged in or has come loose, multiple plug on the PCB not plugged in correctly, interruption in cable harness, NTC sensor defective"
+  },
+  {
+   "code": "F.10",
+   "meaning": "Short circuit: Flow temperature sensor",
+   "check": "Possible cause: NTC sensor defective, short circuit in the cable harness, cable/housing"
+  },
+  {
+   "code": "F.11",
+   "meaning": "Short circuit: Return temperature sensor",
+   "check": "Possible cause: NTC sensor defective, short circuit in the cable harness, cable/housing"
+  },
+  {
+   "code": "F.12 and F.91",
+   "meaning": "Short circuit: Cylinder temperature sensor",
+   "check": "Possible cause: NTC sensor defective, short circuit in the cable harness, cable/housing"
+  },
+  {
+   "code": "F.13",
+   "meaning": "Short circuit: Temperature sensor for the domestic hot water cylinder",
+   "check": "Possible cause: NTC sensor defective, short circuit in the cable harness, cable/housing"
+  },
+  {
+   "code": "F.20",
+   "meaning": "Safety shutdown: Overheating temperature reached",
+   "check": "Possible cause: Incorrect earth connection between cable harness and product, flow or return NTC defective (loose connection), stray spark via ignition cable, ignition plug or ignition electrode"
+  },
+  {
+   "code": "F.23",
+   "meaning": "Safety shutdown: Temperature spread too great (NTC1/NTC2)",
+   "check": "Possible cause: Pump blocked, insufficient pump output, air in product, flow and return NTC sensors connected the wrong way round"
+  },
+  {
+   "code": "F.24",
+   "meaning": "Safety shutdown: Temperature rise too fast",
+   "check": "Possible cause: Pump blocked, insufficient pump output, air in product, system pressure too low, non-return valve blocked/incorrectly installed"
+  },
+  {
+   "code": "F.25",
+   "meaning": "Safety shutdown: Flue gas temperature too high",
+   "check": "Possible cause: Break in plug connection for optional flue gas safety cut-out (SCO), break in cable harness"
+  },
+  {
+   "code": "F.27",
+   "meaning": "Safety shutdown: Fault in flame detection",
+   "check": "Possible cause: Moisture on the electronics, electronics (flame monitor) defective, gas solenoid valve leaking"
+  },
+  {
+   "code": "F.28",
+   "meaning": "Fault: Ignition unsuccessful when starting up",
+   "check": "Possible cause: Gas meter defective or gas pressure switch has triggered, air in gas, gas flow pressure too low, thermal cut-out has triggered, incorrect gas injector, incorrect spare gas valve assembly, fault on the gas valve assembly, multiple plug on PCB incorrectly plugged in, break in cable harness, ignition system (ignition transformer, ignition cable, ignition plug, ignition electrode) defective, ionisation flow interrupted (cable, electrode), incorrect earthing of product, electronics defective"
+  },
+  {
+   "code": "F.29",
+   "meaning": "Fault: Flame loss",
+   "check": "Possible cause: Gas supply temporarily stopped, flue gas recirculation, incorrect earthing of product, ignition transformer has spark failure"
+  },
+  {
+   "code": "F.32",
+   "meaning": "Fan frost protection function active: Fan speed outside the tolerance values",
+   "check": "Possible cause: Plug on fan not correctly plugged in, multiple plug on PCB not correctly plugged in, break in cable harness, fan blocked, Hall sensor defective, electronics defective"
+  },
+  {
+   "code": "F.49",
+   "meaning": "eBUS fault: Voltage too low",
+   "check": "Possible cause: Short circuit on eBUS, eBUS overload or two power supplies with different polarities on the eBUS"
+  },
+  {
+   "code": "F.61",
+   "meaning": "Fault: Gas valve assembly control",
+   "check": "Possible cause: Short circuit/short-to-ground in cable harness to gas valve assembly, gas valve assembly defective (coils shorted to earth), electronics defective"
+  },
+  {
+   "code": "F.62",
+   "meaning": "Fault: Gas valve switch-off control",
+   "check": "Possible cause: Delayed switch-off of gas valve assembly, delayed extinguishing of flame signal, gas valve assembly leaking, electronics defective"
+  },
+  {
+   "code": "F.63",
+   "meaning": "Fault: EEPROM",
+   "check": "Possible cause: Electronics defective"
+  },
+  {
+   "code": "F.64",
+   "meaning": "Fault: Electronics / sensor / analogue-todigital converter",
+   "check": "Possible cause: Flow or return NTC short circuited, electronics defective"
+  },
+  {
+   "code": "F.65",
+   "meaning": "Fault: Electronics temperature too high",
+   "check": "Possible cause: Electronics overheating due to external influences, electronics defective"
+  },
+  {
+   "code": "F.67",
+   "meaning": "Value sent back by ASIC is incorrect (flame signal)",
+   "check": "Possible cause: Implausible flame signal, electronics defective"
+  },
+  {
+   "code": "F.68",
+   "meaning": "Fault: Unstable flame (analogue input)",
+   "check": "Possible cause: Air in gas, gas flow pressure too low, incorrect air ratio, incorrect gas injector, ionisation flow interruption (cable, electrode)"
+  },
+  {
+   "code": "F.70",
+   "meaning": "Invalid product code (DSN)",
+   "check": "Possible cause: Display and PCB replaced at same time and Device Specific Number not reset, wrong or missing output coding resistor"
+  },
+  {
+   "code": "F.71",
+   "meaning": "Fault: Flow/return temperature sensor",
+   "check": "Possible cause: Flow temperature sensor signalling constant value: Flow temperature sensor incorrectly positioned on flow pipe, flow temperature sensor defective"
+  },
+  {
+   "code": "F.72",
+   "meaning": "Fault: Deviation in the water pressure sensor/return temperature sensor",
+   "check": "Possible cause: Flow/return NTC temperature difference too great → flow and/or return temperature sensor defective"
+  },
+  {
+   "code": "F.77",
+   "meaning": "Fault: Condensate or smoke",
+   "check": "Possible cause: No response, flue non-return flap defective"
+  },
+  {
+   "code": "F.78",
+   "meaning": "Interruption to DHW outlet sensor at external control",
+   "check": "Possible cause: UK link box is connected, but domestic hot water NTC not bridged"
+  },
+  {
+   "code": "F.83",
+   "meaning": "Fault: Dry fire",
+   "check": "Possible cause: When the burner starts, the temperature change registered at the flow or return temperature sensor is non-existent or too small: Insufficient water in the product, the flow or return temperature sensor is not in the correct position on the pipe"
+  },
+  {
+   "code": "F.84",
+   "meaning": "Fault: Flow/return temperature sensor",
+   "check": "Possible cause: Values not consistent, difference < -6 K Flow and return temperature sensors signalling implausible values: Flow and return temperature sensors have been inverted, flow and return temperature sensors have not been correctly installed"
+  },
+  {
+   "code": "F.85",
+   "meaning": "Fault: Temperature sensor",
+   "check": "Possible cause: The flow and/or return temperature sensors have been installed on the same pipe/incorrect pipe Temperature sensor not connected or is connected incorrectly"
+  },
+  {
+   "code": "F.86",
+   "meaning": "Fault: Underfloor heating contact",
+   "check": "Possible cause: Underfloor heating contact open, sensor disconnected or defective"
+  },
+  {
+   "code": "F.87",
+   "meaning": "Fault: Electrodes",
+   "check": "Possible cause: Electrodes not connected or they are connected incorrectly, short circuit in the cable harness"
+  },
+  {
+   "code": "F.88",
+   "meaning": "Fault: Gas valve assembly",
+   "check": "Possible cause: Gas valve assembly not connected or it is connected incorrectly, short circuit in the cable harness"
+  },
+  {
+   "code": "F.97",
+   "meaning": "Fault: Main PCB self-test failed",
+   "check": "Possible cause: Main PCB defective"
+  },
+  {
+   "code": "Connection",
+   "meaning": "No communication between the main PCB and the user interface",
+   "check": "Possible cause: Electronics defective"
+  }
+ ],
+ "faultsRef": "Appendix E Overview of fault codes, pages 43-44 (PDF pages 43-44)",
+ "gaps": [
+  "GC mismatch: the app lists 41-044-71 to 41-044-75 for 12-30 kW, but this manual (VU ..6/6-5 OVZ) prints 41-694-13 to 41-694-17 for 412-430 (only 435 = 41-044-76 matches). The app's numbers may belong to an earlier open-vent model; check the data plate. Manual GCs are in addGc.",
+  "The fault table gives meaning and possible cause only (no separate 'measure' column), so 'check' lists the possible causes.",
+  "Two CO/CO2 figures are printed: 0.0031 or less in the check table and 0.0028 or less in the setting table."
+ ]
+}

@@ -1,0 +1,208 @@
+{
+ "id": "i11",
+ "new": null,
+ "addGc": [],
+ "manual": {
+  "url": "https://www.heatingspareparts.com/content/docs/ideal_47-348-68_installation%20instructions.pdf",
+  "title": "Independent C24, C30, C35 Installation and Servicing",
+  "edition": "UIN 205367 A03, November 2010",
+  "official": true
+ },
+ "limits": {
+  "rows": [
+   {
+    "check": "CO2 (%)",
+    "max": "not stated in manual",
+    "min": "not stated in manual",
+    "kind": ""
+   },
+   {
+    "check": "CO (ppm)",
+    "max": "not stated in manual",
+    "min": "not stated in manual",
+    "kind": ""
+   },
+   {
+    "check": "CO/CO2 ratio",
+    "max": "0.004 or less",
+    "min": "not stated in manual",
+    "kind": ""
+   }
+  ],
+  "notes": [
+   "Commissioning (page 30) says combustion is factory set: 'No measurement of the combustion is necessary. Do not adjust the air/gas ratio valve.'",
+   "Servicing step 10: measure CO and CO2 at the flue gas sampling point; if CO/CO2 ratio is greater than 0.004 after verifying flue, combustion circuit seals, inlet pressure and gas rate, contact Ideal.",
+   "The manual does not say whether to test at maximum or minimum rate, and gives no CO2 or CO ppm figures or flue integrity figures."
+  ],
+  "ref": "Frame 38 Servicing Schedule, page 34 (PDF page 34); Commissioning, page 30 (PDF page 30)",
+  "quote": "If the CO/CO2 ratio is greater than 0.004 AND the integrity of the complete flue system and combustion circuit seals have been verified and the inlet gas pressure (and gas rate) have been verified, then contact Ideal. | No measurement of the combustion is necessary. Do not adjust the air/gas ratio valve."
+ },
+ "gas": {
+  "inlet": "G20 20 mbar supply. Minimum permitted operating pressure at the appliance inlet 18 mbar (minimum meter outlet 19 mbar less 1 mbar pipework loss); boiler can give full output at inlet pressures as low as 14mb. Fault finding: gas pressure at boiler inlet over 18 mbar.",
+  "rates": [
+   {
+    "size": "C24",
+    "max": "0.698 l/s (89 ft³/h) DHW and CH max",
+    "min": "0.139 l/s (17.8 ft³/h)"
+   },
+   {
+    "size": "C30",
+    "max": "0.871 l/s DHW max; CH max 0.698 l/s",
+    "min": "0.173 l/s (22 ft³/h)"
+   },
+   {
+    "size": "C35",
+    "max": "1.016 l/s DHW max; CH max 0.698 l/s",
+    "min": "0.204 l/s (25.9 ft³/h)"
+   }
+  ],
+  "ref": "Table 1 and Tables 2/3 Performance Data, page 4 (PDF page 4); Gas Supply, page 8 (PDF page 8)",
+  "quote": "Gas supply 2H - G20 - 20mbar | (CH) Gas Consumption l/s 0.698 0.139 0.173 0.204 | (DHW) Gas Consumption l/s 0.698 0.871 1.016 | For m3/h - multiply l/s by 3.6 | pressures as low as 14mb ... minimum meter outlet of 19mb ... operating pressure of 18mb will be delivered to the inlet of the appliance."
+ },
+ "service": {
+  "pdfPage": 34,
+  "ref": "Servicing, Frame 38 Servicing Schedule, page 34",
+  "replace": [
+   "Fan outlet sealing gasket: inspect, replace if necessary (Frame 40)",
+   "Burner sealing gasket: inspect for damage, replace as necessary (Frame 41); refit correctly positioned and free from damage (Frame 44)",
+   "Flue manifold bottom sealing gasket: check when refitting",
+   "Burner injector: fit the new gas seal supplied (Frame 47); electrodes: fit with the new gasket supplied (Frames 50, 51)"
+  ],
+  "checklist": [
+   "Light the boiler and do a pre-service check, noting any faults",
+   "Check the flue terminal (and guard) is undamaged and clear",
+   "Check all water and gas joints for leaks; remake suspect joints",
+   "Clean the main burner (Frame 41)",
+   "Clean the heat exchanger and condensate trap/siphon (Frames 42, 43)",
+   "Check the main injector for blockage or damage (Frame 40)",
+   "Check the flue terminal is unobstructed and the flue system sealed",
+   "If DHW flow rate is in question, check the DHW filter (Frame 69)",
+   "Test for gas tightness after servicing",
+   "Refit the front panel with a good seal; refill the trap with water if removed",
+   "Check the gas consumption",
+   "Measure CO and CO2 at the flue sampling point; contact Ideal if ratio over 0.004",
+   "Complete the Benchmark service record"
+  ]
+ },
+ "parts": [
+  {
+   "name": "Turret Manifold Gasket (key 232)",
+   "number": "175620",
+   "ref": "List of parts, page 58"
+  },
+  {
+   "name": "Heat Engine Gasket Kit (key 403)",
+   "number": "175618",
+   "ref": "List of parts, page 58"
+  },
+  {
+   "name": "Ignition Electrode Kit (key 306)",
+   "number": "175591",
+   "ref": "List of parts, page 58"
+  },
+  {
+   "name": "Detection Electrode Kit (key 307)",
+   "number": "175592",
+   "ref": "List of parts, page 58"
+  },
+  {
+   "name": "Siphon Trap Kit (key 229)",
+   "number": "175583",
+   "ref": "List of parts, page 58"
+  },
+  {
+   "name": "Injector & Housing 24 / 30 / 35 (key 211)",
+   "number": "175610 / 175611 / 175612",
+   "ref": "List of parts, page 58"
+  }
+ ],
+ "partsNote": "Product numbers from the manual's 'List of parts' (page 58), which notes it is extracted from the British Gas List of Parts. Electrode kits and injector housing are listed because the manual says they come with new gaskets/seals.",
+ "faults": [
+  {
+   "code": "L 1",
+   "meaning": "Flow temperature overheat lockout",
+   "check": "System full, valves open; differential over 30°C: check pump; thermistor 9,700-10,300 ohm at 25°C"
+  },
+  {
+   "code": "L 2",
+   "meaning": "Ignition lockout",
+   "check": "Gas pressure at boiler inlet over 18 mbar; 215Vdc at gas valve; gas valve; spark generator; electrodes; condensate"
+  },
+  {
+   "code": "L 3",
+   "meaning": "No water flow lockout",
+   "check": "System full and valves open; follow Frame 76"
+  },
+  {
+   "code": "L 5",
+   "meaning": "5 resets within 15 minutes",
+   "check": "Turn power off and on"
+  },
+  {
+   "code": "L 6",
+   "meaning": "False flame lockout",
+   "check": "Internal wiring; flame detection electrode, replace if needed"
+  },
+  {
+   "code": "F 1",
+   "meaning": "Low water pressure",
+   "check": "Fill and vent system; pressure sensor"
+  },
+  {
+   "code": "F 2",
+   "meaning": "Flame loss",
+   "check": "Gas pressure at inlet 18 mbar; 215Vdc at gas valve; electrodes; condensate; spark generator"
+  },
+  {
+   "code": "F 3",
+   "meaning": "Fan fault",
+   "check": "Fan wiring; 230Vac at fan, then replace fan or PCB"
+  },
+  {
+   "code": "F 4",
+   "meaning": "Flow thermistor fault",
+   "check": "9,700-10,300 ohm at 25°C, 2,400-2,600 at 60°C, 1,000-1,100 at 85°C; wiring; else replace PCB"
+  },
+  {
+   "code": "F 5",
+   "meaning": "Return thermistor fault",
+   "check": "Same values as flow thermistor; wiring; else replace PCB"
+  },
+  {
+   "code": "F 6",
+   "meaning": "Outside sensor fault",
+   "check": "31,000-35,000 ohm at 0°C, 15,000-16,500 at 15°C, 7,700-8,500 at 30°C; wiring; else replace PCB"
+  },
+  {
+   "code": "F 7",
+   "meaning": "Low mains voltage",
+   "check": "Contact electricity provider"
+  },
+  {
+   "code": "F 9",
+   "meaning": "PCB fault",
+   "check": "Ensure BCC is fitted, otherwise replace PCB"
+  },
+  {
+   "code": "F 0",
+   "meaning": "No water flow thermistor fault",
+   "check": "No-flow thermistor 9,700-10,300 ohm at 25°C; wiring; else replace PCB"
+  },
+  {
+   "code": "c 2",
+   "meaning": "BCC fault (boiler chip card)",
+   "check": "Correct BCC fitted securely; replace BCC; else replace PCB"
+  },
+  {
+   "code": "c 0",
+   "meaning": "Low mains voltage",
+   "check": "Reset boiler"
+  }
+ ],
+ "faultsRef": "Fault Finding, Frames 74-89, pages 51-56 (PDF pages 51-56). Codes show as a letter alternating with a number.",
+ "gaps": [
+  "This 2010 edition gives no CO2 or CO ppm limits and says no combustion measurement is needed on commissioning; only the CO/CO2 ratio 0.004 in servicing.",
+  "Copy hosted on heatingspareparts.com (the app's existing source); official Ideal document UIN 205367 A03, GC numbers 47-348-68/69/70 on page 5 match the app.",
+  "Gas rates are given in l/s and ft³/h only (not m³/h); copied as printed."
+ ]
+}
