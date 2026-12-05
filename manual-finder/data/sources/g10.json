@@ -1,0 +1,356 @@
+{
+ "id": "g10",
+ "new": {
+  "b": "gw",
+  "r": "MicraCom combi 24c / 28c (AS/2)",
+  "t": "Combi",
+  "v": [
+   [
+    "24c NG",
+    "47-044-99"
+   ],
+   [
+    "28c NG",
+    "47-694-01"
+   ]
+  ],
+  "d": [
+   [
+    "Installation & servicing",
+    "https://www.glow-worm.co.uk/glow-worm/product-manuals/micracom-2/micracom-installation-instructions-2916088.pdf"
+   ]
+  ],
+  "s": "https://www.glow-worm.co.uk/glow-worm/product-manuals/micracom-2/micracom-installation-instructions-2916088.pdf"
+ },
+ "addGc": [],
+ "manual": {
+  "url": "https://www.glow-worm.co.uk/glow-worm/product-manuals/micracom-2/micracom-installation-instructions-2916088.pdf",
+  "title": "MicraCom 24c-AS/2 (H-GB), 28c-AS/2 (H-GB) Installation and maintenance instructions",
+  "edition": "8000043325_01 - 10.02.2026",
+  "official": true
+ },
+ "limits": {
+  "rows": [
+   {
+    "check": "CO2 (%) 24c, case off",
+    "max": "7.9 to 9.9",
+    "min": "not stated in manual",
+    "kind": ""
+   },
+   {
+    "check": "CO2 (%) 24c, case on",
+    "max": "8.1 to 10.1",
+    "min": "not stated in manual",
+    "kind": ""
+   },
+   {
+    "check": "CO2 (%) 28c, case off",
+    "max": "8.0 to 10.0",
+    "min": "not stated in manual",
+    "kind": ""
+   },
+   {
+    "check": "CO2 (%) 28c, case on",
+    "max": "8.2 to 10.2",
+    "min": "not stated in manual",
+    "kind": ""
+   },
+   {
+    "check": "CO (ppm)",
+    "max": "350 or less",
+    "min": "not stated in manual",
+    "kind": "service"
+   },
+   {
+    "check": "CO (ppm)",
+    "max": "under 350",
+    "min": "under 350",
+    "kind": "commissioning"
+   },
+   {
+    "check": "CO/CO2 ratio",
+    "max": "under 0.004",
+    "min": "under 0.004",
+    "kind": "commissioning"
+   }
+  ],
+  "notes": [
+   "CO2 is checked at full load only (check programme P.01), after waiting at least 5 minutes for the boiler to reach operating temperature; sensor in the centre of the flue pipe.",
+   "The CO2/O2/CO table is set for Wobbe index Ws 50.7 MJ/m³ (compatible 46.5 to 51.41 MJ/m³).",
+   "O2 at full load: 24c 3.2 to 6.8 % (case off), 2.9 to 6.5 % (case on); 28c 3.1 to 6.6 vol. % (case off), 2.7 to 6.3 vol. % (case on).",
+   "If CO2 is outside the range: measure again; if still outside, do not start up the product and report to customer service. Only a qualified competent person may adjust the CO2 setting on the gas-air ratio adjuster.",
+   "Commissioning flow chart: the air gas ratio valve is factory set and must not be adjusted during commissioning unless recommended by the manufacturer.",
+   "Flue integrity check at the air inlet test point: O2 20.6% or more (≥ 20.6%) and CO2 under 0.2%; otherwise investigate the flue.",
+   "Service section (12.2) refers back to the commissioning CO2 table on page 27; the CO table there gives full load only. The under 350 ppm at max AND min rate and CO/CO2 under 0.004 come from the Commissioning Flow Chart (Appendix I).",
+   "The flow chart's re-check box after checking seals prints 'CO less than 335ppm and CO/CO2 ratio less than 0.004' (verified on the rendered page) while the main max/min boxes say 350ppm — apparent misprint in the manual.",
+   "Technical data lists 'CO emissions 121.65 ppm' (24c) and '131.17 ppm' (28c); these are declared emissions, not limits."
+  ],
+  "ref": "9.7.5 Checking the CO2 content, page 27 (PDF page 27); 12.2 Checking the CO2 content, page 30 (PDF page 30); Appendix I Commissioning Flow Chart, page 54 (PDF page 54)",
+  "quote": "Validity: MicraCom 24c-AS/2 (H-GB) ... Removed front casing / Fitted front casing: CO₂ range at full load 7.9 to 9.9 % 8.1 to 10.1 % ... CO at full load ≤ 350 ppm ≤ 350 ppm. Validity: MicraCom 28c-AS/2 (H-GB) ... CO₂ range at full load 8.0 to 10.0 % 8.2 to 10.2 % ... CO at full load ≤ 350 ppm ≤ 350 ppm. Flow chart: 'Is CO less than 350ppm and CO/CO2 ratio less than 0.004' (at max. rate and at minimum rate)."
+ },
+ "gas": {
+  "inlet": "20.0 mbar (2.0 kPa) G20 connection pressure; permissible 17.0 to 25.0 mbar (1.7 to 2.5 kPa) at the reference test point with the boiler at full load",
+  "rates": [
+   {
+    "size": "24c",
+    "max": "2.54 m³/h (DHW); 1.99 m³/h (heating)",
+    "min": "0.38 m³/h"
+   },
+   {
+    "size": "28c",
+    "max": "2.96 m³/h (DHW); 2.59 m³/h (heating)",
+    "min": "0.44 m³/h"
+   }
+  ],
+  "ref": "3 Technical data, page 7 (PDF page 7); 9.7.3 Checking the gas connection pressure, page 26 (PDF page 26); 9.7.6 Checking the gas flow rate, pages 27-28 (PDF pages 27-28)",
+  "quote": "Gas connection pressure, G20 natural gas 2.0 kPa (20.0 mbar) | Min. gas volume flow at 15 °C and 1013 mbar, G20 0.38 m³/h 0.44 m³/h | Max. gas volume flow ... (based on heating mode), G20 1.99 m³/h 2.59 m³/h | Max. gas volume flow ... (based on domestic hot water generation), G20 2.54 m³/h 2.96 m³/h | Permissible connection pressure Great Britain Natural gas H 1.7 to 2.5 kPa (17.0 to 25.0 mbar)",
+  "notes": [
+   "Gas flow rate check table (measured at meter, case fitted, P.01, 5 min): tolerance +5% / −10% of nominal, e.g. 24c 24 kW: 2.54 nom (2.67 / 2.29); 28c 28 kW: 2.96 nom (3.11 / 2.66) m³/h.",
+   "Section 7.1 (page 17) wording: 'we can assume a maximum permissible operating pressure of 18 mbar at the product's gas inlet (Reference BS 6400-1 Clause 6.2 Pressure Absorption)' — quoted as printed."
+  ]
+ },
+ "service": {
+  "pdfPage": 30,
+  "ref": "Section 12 Inspection and maintenance, page 30 (components 12.5, pages 31-35; Appendix B maintenance intervals, page 39)",
+  "replace": [
+   "Burner flange seal: replace each time you open the burner flange",
+   "Burner flange self-locking nuts: replace each time you open the burner flange",
+   "Insulating mats (burner flange / heat exchanger): replace if damaged",
+   "Gas valve assembly union nut: refit with a new seal",
+   "Ignition electrode seal: replace when the electrode is removed",
+   "Condensate siphon seal on the primary heat exchanger: replace if missing or damaged",
+   "General: use only new seals; replace heating filter strainer if damaged or can't be cleaned"
+  ],
+  "checklist": [
+   "Check the CO2 content at the flue gas analysis point (re-measure; if still out of range, don't start up and contact customer service)",
+   "Prepare: drain if working on hydraulics, isolate power, close service valves, remove front casing, hinge electronics box down and protect it",
+   "Remove the silencer and the compact thermal module (never remove the venturi from the burner flange)",
+   "Check the heat exchanger for damage and dirt; clean the heating coil with water or vinegar (max 5% acid, 20 min) and a plastic brush/water jet",
+   "Check the burner surface and insulating mats for damage; fit a new burner flange seal",
+   "Refit the compact thermal module, tighten burner flange nuts cross-wise to 6 Nm, new seal on gas valve union nut",
+   "Check the ignition electrode: gap 4.5 ± 0.5 mm, replace its seal",
+   "Check expansion vessel pre-charge (at least 0.075 MPa / 0.75 bar)",
+   "Clean the heating filter",
+   "Clean and refill the condensate siphon; check its seal on the primary heat exchanger",
+   "Refit casing, restore supplies, check for tightness",
+   "Check gas connection pressure, check CO2 content, log the work in the Benchmark Service Interval Record"
+  ]
+ },
+ "parts": [],
+ "partsNote": "Manual has no spare part numbers; it refers to separate spare parts instructions. See Glow-worm spares.",
+ "faults": [
+  {
+   "code": "F.00",
+   "meaning": "Flow temperature sensor interruption",
+   "check": "Check flow sensor plug/connection, sensor, multiple plug and wiring harness"
+  },
+  {
+   "code": "F.01",
+   "meaning": "Return temperature sensor interruption",
+   "check": "Check return sensor plug/connection, sensor, multiple plug and wiring harness"
+  },
+  {
+   "code": "F.10",
+   "meaning": "Flow temperature sensor short circuit",
+   "check": "Check/replace flow sensor; check wiring harness and sensor cable"
+  },
+  {
+   "code": "F.11",
+   "meaning": "Return temperature sensor short circuit",
+   "check": "Check/replace return sensor; check wiring harness and sensor cable"
+  },
+  {
+   "code": "F.13",
+   "meaning": "Cylinder temperature sensor short circuit",
+   "check": "Check/replace cylinder sensor; check wiring harness and connection cable"
+  },
+  {
+   "code": "F.20",
+   "meaning": "Temperature cut-out safety shutdown",
+   "check": "Check flow and return sensors, earth connection; check ignition cable, plug, transformer and electrode for stray spark"
+  },
+  {
+   "code": "F.22",
+   "meaning": "System pressure too low",
+   "check": "Fill heating installation; check water pressure sensor, wiring harness and pump/pressure sensor cable"
+  },
+  {
+   "code": "F.23",
+   "meaning": "Safety switch-off: temperature difference too great",
+   "check": "Check pump; purge heating installation; check flow/return sensors not inverted"
+  },
+  {
+   "code": "F.24",
+   "meaning": "Safety switch-off: temperature increase too fast",
+   "check": "Check pump; purge; check system pressure; check non-return valve working and correctly installed"
+  },
+  {
+   "code": "F.25",
+   "meaning": "Safety shutdown: flue gas temperature too high",
+   "check": "Check flue gas safety cut-out plug and wiring harness"
+  },
+  {
+   "code": "F.27",
+   "meaning": "Safety switch-off: flame simulation",
+   "check": "Check PCB (moisture/defective); check gas valve assembly for leak-tightness"
+  },
+  {
+   "code": "F.28",
+   "meaning": "Ignition unsuccessful",
+   "check": "Check gas isolator open, gas meter, gas flow pressure/gas pressure switch, thermal isolator, condensate pipe, gas valve assembly and offset, wiring, ignition system, earthing, PCB, air/flue pipe, reference pressure pipe restrictor; air in gas: reset once"
+  },
+  {
+   "code": "F.29",
+   "meaning": "Ignition and check faults during operation – flame has gone out",
+   "check": "Check gas supply, flue gas recirculation, earthing, ignition transformer, condensate pipe, air/flue pipe and reference pressure pipe connections"
+  },
+  {
+   "code": "F.32",
+   "meaning": "Fan fault",
+   "check": "Check fan plug, multiple plug and wiring harness; check fan; replace Hall sensor; check PCB"
+  },
+  {
+   "code": "F.33",
+   "meaning": "Excessive pressure losses from the air/flue system",
+   "check": "Check entire air/flue pipe, fan, PCB, temperature sensor connections; if CO2 too low check CO2 setting (d.85 to 10 if needed); no shunt pump; wind deflector if needed"
+  },
+  {
+   "code": "F.46",
+   "meaning": "Cold water sensor short circuit",
+   "check": "Replace cold water sensor; check wiring harness"
+  },
+  {
+   "code": "F.49",
+   "meaning": "Fault: eBUS",
+   "check": "Check eBUS connections for short circuit, overload and polarity"
+  },
+  {
+   "code": "F.61",
+   "meaning": "Fault: fuel control valve",
+   "check": "Check gas valve wiring harness; replace gas valve or PCB"
+  },
+  {
+   "code": "F.62",
+   "meaning": "Fault: delayed shutdown of the fuel control valve",
+   "check": "Replace gas valve or PCB; check/replace ignition electrode"
+  },
+  {
+   "code": "F.63",
+   "meaning": "Fault: EEPROM",
+   "check": "Replace PCB"
+  },
+  {
+   "code": "F.64",
+   "meaning": "Fault: electronics/temperature sensor",
+   "check": "Check flow and return temperature sensors; replace PCB"
+  },
+  {
+   "code": "F.65",
+   "meaning": "Electronics temperature fault",
+   "check": "Check external heat effects on electronics; replace PCB"
+  },
+  {
+   "code": "F.67",
+   "meaning": "Fault: electronics/flame",
+   "check": "Check flame signal; replace PCB; check entire flue gas route"
+  },
+  {
+   "code": "F.68",
+   "meaning": "Fault: unstable flame signal",
+   "check": "Air in gas: reset once; check gas flow pressure/gas pressure switch, CO2 at flue gas analysis point, flue gas recirculation, condensate pipe"
+  },
+  {
+   "code": "F.70",
+   "meaning": "Invalid device specific number (DSN)",
+   "check": "Set the correct Device Specific Number"
+  },
+  {
+   "code": "F.71",
+   "meaning": "Flow temperature sensor fault",
+   "check": "Check flow sensor positioning; check/replace flow sensor"
+  },
+  {
+   "code": "F.72",
+   "meaning": "Fault: return temperature sensor",
+   "check": "Check/replace flow and return temperature sensors"
+  },
+  {
+   "code": "F.73",
+   "meaning": "Water pressure sensor signal in the wrong range (too low)",
+   "check": "Check wiring harness; check/replace water pressure sensor"
+  },
+  {
+   "code": "F.74",
+   "meaning": "Water pressure sensor signal outside correct range (too high)",
+   "check": "Check wiring harness; check/replace water pressure sensor"
+  },
+  {
+   "code": "F.75",
+   "meaning": "Fault: pump/water deficiency",
+   "check": "Check/replace water pressure sensor; replace pump if defective; check system pressure; purge"
+  },
+  {
+   "code": "F.76",
+   "meaning": "Fault: thermal cut-out",
+   "check": "Check heat exchanger for leaks; if none, bypass thermal fuse and if product then starts replace thermal fuse"
+  },
+  {
+   "code": "F.77",
+   "meaning": "Fault: flue non-return flap/condensate pump",
+   "check": "Check/replace flue non-return flap; replace condensate pump"
+  },
+  {
+   "code": "F.78",
+   "meaning": "Interruption: DHW outlet temperature sensor with external control",
+   "check": "Replace NTC sensor"
+  },
+  {
+   "code": "F.83",
+   "meaning": "Fault: NTC temperature fluctuation",
+   "check": "Check system pressure; check flow/return sensors are in contact with pipes; fill heating installation"
+  },
+  {
+   "code": "F.84",
+   "meaning": "NTC temperature difference is implausible",
+   "check": "Check flow and return sensors installed correctly (not inverted)"
+  },
+  {
+   "code": "F.85",
+   "meaning": "Flow and return temperature sensors installed incorrectly (inverted)",
+   "check": "Check sensors are on the correct pipes"
+  },
+  {
+   "code": "F.86",
+   "meaning": "External safety shutdown",
+   "check": "Check limit thermostat settings, flow sensor, 3-port diverter valve; replace condensate pump"
+  },
+  {
+   "code": "F.87",
+   "meaning": "Fault: igniter",
+   "check": "Check igniter connection; check wiring harness"
+  },
+  {
+   "code": "F.88",
+   "meaning": "Fault: gas valve assembly",
+   "check": "Check gas valve assembly connection; check wiring harness"
+  },
+  {
+   "code": "F.89",
+   "meaning": "Fault: pump",
+   "check": "Check pump connection and that the correct pump is fitted; check wiring harness"
+  },
+  {
+   "code": "F.97",
+   "meaning": "Main PCB self-test failed",
+   "check": "Replace PCB"
+  }
+ ],
+ "faultsRef": "Appendix E Fault codes, pages 44-48 (PDF pages 44-48); 13.1 Querying the fault memory, page 35",
+ "gaps": [
+  "Manual covers only the current MicraCom 24c-AS/2 and 28c-AS/2 (edition 8000043325_01, 10.02.2026). An earlier MicraCom 24c-AS/1 / 28c-AS/1 exists (Glow-worm UKCA declaration lists 24c-AS/1), but Glow-worm's site now only hosts the AS/2 installation manual and no official AS/1 installation manual was found (only a Scribd copy), so g11 was NOT added. AS/1 GC numbers are unknown and may differ from those above.",
+  "GC 47-694-01 (28c) is printed exactly so in the installation manual (section 4) and also in the official operating instructions (0020289289-02); its pattern differs from the 24c's 47-044-99 but it is recorded as printed.",
+  "No minimum-rate CO2 range is given; CO2 limits are full-load only.",
+  "The CO/CO2 ratio limit appears only in the generic Benchmark Commissioning Flow Chart, not in the boiler's own CO2 table.",
+  "Flow chart has an apparent misprint (335ppm in one box vs 350ppm elsewhere) — see notes."
+ ]
+}
