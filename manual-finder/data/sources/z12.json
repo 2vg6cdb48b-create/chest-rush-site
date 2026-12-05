@@ -1,0 +1,249 @@
+{
+ "id": "z12",
+ "new": {
+  "b": "gz",
+  "r": "Riva2 750HL Inset Convector Fire - Balanced Flue (thermostatic remote control)",
+  "t": "Gas fire",
+  "v": [
+   [
+    "Riva2 750HL BF, black reeded lining NG",
+    "Model 134-033"
+   ],
+   [
+    "Riva2 750HL BF, brick effect lining NG",
+    "Model 134-059"
+   ],
+   [
+    "Riva2 750HL BF, ledgestone lining NG",
+    "Model 134-076"
+   ],
+   [
+    "Riva2 750HL BF, black glass lining NG",
+    "Model 134-084"
+   ]
+  ],
+  "d": [
+   [
+    "Installation, maintenance & user",
+    "https://www.stovax.com/download/Technical%20Documents/2.%20Fires/Built%20In%20&%20Wall%20Mounted%20Fires/Gas/Riva2%20750/Riva2%20750HL%20Balanced%20Flue%20Installation%20&%20User%20Instruction.pdf"
+   ]
+  ],
+  "s": "https://www.stovax.com/download/Technical%20Documents/2.%20Fires/Built%20In%20&%20Wall%20Mounted%20Fires/Gas/Riva2%20750/Riva2%20750HL%20Balanced%20Flue%20Installation%20&%20User%20Instruction.pdf"
+ },
+ "addGc": [],
+ "models": [
+  {
+   "variant": "Riva2 750HL BF, black reeded lining NG",
+   "gazcoModelNo": "134-033"
+  },
+  {
+   "variant": "Riva2 750HL BF, brick effect lining NG",
+   "gazcoModelNo": "134-059"
+  },
+  {
+   "variant": "Riva2 750HL BF, ledgestone lining NG",
+   "gazcoModelNo": "134-076"
+  },
+  {
+   "variant": "Riva2 750HL BF, black glass lining NG",
+   "gazcoModelNo": "134-084"
+  }
+ ],
+ "manual": {
+  "url": "https://www.stovax.com/download/Technical%20Documents/2.%20Fires/Built%20In%20&%20Wall%20Mounted%20Fires/Gas/Riva2%20750/Riva2%20750HL%20Balanced%20Flue%20Installation%20&%20User%20Instruction.pdf",
+  "title": "Riva2 750HL Inset Convector Fire - Balanced Flue with Thermostatic Remote Control - Instructions for Use, Installation and Servicing (GB, IE)",
+  "edition": "PR2270.11.05.2026 (as printed on cover)",
+  "official": true
+ },
+ "limits": null,
+ "gas": {
+  "inlet": "20mbar working pressure (Natural Gas G20); minimum pressure requirement NG 17.5mbar (commissioning checklist); gauge on the test point on the inlet fitting (via the access panel at the gas connection, burner in position)",
+  "rates": [
+   {
+    "size": "Riva2 750HL BF",
+    "max": "0.794 m³/h, 8.4 kW gross",
+    "min": "5 kW gross (gas rate at low not stated in manual)"
+   }
+  ],
+  "extra": [
+   [
+    "Injector (NG)",
+    "084 (elbow injector IN0080); aeration 2 x 8mm Ø"
+   ],
+   [
+    "Gas category",
+    "I2H"
+   ],
+   [
+    "Flue",
+    "Balanced flue: outlet Ø100mm, inlet Ø152mm"
+   ],
+   [
+    "Flue restrictor",
+    "Vertical & horizontal: 700-999mm (horiz up to 500mm) N/A; 1000-1499mm (up to 1000mm) N/A; 1500-2499mm (up to 5000mm) N/A; 2500-3000mm (up to 5000mm) 70mm. Top exit vertical only incl. offset: 3000-5999mm 60mm; 6000-10000mm 52mm (sliding restrictor)"
+   ],
+   [
+    "Gas inlet",
+    "Ø 8mm"
+   ],
+   [
+    "Spillage test",
+    "not stated in manual (balanced flue)"
+   ],
+   [
+    "Spark test",
+    "Ignition lead tip held 4mm from pilot pipework should spark (fault chart 2)"
+   ]
+  ],
+  "ref": "Technical Specification and restrictor table, page 16 (PDF page 16); Gas soundness pressure check, page 33 (PDF page 33); Commissioning, page 39 (PDF page 39)",
+  "quote": "Riva2 750HL Natural Gas (G20) I2H 20mbar 2 x 8mm Ø 084 0.794 8.4 5 GB, IE; Flue Outlet Size Ø 100mm; Minimum Pressure Requirement: NG - 17.5mbar"
+ },
+ "service": {
+  "pdfPage": 40,
+  "ref": "Servicing/Fault Finding Charts - Servicing Requirements, page 40; Servicing Instructions from page 43",
+  "replace": [
+   "Glass panels: must be replaced if any damage is seen on the front face (scratches, scores, cracks or other surface defects); do not use the fire until replaced",
+   "Complete pilot unit: compulsory change in years 2, 4 and 6 under the extended warranty",
+   "Cable ties cut during servicing must be replaced on reassembly"
+  ],
+  "checklist": [
+   "Check the glass panels for damage; isolate the fire if damaged",
+   "Gas soundness test the property before servicing",
+   "Check the operation of the appliance before testing",
+   "Replace batteries before attempting to rectify any faults",
+   "Clean the burners with a soft-brush vacuum; clear all burner ports",
+   "Clean lint/fluff from the pilot and from under the burner",
+   "Check the spark gap on the pilot is correct",
+   "Refit the glass frame with the rope seal on the back intact and all retaining screws in place",
+   "Correct any faults found and re-commission",
+   "Advise the customer of any remedial work"
+  ]
+ },
+ "parts": [
+  {
+   "name": "Oxypilot (NG)",
+   "number": "PI0044",
+   "ref": "Spares list - main assembly, page 50"
+  },
+  {
+   "name": "Elbow injector (NG)",
+   "number": "IN0080",
+   "ref": "page 50"
+  },
+  {
+   "name": "Complete door assembly",
+   "number": "GZ13539",
+   "ref": "page 50"
+  },
+  {
+   "name": "Glass assembly",
+   "number": "GZ13551",
+   "ref": "page 50"
+  },
+  {
+   "name": "Burner assembly",
+   "number": "GZ11698",
+   "ref": "page 50"
+  },
+  {
+   "name": "Aeration plate",
+   "number": "GZ10407",
+   "ref": "page 50"
+  },
+  {
+   "name": "Log set",
+   "number": "CE1418",
+   "ref": "page 50"
+  },
+  {
+   "name": "Embaglow",
+   "number": "GZ8471",
+   "ref": "page 50"
+  },
+  {
+   "name": "Mag unit",
+   "number": "GC0166",
+   "ref": "Spares list - control assembly, page 51"
+  },
+  {
+   "name": "Control valve",
+   "number": "GC0123K",
+   "ref": "page 51"
+  },
+  {
+   "name": "Receiver",
+   "number": "EL0589",
+   "ref": "page 51"
+  },
+  {
+   "name": "Handset",
+   "number": "EL0571",
+   "ref": "page 51"
+  },
+  {
+   "name": "Ignition cable",
+   "number": "GC0125",
+   "ref": "page 51"
+  },
+  {
+   "name": "Interruptor block",
+   "number": "GC0124",
+   "ref": "page 51"
+  },
+  {
+   "name": "Restrictor elbow",
+   "number": "GC0095",
+   "ref": "page 51"
+  }
+ ],
+ "partsNote": "",
+ "faults": [
+  {
+   "code": "Frequent beeps for 3 seconds after operation request",
+   "meaning": "Batteries low in appliance",
+   "check": "Replace appliance batteries"
+  },
+  {
+   "code": "No ignition, 5 second continuous tone (may be several short beeps before)",
+   "meaning": "Loose/damaged wire",
+   "check": "Check interrupter block and wires"
+  },
+  {
+   "code": "No ignition, no tone, motor turns slightly when operated",
+   "meaning": "Receiver board damaged",
+   "check": "Replace receiver"
+  },
+  {
+   "code": "No pilot flame and control continues to spark",
+   "meaning": "Thermocouple circuit wired incorrectly",
+   "check": "Correct wiring"
+  },
+  {
+   "code": "Pilot lights, control continues to spark, valve shuts down after 10 - 30 seconds",
+   "meaning": "1. No spark at pilot burner 2. Loose/damaged wire",
+   "check": "1. Rectify spark at pilot burner 2. Check interrupter and wires"
+  },
+  {
+   "code": "Pilot will not light",
+   "meaning": "Ignition functional check 1",
+   "check": "Replace batteries first; gas on (isolation tap, meter); purge air; gas pressure correct - if not, blockage: check inlet test point, mag seating, valve and pilot filter; pilot lights with match - check pilot head alignment, change ignition lead"
+  },
+  {
+   "code": "No spark",
+   "meaning": "Ignition functional check 2",
+   "check": "Clear debris; lead attached; spark with lead tip 4mm from pilot pipework; replace lead / electrode as chart"
+  },
+  {
+   "code": "Pilot will not stay lit / fire goes out in use",
+   "meaning": "Flame failure functional check 3",
+   "check": "Clear debris and pilot aeration fluff; hold 10 s; gas pressure as data badge; pilot flame length; thermocouple connection; run max 60 s then off: mag unit should take more than 7 s to shut - else replace thermocouple / change mag unit; flue working - rectify flue"
+  }
+ ],
+ "faultsRef": "Electronic Control Valve Fault Analysis, page 40; Fault Finding Charts, pages 41-42 (PDF pages 40-42)",
+ "gaps": [
+  "No GC numbers are printed in this Gazco manual (Gazco identifies appliances by model number, e.g. on the data badge); GC column set to 'not stated in manual' and Gazco model numbers given in 'models'.",
+  "Gas rate at low fire is not given (only kW input at low).",
+  "Parts pages are diagram tables; numbers read from the rendered page.",
+  "Review: Gazco manuals print no GC numbers; the Gazco model number (on the data badge) is stored in the GC column as \"Model NNN-NNN\" so it is searchable."
+ ]
+}

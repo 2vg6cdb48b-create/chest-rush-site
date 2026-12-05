@@ -1,0 +1,266 @@
+{
+ "id": "z13",
+ "new": {
+  "b": "gz",
+  "r": "Riva2 800 & 1050 Balanced Flue (thermostatic remote, dual burner)",
+  "t": "Gas fire",
+  "v": [
+   [
+    "Riva2 800 BF, vermiculite lining NG",
+    "Model 134-099"
+   ],
+   [
+    "Riva2 800 BF, black reeded lining NG",
+    "Model 134-110"
+   ],
+   [
+    "Riva2 1050 BF, vermiculite lining NG",
+    "Model 134-136"
+   ],
+   [
+    "Riva2 1050 BF, black reeded lining NG",
+    "Model 134-178"
+   ]
+  ],
+  "d": [
+   [
+    "Installation, maintenance & user",
+    "https://www.stovax.com/download/Technical%20Documents/2.%20Fires/Built%20In%20&%20Wall%20Mounted%20Fires/Gas/Riva2%20800%20&%201050/Riva2%20800%20&%201050%20Installation%20&%20User%20Instructions.pdf"
+   ]
+  ],
+  "s": "https://www.stovax.com/download/Technical%20Documents/2.%20Fires/Built%20In%20&%20Wall%20Mounted%20Fires/Gas/Riva2%20800%20&%201050/Riva2%20800%20&%201050%20Installation%20&%20User%20Instructions.pdf"
+ },
+ "addGc": [],
+ "models": [
+  {
+   "variant": "Riva2 800 BF, vermiculite lining NG",
+   "gazcoModelNo": "134-099"
+  },
+  {
+   "variant": "Riva2 800 BF, black reeded lining NG",
+   "gazcoModelNo": "134-110"
+  },
+  {
+   "variant": "Riva2 1050 BF, vermiculite lining NG",
+   "gazcoModelNo": "134-136"
+  },
+  {
+   "variant": "Riva2 1050 BF, black reeded lining NG",
+   "gazcoModelNo": "134-178"
+  }
+ ],
+ "manual": {
+  "url": "https://www.stovax.com/download/Technical%20Documents/2.%20Fires/Built%20In%20&%20Wall%20Mounted%20Fires/Gas/Riva2%20800%20&%201050/Riva2%20800%20&%201050%20Installation%20&%20User%20Instructions.pdf",
+  "title": "Riva2 800 & 1050 Balanced Flue with Thermostatic Remote Control and Dual Burner - Instructions for Use, Installation & Servicing (GB & IE)",
+  "edition": "PR1972 Issue 6 (December 2017)",
+  "official": true
+ },
+ "limits": null,
+ "gas": {
+  "inlet": "20mbar working pressure (Natural G20); gauge on the test point on the inlet fitting (via the access panel at the gas connection, burner in position)",
+  "rates": [
+   {
+    "size": "Riva2 800 BF",
+    "max": "0.891m3/hr, 9.5 kW gross",
+    "min": "3.9 kW gross (gas rate at low not stated in manual)"
+   },
+   {
+    "size": "Riva2 1050 BF",
+    "max": "0.891m3/hr, 9.5 kW gross",
+    "min": "3.9 kW gross (gas rate at low not stated in manual)"
+   }
+  ],
+  "extra": [
+   [
+    "Injector (NG)",
+    "Front: 300 (part IN0002), aeration 1 x 7mm Ø; Rear: 440 (part IN0039), aeration 1 x 12mm Ø"
+   ],
+   [
+    "Gas category",
+    "I2H"
+   ],
+   [
+    "Electrode gap",
+    "Gap between electrode and thermocouple 4.0mm (fault chart 2)"
+   ],
+   [
+    "Flue",
+    "Balanced flue, as printed: outlet Ø150mm, inlet Ø100mm"
+   ],
+   [
+    "Flue restrictor",
+    "800: vertical/horizontal up to 1999mm vertical - no restrictor; 2000-3000mm (horiz up to 5000mm) 75mm Ø. 1050: up to 1999mm - no restrictor; 2000-3000mm (up to 5000mm) 75mm Ø. Top exit vertical only (800 & 1050): 3000-4999mm 60mm Ø; 5000-10,000mm 52mm Ø"
+   ],
+   [
+    "Gas inlet",
+    "Ø 8mm"
+   ],
+   [
+    "Spillage test",
+    "not stated in manual (balanced flue)"
+   ]
+  ],
+  "ref": "Technical Specification and restrictor tables, page 14 (PDF page 14); pressure check, page 26 (PDF page 26); Commissioning, page 33 (PDF page 33)",
+  "quote": "Riva2 800 BF I2H Natural (G20) 20mbar Front: 1 x 7mm Ø Rear: 1 x 12mm Ø Front: 300 Rear: 440 0.891m3/hr 9.5 3.9 GB, IE; Riva2 1050 BF I2H Natural (G20) 20mbar ... 0.891m3/hr 9.5 3.9"
+ },
+ "service": {
+  "pdfPage": 34,
+  "ref": "Servicing Instructions - Section 1 Servicing Requirements, page 34",
+  "replace": [
+   "Glass panel: must be replaced if any damage is seen on the front face (scratches, scores, cracks or other surface defects); do not use the fire until replaced",
+   "Inner spigot seal: must be replaced if the flue has been removed from the appliance"
+  ],
+  "checklist": [
+   "Check the glass panel for damage; isolate the fire if damaged",
+   "Gas soundness test the property before any tests",
+   "Fully check the operation of the appliance",
+   "Replace batteries before attempting to rectify any faults; check the emergency shut-off switch (bottom right by the door) is on",
+   "Clean the burner with a soft-brush vacuum; clear all burner ports",
+   "Clean lint/fluff from the pilot, especially the pilot aeration holes, and from under the burner",
+   "Check the spark gap on the pilot is correct",
+   "Refit the glass frame securely with all retaining screws in place",
+   "Correct any faults found during the initial tests",
+   "Re-commission the appliance",
+   "Advise the customer of any remedial action taken"
+  ]
+ },
+ "parts": [
+  {
+   "name": "Pilot (NG)",
+   "number": "PI0069",
+   "ref": "Short spares lists - control assembly, pages 44, 46"
+  },
+  {
+   "name": "Thermocouple",
+   "number": "PI0074",
+   "ref": "pages 44, 46"
+  },
+  {
+   "name": "Electrode",
+   "number": "PI0075",
+   "ref": "pages 44, 46"
+  },
+  {
+   "name": "Front injector (NG)",
+   "number": "IN0002",
+   "ref": "pages 44, 46"
+  },
+  {
+   "name": "Rear injector (NG)",
+   "number": "IN0039",
+   "ref": "pages 44, 46"
+  },
+  {
+   "name": "Inner flue gasket",
+   "number": "CE0210",
+   "ref": "pages 43, 45"
+  },
+  {
+   "name": "Outer flue gasket",
+   "number": "CE0211",
+   "ref": "pages 43, 45"
+  },
+  {
+   "name": "Glass & rope seal assembly (800)",
+   "number": "GZ8487",
+   "ref": "page 43"
+  },
+  {
+   "name": "Glass & rope seal assembly (1050)",
+   "number": "GZ8488",
+   "ref": "page 45"
+  },
+  {
+   "name": "Log set",
+   "number": "CE0777",
+   "ref": "pages 43, 45"
+  },
+  {
+   "name": "Latching solenoid valve",
+   "number": "EL0563",
+   "ref": "pages 44, 46"
+  },
+  {
+   "name": "Mag unit",
+   "number": "GC0166",
+   "ref": "pages 44, 46"
+  },
+  {
+   "name": "Control valve",
+   "number": "GC0123",
+   "ref": "pages 44, 46"
+  },
+  {
+   "name": "Receiver",
+   "number": "EL0564",
+   "ref": "pages 44, 46"
+  },
+  {
+   "name": "Thermostatic handset",
+   "number": "EL0568",
+   "ref": "pages 44, 46"
+  }
+ ],
+ "partsNote": "",
+ "faults": [
+  {
+   "code": "Frequent beeps for 3 seconds after operation request",
+   "meaning": "Batteries low in appliance",
+   "check": "Replace appliance batteries"
+  },
+  {
+   "code": "No ignition, 5 second continuous tone (may be several short beeps before)",
+   "meaning": "1. On/Off switch in OFF position 2. Loose/damaged wire",
+   "check": "1. Move switch to ON 2. Check interrupter block and wires"
+  },
+  {
+   "code": "No ignition, no tone, motor turns slightly when operated",
+   "meaning": "Receiver board damaged",
+   "check": "Replace receiver"
+  },
+  {
+   "code": "No pilot flame and control continues to spark",
+   "meaning": "Thermocouple circuit wired incorrectly",
+   "check": "Correct wiring"
+  },
+  {
+   "code": "Pilot lights, control continues to spark, valve shuts down after 10 - 30 seconds",
+   "meaning": "1. No spark at pilot burner 2. Loose/damaged wire",
+   "check": "1. Rectify spark at pilot burner 2. Check interrupter and wires"
+  },
+  {
+   "code": "Front burner can not be turned off - valve can be heard to operate",
+   "meaning": "Faulty solenoid valve",
+   "check": "Replace solenoid valve"
+  },
+  {
+   "code": "Front burner can not be turned off - no beep or noise from solenoid",
+   "meaning": "1. Faulty wire / wire not connected 2. Faulty receiver",
+   "check": "1. Replace wire/solenoid 2. Replace receiver"
+  },
+  {
+   "code": "Pilot will not light",
+   "meaning": "Ignition functional check 1",
+   "check": "Gas on; purge air; gas pressure correct - if not, blockage: check inlet test point, mag seating and valve, thermocouple leads; check pilot head alignment, change ignition lead"
+  },
+  {
+   "code": "No spark",
+   "meaning": "Ignition functional check 2",
+   "check": "Clear debris; lead attached; electrode-thermocouple gap 4.0mm; replace electrode/lead as chart"
+  },
+  {
+   "code": "Pilot will not stay lit / fire goes out in use",
+   "meaning": "Flame failure functional check 3",
+   "check": "Clear debris; gas pressure as data badge; thermocouple connection; mag unit should take more than 7 s to shut - else replace thermocouple / change mag unit; flue working - rectify flue"
+  }
+ ],
+ "faultsRef": "Electronic Control Valve Fault Analysis and Fault Finding Charts, pages 34-35 (PDF pages 34-35)",
+ "gaps": [
+  "No GC numbers are printed in this Gazco manual (Gazco identifies appliances by model number, e.g. on the data badge); GC column set to 'not stated in manual' and Gazco model numbers given in 'models'.",
+  "Gas rate at low fire is not given (only kW input at low).",
+  "Flue outlet/inlet sizes copied as printed (outlet Ø150mm, inlet Ø100mm).",
+  "A separate 'Riva2 800 & 1050 Dual Burner' manual (PR1972 Issue 5) is also in the Gazco library; this file uses the Issue 6 edition.",
+  "No minimum inlet pressure figure found in this edition.",
+  "Review: Gazco manuals print no GC numbers; the Gazco model number (on the data badge) is stored in the GC column as \"Model NNN-NNN\" so it is searchable."
+ ]
+}

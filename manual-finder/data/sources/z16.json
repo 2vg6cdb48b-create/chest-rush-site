@@ -1,0 +1,273 @@
+{
+ "id": "z16",
+ "new": {
+  "b": "gz",
+  "r": "Reflex 75T Inset Convector Fire - Balanced Flue (Harmony 10 remote control)",
+  "t": "Gas fire",
+  "v": [
+   [
+    "Reflex 75T BF, black reeded NG",
+    "Model 191-082"
+   ],
+   [
+    "Reflex 75T BF, vermiculite NG",
+    "Model 191-094"
+   ],
+   [
+    "Reflex 75T BF, brick effect NG",
+    "Model 191-106"
+   ],
+   [
+    "Reflex 75T BF, ledgestone NG",
+    "Model 191-111"
+   ],
+   [
+    "Reflex 75T BF, black glass NG",
+    "Model 191-127"
+   ]
+  ],
+  "d": [
+   [
+    "Installation, maintenance & user",
+    "https://www.stovax.com/download/Technical%20Documents/2.%20Fires/Built%20In%20&%20Wall%20Mounted%20Fires/Gas/Reflex%2075T/Balanced%20Fue/Reflex%2075T%20Balanced%20Flue.pdf"
+   ]
+  ],
+  "s": "https://www.stovax.com/download/Technical%20Documents/2.%20Fires/Built%20In%20&%20Wall%20Mounted%20Fires/Gas/Reflex%2075T/Balanced%20Fue/Reflex%2075T%20Balanced%20Flue.pdf"
+ },
+ "addGc": [],
+ "models": [
+  {
+   "variant": "Reflex 75T BF, black reeded NG",
+   "gazcoModelNo": "191-082"
+  },
+  {
+   "variant": "Reflex 75T BF, vermiculite NG",
+   "gazcoModelNo": "191-094"
+  },
+  {
+   "variant": "Reflex 75T BF, brick effect NG",
+   "gazcoModelNo": "191-106"
+  },
+  {
+   "variant": "Reflex 75T BF, ledgestone NG",
+   "gazcoModelNo": "191-111"
+  },
+  {
+   "variant": "Reflex 75T BF, black glass NG",
+   "gazcoModelNo": "191-127"
+  }
+ ],
+ "manual": {
+  "url": "https://www.stovax.com/download/Technical%20Documents/2.%20Fires/Built%20In%20&%20Wall%20Mounted%20Fires/Gas/Reflex%2075T/Balanced%20Fue/Reflex%2075T%20Balanced%20Flue.pdf",
+  "title": "Reflex 75T Inset Convector Fire - Balanced Flue with Harmony 10 Remote Control System - User & Installation Instructions",
+  "edition": "PR2271.12.06.2024 (as printed on cover)",
+  "official": true
+ },
+ "limits": null,
+ "gas": {
+  "inlet": "18mbar working pressure (Nat Gas G20); minimum pressure requirement NG 15.5mbar (commissioning checklist); gauge on the test point at the inlet elbow, check at maximum against the data badge",
+  "rates": [
+   {
+    "size": "Reflex 75T BF",
+    "max": "0.953 m³/h, 10.0 kW gross",
+    "min": "4.1 kW gross (gas rate at low not stated in manual)"
+   }
+  ],
+  "extra": [
+   [
+    "Injectors (NG)",
+    "6 fuel bed injectors, not identical (injector table page 15): rear S120 / S128 / S102, front S92 / S92 / S88; refit with Loctite 572 thread sealant and fibre washer"
+   ],
+   [
+    "Burner aeration (NG)",
+    "Rear 5.0 (x2) / 5.5 (x2) / 6.0; front 4.5 / 4.5 / 4.0 (holes in each burner leg)"
+   ],
+   [
+    "Gas category",
+    "I2H"
+   ],
+   [
+    "Flue",
+    "Balanced flue: outlet Ø100mm, inlet Ø152mm"
+   ],
+   [
+    "Flue restrictor",
+    "Vertical & horizontal: 500-3000mm vertical (horiz up to 5000mm) N/A. Top exit vertical only incl. offset: 1500-2999mm 70mm; 3000-5999mm 60mm; 6000-10000mm 52mm"
+   ],
+   [
+    "Electrical",
+    "230V +/- 10% 50Hz, must be earthed, 3 amp fuse"
+   ],
+   [
+    "Gas inlet",
+    "Ø 8mm"
+   ],
+   [
+    "Spillage test",
+    "not stated in manual (balanced flue)"
+   ],
+   [
+    "Spark test",
+    "Ignition lead tip held 4mm from pilot pipework should spark (fault chart)"
+   ]
+  ],
+  "ref": "Technical Specification page 14, injector table page 15, restrictor tables page 16 (PDF pages 14-16); pressure test page 35 (PDF page 35)",
+  "quote": "Reflex 75T I2H Nat Gas G20 18mbar 0.953 10.0 4.1 GB, IE; Minimum Pressure Requirement: NG - 15.5mbar; INJECTOR TABLE REAR Nat Gas S120 / S128 / S102 FRONT Nat Gas S92 / S92 / S88"
+ },
+ "service": {
+  "pdfPage": 44,
+  "ref": "Servicing Requirements / Electronic Control Valve Fault Analysis, page 44; Servicing Instructions from page 47",
+  "replace": [
+   "Glass panels: must be replaced if any damage is seen on the front face (scratches, scores, cracks or other surface defects); do not use the fire until replaced",
+   "Complete pilot unit: compulsory change in years 2, 4 and 6 under the extended warranty",
+   "Cable ties cut during servicing must be replaced on reassembly",
+   "Injectors: remove fibre washer; use Loctite 572 thread sealant when refitting"
+  ],
+  "checklist": [
+   "Check the glass panels for damage; isolate the fire if damaged",
+   "Gas soundness test the property before servicing",
+   "Check the operation of the appliance before testing",
+   "Clean the burners with a soft-brush vacuum; clear all burner ports",
+   "Clean lint/fluff from the pilot and from under the burner",
+   "Check the spark gap on the pilot is correct",
+   "Check the pilot ignites correctly and the main burner cross-lights smoothly",
+   "Ensure the glass is secured correctly with all retaining screws in place",
+   "Correct any faults found during the initial test",
+   "Re-commission the appliance",
+   "Advise the customer of any remedial work"
+  ]
+ },
+ "parts": [
+  {
+   "name": "Pilot burner (NG)",
+   "number": "PI0069",
+   "ref": "Spares list - control assembly, page 59"
+  },
+  {
+   "name": "Thermocouple",
+   "number": "PI0077",
+   "ref": "page 59"
+  },
+  {
+   "name": "Electrode",
+   "number": "PI0075",
+   "ref": "page 59"
+  },
+  {
+   "name": "Straight injectors (NG)",
+   "number": "IN0081, IN0087, IN0097, IN0085, IN0084",
+   "ref": "page 59 (items 17-21)"
+  },
+  {
+   "name": "Washer x6",
+   "number": "FA0735",
+   "ref": "page 59"
+  },
+  {
+   "name": "Injector seal",
+   "number": "CE1738",
+   "ref": "Spares list - main assembly, page 58"
+  },
+  {
+   "name": "Glass & ropeseal assembly",
+   "number": "GZ13551",
+   "ref": "page 58"
+  },
+  {
+   "name": "Door frame assembly",
+   "number": "GZ14686",
+   "ref": "page 58"
+  },
+  {
+   "name": "Ceramic log set",
+   "number": "CE1731",
+   "ref": "page 58"
+  },
+  {
+   "name": "Burners 1st LH / 2nd central / 3rd RH (NG)",
+   "number": "GZ15600 / GZ15601 / GZ15602",
+   "ref": "page 58"
+  },
+  {
+   "name": "Control valve",
+   "number": "GC0123K",
+   "ref": "page 59"
+  },
+  {
+   "name": "Solenoid valve",
+   "number": "EL0563",
+   "ref": "page 59"
+  },
+  {
+   "name": "Receiver",
+   "number": "EL0697",
+   "ref": "page 59"
+  },
+  {
+   "name": "Thermostatic handset",
+   "number": "EL0655",
+   "ref": "page 59"
+  },
+  {
+   "name": "Power module box",
+   "number": "EL0672",
+   "ref": "page 59"
+  }
+ ],
+ "partsNote": "",
+ "faults": [
+  {
+   "code": "Frequent beeps for 3 seconds after operation request",
+   "meaning": "Loose/damaged wire",
+   "check": "Check interrupter block and wires"
+  },
+  {
+   "code": "No ignition, no tone, motor turns slightly when operated",
+   "meaning": "Receiver board damaged",
+   "check": "Replace receiver"
+  },
+  {
+   "code": "No pilot flame and control continues to spark",
+   "meaning": "Thermocouple circuit wired incorrectly",
+   "check": "Correct wiring"
+  },
+  {
+   "code": "Pilot lights, control continues to spark, valve shuts down after 10 - 30 seconds",
+   "meaning": "1. No spark at pilot burner 2. Loose/damaged wire",
+   "check": "1. Rectify spark at pilot burner 2. Check interrupter and wires"
+  },
+  {
+   "code": "Rear burner can not be turned off - valve can be heard to operate",
+   "meaning": "Faulty solenoid valve",
+   "check": "Replace solenoid valve"
+  },
+  {
+   "code": "Rear burner can not be turned off - no beep or noise from solenoid",
+   "meaning": "1. Faulty wire / wire not connected 2. Faulty receiver",
+   "check": "1. Replace wire/solenoid 2. Replace receiver"
+  },
+  {
+   "code": "Pilot will not light",
+   "meaning": "Ignition functional check 1",
+   "check": "Gas on; purge air; gas pressure correct - if not, blockage: check inlet test point, mag seating, valve and pilot filter; check pilot head alignment, change ignition lead"
+  },
+  {
+   "code": "No spark",
+   "meaning": "Ignition functional check 2",
+   "check": "Clear debris; lead attached; spark with lead tip 4mm from pilot pipework; replace lead/electrode as chart"
+  },
+  {
+   "code": "Pilot will not stay lit / fire goes out in use",
+   "meaning": "Flame failure functional check 3",
+   "check": "Clear debris and aeration fluff; gas pressure as data badge; pilot flame length; thermocouple connection; run max 60 s then off: mag unit should take more than 7 s to shut - else replace thermocouple / change mag unit; flue working - rectify flue"
+  }
+ ],
+ "faultsRef": "Electronic Control Valve Fault Analysis, page 44; Fault Finding Charts, pages 45-46 (PDF pages 44-46)",
+ "gaps": [
+  "No GC numbers are printed in this Gazco manual (Gazco identifies appliances by model number, e.g. on the data badge); GC column set to 'not stated in manual' and Gazco model numbers given in 'models'.",
+  "Gas rate at low fire is not given (only kW input at low).",
+  "Working pressure for this model is printed as 18mbar (not 20mbar) and minimum 15.5mbar - copied as printed.",
+  "Injector-to-leg positions are shown only on the injector diagram (page 15).",
+  "Review: Gazco manuals print no GC numbers; the Gazco model number (on the data badge) is stored in the GC column as \"Model NNN-NNN\" so it is searchable."
+ ]
+}

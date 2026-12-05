@@ -1,0 +1,239 @@
+{
+ "id": "z9",
+ "new": {
+  "b": "gz",
+  "r": "Riva2 530 & 670 Inset Convector Fire - Conventional Flue (thermostatic remote; serial no. range 50000)",
+  "t": "Gas fire",
+  "v": [
+   [
+    "Riva2 530 CF NG",
+    "Model 134-392"
+   ],
+   [
+    "Riva2 670 CF NG",
+    "Model 134-130"
+   ]
+  ],
+  "d": [
+   [
+    "Installation, maintenance & user",
+    "https://www.stovax.com/download/Technical%20Documents/2.%20Fires/Built%20In%20&%20Wall%20Mounted%20Fires/Gas/Riva2%20530%20&%20670/Serial%20Number%20Range%2050000/Riva2%20530%20&%20670%20Conventional%20Flue%20Instructions%20-%20Serial%20Number%2050000.pdf"
+   ]
+  ],
+  "s": "https://www.stovax.com/download/Technical%20Documents/2.%20Fires/Built%20In%20&%20Wall%20Mounted%20Fires/Gas/Riva2%20530%20&%20670/Serial%20Number%20Range%2050000/Riva2%20530%20&%20670%20Conventional%20Flue%20Instructions%20-%20Serial%20Number%2050000.pdf"
+ },
+ "addGc": [],
+ "models": [
+  {
+   "variant": "Riva2 530 CF NG",
+   "gazcoModelNo": "134-392"
+  },
+  {
+   "variant": "Riva2 670 CF NG",
+   "gazcoModelNo": "134-130"
+  }
+ ],
+ "manual": {
+  "url": "https://www.stovax.com/download/Technical%20Documents/2.%20Fires/Built%20In%20&%20Wall%20Mounted%20Fires/Gas/Riva2%20530%20&%20670/Serial%20Number%20Range%2050000/Riva2%20530%20&%20670%20Conventional%20Flue%20Instructions%20-%20Serial%20Number%2050000.pdf",
+  "title": "Riva2 530/670 Inset Convector Fire - Conventional Flue with Thermostatic Remote Control",
+  "edition": "PR2011 Issue 5 (January 2018)",
+  "official": true
+ },
+ "limits": null,
+ "gas": {
+  "inlet": "20mb working pressure (Natural G20); gauge on the test point on the inlet fitting, check at maximum against the data badge",
+  "rates": [
+   {
+    "size": "Riva2 530 CF",
+    "max": "0.647 m³/h, 6.8 kW gross",
+    "min": "3.9 kW gross (gas rate at low not stated in manual)"
+   },
+   {
+    "size": "Riva2 670 CF",
+    "max": "0.647 m³/h, 6.8 kW gross",
+    "min": "3.9 kW gross (gas rate at low not stated in manual)"
+   }
+  ],
+  "extra": [
+   [
+    "Injector (NG)",
+    "390 (part IN0028); aeration 2x 4mm Ø"
+   ],
+   [
+    "Gas category",
+    "I2H"
+   ],
+   [
+    "Electrode gap",
+    "Gap between electrode and thermocouple 4.0mm (fault chart 2)"
+   ],
+   [
+    "Spillage test",
+    "Close doors and windows, run on maximum for 5 minutes, hold a lit smoke match just inside the draught diverter opening and check all smoke is drawn in along the opening; if in doubt run a further 10 minutes and repeat; repeat with extractor fans on maximum; if spillage persists disconnect and seek expert advice"
+   ],
+   [
+    "Flue",
+    "Outlet Ø127mm; minimum flue specification T250/N2/0/D/1; maximum flue temp 225°C"
+   ],
+   [
+    "Gas inlet",
+    "Ø 8mm"
+   ],
+   [
+    "Debris deflector",
+    "If fitted (see commissioning checklist and label on base), remove the appliance to check the debris collection space above it in the chimney"
+   ]
+  ],
+  "ref": "Technical Specification, page 12 (PDF page 12); pressure check, page 20 (PDF page 20); Commissioning, page 26 (PDF page 26)",
+  "quote": "Riva2 530 I2H Natural (G20) 20mb 2x 4mm Ø 390 0.647 6.8 3.9 GB, IE; Riva2 670 I2H Natural (G20) 20mb 2 x 4mm Ø 390 0.647 6.8 3.9 GB, IE; Flue Outlet Size Ø 127mm"
+ },
+ "service": {
+  "pdfPage": 27,
+  "ref": "Servicing Instructions - Section 1 Servicing Requirements, page 27",
+  "replace": [
+   "Glass panel: must be replaced if any damage is seen (scratches, scores, cracks or other surface defects); do not use the fire until replaced",
+   "Debris deflector (if fitted): inspect for damage and replace if necessary"
+  ],
+  "checklist": [
+   "Check the glass panel for damage; isolate the fire if damaged",
+   "Gas soundness test the property before servicing",
+   "Check the operation of the appliance before testing",
+   "Replace batteries before attempting to rectify any faults",
+   "Clean the burner with a soft-brush vacuum; clear all burner ports",
+   "Clean lint/fluff from the pilot and from under the burner",
+   "Check the spark gap on the pilot is correct (Diagram 7)",
+   "If a debris deflector is fitted, remove the appliance and check the debris collection space above it",
+   "Refit the glass frame with all retaining screws in place",
+   "Correct any faults found and re-commission (including spillage test)",
+   "Advise the customer of any remedial work"
+  ]
+ },
+ "parts": [
+  {
+   "name": "Pilot assembly (NG)",
+   "number": "PI0044",
+   "ref": "Short spares lists, pages 35-36"
+  },
+  {
+   "name": "Injector (NG)",
+   "number": "IN0028",
+   "ref": "pages 35-36"
+  },
+  {
+   "name": "Silicone inlet seal",
+   "number": "FA0354",
+   "ref": "pages 35-36"
+  },
+  {
+   "name": "Gasket plate",
+   "number": "ME3746",
+   "ref": "pages 35-36"
+  },
+  {
+   "name": "Door assembly (530)",
+   "number": "GZ4310",
+   "ref": "page 35"
+  },
+  {
+   "name": "Door assembly (670)",
+   "number": "GZ3111",
+   "ref": "page 36"
+  },
+  {
+   "name": "Log set (530)",
+   "number": "CE1050",
+   "ref": "page 35"
+  },
+  {
+   "name": "Log set (670)",
+   "number": "CE1059",
+   "ref": "page 36"
+  },
+  {
+   "name": "Embaglow",
+   "number": "GZ8471",
+   "ref": "pages 35-36"
+  },
+  {
+   "name": "Mag unit",
+   "number": "GC0166",
+   "ref": "Control assembly, page 37"
+  },
+  {
+   "name": "Control valve",
+   "number": "GC0123K",
+   "ref": "page 37"
+  },
+  {
+   "name": "Receiver",
+   "number": "EL0589",
+   "ref": "page 37"
+  },
+  {
+   "name": "Handset",
+   "number": "EL0571",
+   "ref": "page 37"
+  },
+  {
+   "name": "Ignition cable",
+   "number": "GC0125",
+   "ref": "page 37"
+  },
+  {
+   "name": "Interruptor",
+   "number": "GC0124",
+   "ref": "page 37"
+  }
+ ],
+ "partsNote": "",
+ "faults": [
+  {
+   "code": "Frequent beeps for 3 seconds after operation request",
+   "meaning": "Batteries low in appliance",
+   "check": "Replace appliance batteries"
+  },
+  {
+   "code": "No ignition, 5 second continuous tone (may be several short beeps before)",
+   "meaning": "Loose/damaged wire",
+   "check": "Check interrupter block and wires"
+  },
+  {
+   "code": "No ignition, no tone, motor turns slightly when operated",
+   "meaning": "Receiver board damaged",
+   "check": "Replace receiver"
+  },
+  {
+   "code": "No pilot flame and control continues to spark",
+   "meaning": "Thermocouple circuit wired incorrectly",
+   "check": "Correct wiring"
+  },
+  {
+   "code": "Pilot lights, control continues to spark, valve shuts down after 10 - 30 seconds",
+   "meaning": "1. No spark at pilot burner 2. Loose/damaged wire",
+   "check": "1. Rectify spark at pilot burner 2. Check interrupter and wires"
+  },
+  {
+   "code": "Pilot will not light",
+   "meaning": "Ignition functional check 1",
+   "check": "Replace batteries first; gas on (isolation tap, meter); purge air; gas pressure correct - if not, blockage: check inlet test point, mag seating and valve, thermocouple leads; pilot lights with match - check pilot head alignment, change ignition lead"
+  },
+  {
+   "code": "No spark",
+   "meaning": "Ignition functional check 2",
+   "check": "Clear debris; lead attached; electrode-thermocouple gap 4.0mm; test spark from lead near pilot pipework; replace electrode/lead as chart"
+  },
+  {
+   "code": "Pilot will not stay lit / fire goes out in use",
+   "meaning": "Flame failure functional check 3",
+   "check": "Clear debris; gas pressure as data badge; thermocouple connection; run 3 min then off: mag unit should take more than 7 s to shut - else replace thermocouple / change mag unit; flue working - rectify flue"
+  }
+ ],
+ "faultsRef": "Electronic Control Valve Fault Analysis, page 27; Fault Finding Charts, pages 28-29 (PDF pages 27-29)",
+ "gaps": [
+  "No GC numbers are printed in this Gazco manual (Gazco identifies appliances by model number, e.g. on the data badge); GC column set to 'not stated in manual' and Gazco model numbers given in 'models'.",
+  "Gas rate at low fire is not given (only kW input at low).",
+  "No minimum inlet pressure figure found in this edition.",
+  "This is the serial number range 50000 manual (Gazco library); earlier 10000-30000 serial units have a separate manual.",
+  "Review: Gazco manuals print no GC numbers; the Gazco model number (on the data badge) is stored in the GC column as \"Model NNN-NNN\" so it is searchable."
+ ]
+}

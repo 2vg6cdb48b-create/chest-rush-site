@@ -1,0 +1,236 @@
+{
+ "id": "z14",
+ "new": {
+  "b": "gz",
+  "r": "Studio 1 & 2 Glass Fronted - Conventional Flue (Mk2, thermostatic remote control)",
+  "t": "Gas fire",
+  "v": [
+   [
+    "Studio 1 CF NG",
+    "Model 123-007"
+   ],
+   [
+    "Studio 2 CF NG",
+    "Model 123-012"
+   ]
+  ],
+  "d": [
+   [
+    "Installation, maintenance & user",
+    "https://www.stovax.com/download/Technical%20Documents/2.%20Fires/Built%20In%20&%20Wall%20Mounted%20Fires/Gas/Studio%201,%202%20&%203/Studio%20Glass%20Fronted/Mk2%20models/Studio%20Mk2%20Conventional%20Flue%20Installation%20&%20User%20Instructions.pdf"
+   ]
+  ],
+  "s": "https://www.stovax.com/download/Technical%20Documents/2.%20Fires/Built%20In%20&%20Wall%20Mounted%20Fires/Gas/Studio%201,%202%20&%203/Studio%20Glass%20Fronted/Mk2%20models/Studio%20Mk2%20Conventional%20Flue%20Installation%20&%20User%20Instructions.pdf"
+ },
+ "addGc": [],
+ "models": [
+  {
+   "variant": "Studio 1 CF NG",
+   "gazcoModelNo": "123-007"
+  },
+  {
+   "variant": "Studio 2 CF NG",
+   "gazcoModelNo": "123-012"
+  }
+ ],
+ "manual": {
+  "url": "https://www.stovax.com/download/Technical%20Documents/2.%20Fires/Built%20In%20&%20Wall%20Mounted%20Fires/Gas/Studio%201,%202%20&%203/Studio%20Glass%20Fronted/Mk2%20models/Studio%20Mk2%20Conventional%20Flue%20Installation%20&%20User%20Instructions.pdf",
+  "title": "Studio Conventional Flue with Thermostatic Remote Control (Studio 1 / Studio 2)",
+  "edition": "PR2307 Issue 10 (December 2019)",
+  "official": true
+ },
+ "limits": null,
+ "gas": {
+  "inlet": "20mbar working pressure (Natural Gas G20); minimum pressure requirement NG 17.5mbar (commissioning checklist); manometer on the pressure test point (access via main control assembly), check at highest flame setting",
+  "rates": [
+   {
+    "size": "Studio 1 CF",
+    "max": "0.600 m³/h, 6.3 kW gross",
+    "min": "4.0 kW gross (gas rate at low not stated in manual)"
+   },
+   {
+    "size": "Studio 2 CF",
+    "max": "0.809 m³/h, 8.5 kW gross",
+    "min": "4.4 kW gross (gas rate at low not stated in manual)"
+   }
+  ],
+  "extra": [
+   [
+    "Injector (NG)",
+    "Studio 1: 360 (elbow injector IN0023), aeration 3mmØ (Q); Studio 2: 530 (IN0029), aeration 6mm x 15mm (B)"
+   ],
+   [
+    "Gas category",
+    "I2H"
+   ],
+   [
+    "Electrode gap",
+    "Gap between electrode and thermocouple 4.0mm (fault chart 2)"
+   ],
+   [
+    "Spillage test",
+    "Close doors and windows, run on maximum for 5 minutes, hold a lit smoke match just inside the draught diverter opening and check all smoke is drawn in along the opening; if in doubt run a further 10 minutes and repeat; repeat with extractor fans on maximum; if spillage persists disconnect and seek expert advice"
+   ],
+   [
+    "Flue",
+    "Top exit 128mm ø; minimum flue specification T250/N2/0/D/1; maximum flue temp 220°C"
+   ],
+   [
+    "Gas inlet",
+    "8mm ø"
+   ]
+  ],
+  "ref": "Technical Specification, page 9 (PDF page 9); Commissioning, page 39 (PDF page 39); Pressure and leak testing, Section 17, page 48 (PDF page 48)",
+  "quote": "Studio 1 I2H Natural Gas G20 20mbar 3mmØ (Q) 360 0.600 6.3 4.0 GB, IE; Studio 2 I2H Natural Gas G20 20mbar 6mm x 15mm (B) 530 0.809 8.5 4.4 GB, IE; Minimum Pressure Requirement: NG - 17.5mbar"
+ },
+ "service": {
+  "pdfPage": 40,
+  "ref": "Servicing Instructions - Section 1 Servicing Requirements, page 40",
+  "replace": [
+   "Glass panel: must be replaced if any damage is seen on the front face (scratches, scores, cracks or other surface defects); do not use the fire until replaced",
+   "Complete pilot unit: compulsory change in years 2 and 4 under the extended warranty",
+   "Inner spigot seal: must be replaced if the flue has been removed from the appliance"
+  ],
+  "checklist": [
+   "Check the glass panel for damage; isolate the fire if damaged",
+   "Gas soundness test the property before servicing",
+   "Check the operation of the appliance before testing",
+   "Replace batteries before attempting to rectify any faults",
+   "Clean the burner with a soft-brush vacuum; clear all burner ports",
+   "Clean lint/fluff from the pilot and from under the burner",
+   "Check the spark gap on the pilot is correct",
+   "Correct any faults found during the initial test",
+   "Pressure and leak test (Section 17): check inlet working pressure at highest setting",
+   "Re-commission the appliance (including spillage test)",
+   "Advise the customer of any remedial work"
+  ]
+ },
+ "parts": [
+  {
+   "name": "Pilot (NG)",
+   "number": "PI0036",
+   "ref": "Spares lists, pages 49-50"
+  },
+  {
+   "name": "Electrode (Studio 2)",
+   "number": "PI0075",
+   "ref": "page 50"
+  },
+  {
+   "name": "Elbow injector, Studio 1 (NG, size 360)",
+   "number": "IN0023",
+   "ref": "page 49"
+  },
+  {
+   "name": "Elbow injector, Studio 2 (NG, size 530)",
+   "number": "IN0029",
+   "ref": "page 50"
+  },
+  {
+   "name": "Aeration plate, Studio 1 (NG)",
+   "number": "GZ7608",
+   "ref": "page 49"
+  },
+  {
+   "name": "Glass & ropeseal assembly (Studio 1)",
+   "number": "GZ8005",
+   "ref": "page 49"
+  },
+  {
+   "name": "Door assembly (Studio 1)",
+   "number": "GZ6829",
+   "ref": "page 49"
+  },
+  {
+   "name": "Door glass assembly (Studio 2)",
+   "number": "GZ7360",
+   "ref": "page 50"
+  },
+  {
+   "name": "Door assembly (Studio 2)",
+   "number": "GZ7131",
+   "ref": "page 50"
+  },
+  {
+   "name": "Log set (Studio 1)",
+   "number": "CE1839",
+   "ref": "page 49"
+  },
+  {
+   "name": "Log set (Studio 2)",
+   "number": "CE1840",
+   "ref": "page 50"
+  },
+  {
+   "name": "Mag unit",
+   "number": "GC0166",
+   "ref": "Control assembly, page 51"
+  },
+  {
+   "name": "Gas valve",
+   "number": "GC0123K",
+   "ref": "page 51"
+  },
+  {
+   "name": "Receiver",
+   "number": "EL0589",
+   "ref": "page 51"
+  },
+  {
+   "name": "Handset",
+   "number": "EL0571",
+   "ref": "page 51"
+  }
+ ],
+ "partsNote": "",
+ "faults": [
+  {
+   "code": "Frequent beeps for 3 seconds after operation request",
+   "meaning": "Batteries low in appliance",
+   "check": "Replace appliance batteries"
+  },
+  {
+   "code": "No ignition, 5 second continuous tone (may be several short beeps before)",
+   "meaning": "Loose/damaged wire",
+   "check": "Check interrupter block and wires"
+  },
+  {
+   "code": "No ignition, no tone, motor turns slightly when operated",
+   "meaning": "Receiver board damaged",
+   "check": "Replace receiver"
+  },
+  {
+   "code": "No pilot flame and control continues to spark",
+   "meaning": "Thermocouple circuit wired incorrectly",
+   "check": "Correct wiring"
+  },
+  {
+   "code": "Pilot lights, control continues to spark, valve shuts down after 10 - 30 seconds",
+   "meaning": "1. No spark at pilot burner 2. Loose/damaged wire",
+   "check": "1. Rectify spark at pilot burner 2. Check interrupter and wires"
+  },
+  {
+   "code": "Pilot will not light",
+   "meaning": "Ignition functional check 1",
+   "check": "Replace batteries first; gas on (isolation tap, meter); purge air; gas pressure correct - if not, blockage: check inlet test point, mag seating and valve, thermocouple leads; check pilot head alignment, change ignition lead"
+  },
+  {
+   "code": "No spark",
+   "meaning": "Ignition functional check 2",
+   "check": "Clear debris; lead attached; electrode-thermocouple gap 4.0mm; replace electrode/lead as chart"
+  },
+  {
+   "code": "Pilot will not stay lit / fire goes out in use",
+   "meaning": "Flame failure functional check 3",
+   "check": "Clear debris; gas pressure as data badge; thermocouple connection; mag unit should take more than 7 s to shut - else replace thermocouple / change mag unit; flue working - rectify flue"
+  }
+ ],
+ "faultsRef": "Electronic Control Valve Fault Analysis, page 40; Fault Finding Charts, pages 40-41 (PDF pages 40-41)",
+ "gaps": [
+  "No GC numbers are printed in this Gazco manual (Gazco identifies appliances by model number, e.g. on the data badge); GC column set to 'not stated in manual' and Gazco model numbers given in 'models'.",
+  "Gas rate at low fire is not given (only kW input at low).",
+  "Section 17 refers to inlet pressure specifications 'on page 8'; the technical specification is printed on page 9 of this edition.",
+  "Studio 3 is not covered by this manual.",
+  "Review: Gazco manuals print no GC numbers; the Gazco model number (on the data badge) is stored in the GC column as \"Model NNN-NNN\" so it is searchable."
+ ]
+}

@@ -1,0 +1,296 @@
+{
+ "id": "z24",
+ "new": {
+  "b": "gz",
+  "r": "Huntingdon 30 CF - Conventional Flue log effect stove (TESCR5 thermostatic remote)",
+  "t": "Gas fire",
+  "v": [
+   [
+    "Huntingdon 30 CF Clear Door NG",
+    "Model 515-027"
+   ],
+   [
+    "Huntingdon 30 CF Tracery Door NG",
+    "Model 515-227"
+   ]
+  ],
+  "d": [
+   [
+    "Installation, maintenance & user",
+    "https://www.stovax.com/download/Technical%20Documents/1.%20Stoves/Traditional/Gas/Midi/PR3305%20Huntingdon%2030%20CF%20User%20&%20Installation%20Instructions.pdf"
+   ]
+  ],
+  "s": "https://www.stovax.com/download/Technical%20Documents/1.%20Stoves/Traditional/Gas/Midi/PR3305%20Huntingdon%2030%20CF%20User%20&%20Installation%20Instructions.pdf"
+ },
+ "addGc": [],
+ "models": [
+  {
+   "variant": "Huntingdon 30 CF Clear Door NG",
+   "gazcoModelNo": "515-027"
+  },
+  {
+   "variant": "Huntingdon 30 CF Tracery Door NG",
+   "gazcoModelNo": "515-227"
+  }
+ ],
+ "manual": {
+  "url": "https://www.stovax.com/download/Technical%20Documents/1.%20Stoves/Traditional/Gas/Midi/PR3305%20Huntingdon%2030%20CF%20User%20&%20Installation%20Instructions.pdf",
+  "title": "Huntingdon 30 CF Conventional Flue Log Effect Stove Range with Thermostatic Remote Control - Instructions for Use, Installation and Servicing",
+  "edition": "PR3305.2.06.2026 (as printed)",
+  "official": true
+ },
+ "limits": null,
+ "gas": {
+  "inlet": "20mbar working pressure (Natural Gas G20); minimum pressure requirement NG 17.5mbar (commissioning checklist)",
+  "rates": [
+   {
+    "size": "Huntingdon 30 CF (Clear Door / Tracery Door)",
+    "max": "0.464 m³/h, 4.9 kW gross",
+    "min": "3.2 kW gross (gas rate at low not stated in manual)"
+   }
+  ],
+  "extra": [
+   [
+    "Injectors (NG)",
+    "Left: 102, Right: 115, Base: 82 (parts: L/H IN0065, R/H IN0031, central IN0111)"
+   ],
+   [
+    "Aeration (NG)",
+    "Left: 2 x 5mm, Right: 2 x 4mm, Base: 2 x 3mm"
+   ],
+   [
+    "Gas category",
+    "I2H"
+   ],
+   [
+    "Spillage test",
+    "Close doors and windows; run on maximum for 10 minutes; hold a lighted smoke match just inside the draught diverter opening at the rear and check all smoke is drawn in; if in doubt run a further 10 minutes and repeat; repeat with extractor fans in adjacent rooms on maximum and interconnecting doors open; if spillage persists disconnect and seek expert advice"
+   ],
+   [
+    "Flue",
+    "Top/rear exit 127mm (5\") ø; minimum flue specification T250 / N2 / O / D / 1; maximum flue temperature 240°C"
+   ],
+   [
+    "Gas inlet",
+    "8mm ø"
+   ],
+   [
+    "Spark gap",
+    "Gap between electrode and thermocouple 4mm (fault chart 2)"
+   ]
+  ],
+  "ref": "Technical Specification, page 18 (PDF page 18); Commissioning, page 32 (PDF page 32); Commissioning checklist, page 3 (PDF page 3)",
+  "quote": "HUNTINGDON 30 CF I2H Natural Gas G20 20mbar Left: 2 x 5mm Right: 2 x 4mm Base: 2 x 3mm Left: 102 Right: 115 Base: 82 0.464 4.9 3.2; Flue Outlet Size TOP/REAR EXIT 127mm (5”) ø; Minimum flue specification T250 / N2 / O / D / 1; Maximum flue temperature 240°C"
+ },
+ "service": {
+  "pdfPage": 33,
+  "ref": "Servicing Requirements / Fault Finding Charts, page 33; Servicing (replacing parts) from page 36",
+  "replace": [
+   "Glass panel: must be replaced if any damage is seen (scratches, scores, cracks or other surface defects); do not use the appliance until replaced",
+   "Glass frame securing screws: replace ALL screws, one in every fixing slot",
+   "Complete pilot unit: compulsory change in years 2, 4 and 6 under the extended warranty; the pilot unit is non-serviceable and must be replaced complete if the pilot injector, ignition electrode, thermocouple leads or ignition lead become faulty",
+   "Ignition lead cannot be replaced individually - change the pilot unit"
+  ],
+  "checklist": [
+   "Check the glass panel for damage; isolate the appliance if damaged",
+   "Gas soundness test the property before servicing",
+   "Check the operation of the appliance before testing",
+   "Clean the burner with a soft-brush vacuum; clear all burner ports",
+   "Clean lint/fluff from the pilot",
+   "Clean lint/fluff from under the burner",
+   "Check the spark gap on the pilot is correct",
+   "Secure the glass frame with all retaining screws in place",
+   "Correct any faults found and re-commission (including spillage test)",
+   "Advise the customer of any remedial work"
+  ]
+ },
+ "parts": [
+  {
+   "name": "Pilot assembly (NG)",
+   "number": "PI0090",
+   "ref": "Spares list - control assembly, page 48 (item 1)"
+  },
+  {
+   "name": "L/H injector (NG)",
+   "number": "IN0065",
+   "ref": "page 48 (item 2)"
+  },
+  {
+   "name": "R/H injector (NG)",
+   "number": "IN0031",
+   "ref": "page 48 (item 9)"
+  },
+  {
+   "name": "Central injector (NG)",
+   "number": "IN0111",
+   "ref": "page 48 (item 11)"
+  },
+  {
+   "name": "L/H burner (NG)",
+   "number": "GZ18011",
+   "ref": "page 48 (item 4)"
+  },
+  {
+   "name": "R/H burner (NG)",
+   "number": "GZ18011",
+   "ref": "page 48 (item 6)"
+  },
+  {
+   "name": "Gas valve",
+   "number": "GC0182K",
+   "ref": "page 48 (item 13)"
+  },
+  {
+   "name": "Restrictor elbow",
+   "number": "GC0095",
+   "ref": "page 48 (item 14)"
+  },
+  {
+   "name": "Thermostatic handset",
+   "number": "EL0807",
+   "ref": "page 48 (item 10)"
+  },
+  {
+   "name": "Burner assembly (NG)",
+   "number": "GZ18202",
+   "ref": "Spares list - main assembly, page 47 (item 4)"
+  },
+  {
+   "name": "Glass frame assembly",
+   "number": "GZ17204",
+   "ref": "page 47 (item 7)"
+  },
+  {
+   "name": "Door - Clear",
+   "number": "CA0825",
+   "ref": "page 47 (item 6)"
+  },
+  {
+   "name": "Door - Tracery",
+   "number": "CA0642",
+   "ref": "page 47 (item 5)"
+  },
+  {
+   "name": "Log set",
+   "number": "CE2272",
+   "ref": "page 47 (item 3)"
+  },
+  {
+   "name": "Embaglow",
+   "number": "GZ8471",
+   "ref": "page 47 (item 2)"
+  }
+ ],
+ "partsNote": "",
+ "faults": [
+  {
+   "code": "E00",
+   "meaning": "Failed to light after all automatic (re)start cycles (lockout)",
+   "check": "No gas to pilot/main burner; pilot pipe or pilot injector blocked; pilot head damaged/contaminated; loose embers/media in pilot area; pilot aeration hole blocked by lint; no spark (tracking); aged/damaged thermocouple or damaged insulation shorting to chassis"
+  },
+  {
+   "code": "E01",
+   "meaning": "Good flame signal, thermocouple was hot enough then cooled",
+   "check": "CO too high in room air; chimney or room air inlet problems; incorrect balanced flue configuration or restrictor; unstable pilot flame/thermocouple position; contaminated pilot; intermittent thermocouple when hot; fire not sealed correctly in opening"
+  },
+  {
+   "code": "E02",
+   "meaning": "Gas valve in the fire too hot (exceeded 72°C)",
+   "check": "High ambient temperature round valve; chimney problems (insufficient air circulation); incorrect enclosure ventilation on balanced flue"
+  },
+  {
+   "code": "E03",
+   "meaning": "Thermocouple connection to valve issue / incorrect reading",
+   "check": "Thermocouple not connected, reversed or wrongly connected; insulated wire shorting to chassis; damaged or worn-out thermocouple"
+  },
+  {
+   "code": "E04",
+   "meaning": "Flame detected on pilot after valve has shut down",
+   "check": "Carbon or soapy/conductive contamination on spark electrode; combustible material burning on pilot near electrode"
+  },
+  {
+   "code": "E05",
+   "meaning": "Flame detected on pilot before valve has started",
+   "check": "Carbon or soapy/conductive contamination on spark electrode; combustible material burning on pilot near electrode"
+  },
+  {
+   "code": "E06 & E07",
+   "meaning": "Supply voltage too low to operate the valve",
+   "check": "Flat batteries (may show random codes); damaged/dirty battery contacts; short in battery box wiring; defective USB supply or wiring; slide switch contact problem; batteries wrong way round"
+  },
+  {
+   "code": "E24",
+   "meaning": "Thermocouple does not reach final temperature within 1 minute",
+   "check": "Aged thermocouple; damaged insulation shorting; chimney/room air inlet problems; unstable pilot flame; contaminated pilot; poor position of ceramic parts (coals, logs, matrix)"
+  },
+  {
+   "code": "E48",
+   "meaning": "Control detects a short circuit of the thermocouple",
+   "check": "Thermocouple reversed/incorrectly connected; insulated wire shorting to chassis; damaged/worn-out thermocouple; weak thermocouple connection to valve"
+  },
+  {
+   "code": "Red indicator: permanently lit",
+   "meaning": "Valve tried to light but failed and is in LOCKOUT E00",
+   "check": "Allow to cool; check/replace batteries; reset with the power button, press again to start; if error repeats see troubleshooting page 10"
+  },
+  {
+   "code": "Red indicator: flashing very fast",
+   "meaning": "Valve is busy (will not accept any command)",
+   "check": "not stated in manual"
+  },
+  {
+   "code": "Red indicator: flashing once a second",
+   "meaning": "Valve detects an error",
+   "check": "Allow to cool; check/replace batteries; reset with the power button; if error repeats see page 10"
+  },
+  {
+   "code": "Red indicator: flashing once every 10 seconds",
+   "meaning": "Low battery power in valve",
+   "check": "not stated in manual"
+  },
+  {
+   "code": "Red indicator: flashing twice every 10 seconds (handset only)",
+   "meaning": "Low battery power in handset and valve",
+   "check": "not stated in manual"
+  },
+  {
+   "code": "Red indicator: permanently off",
+   "meaning": "Valve in standby or in a stable operation",
+   "check": "not stated in manual"
+  },
+  {
+   "code": "Red indicator: on momentarily after power up",
+   "meaning": "Valve doing a self test",
+   "check": "not stated in manual"
+  },
+  {
+   "code": "Red indicator: appears after pressing start",
+   "meaning": "Time to release pressing the start button",
+   "check": "not stated in manual"
+  },
+  {
+   "code": "Pilot will not light",
+   "meaning": "Ignition functional check 1",
+   "check": "Control operated correctly; gas on (isolation tap, meter); purge air; gas pressure correct - if not, blockage: check inlet test point, mag seating and valve, thermocouple lead orientation/condition/connection; pilot lights with match - check pilot burner head alignment, change pilot assembly if necessary; no spark - go to chart 2"
+  },
+  {
+   "code": "No spark",
+   "meaning": "Ignition functional check 2",
+   "check": "Clear debris; operate valve via manual control; gap between electrode and thermocouple 4mm - else check tab on pilot burner, repair tab or replace pilot burner; ignition lead connection; lead detached from valve - re-engage, else replace pilot assembly; check handset/valve batteries and handset lock/manual mode"
+  },
+  {
+   "code": "Pilot will not stay lit or fire goes out in use",
+   "meaning": "Flame failure functional check 3",
+   "check": "Clear debris and pilot aeration fluff; light via handset; gas pressure as data badge with pilot and with appliance on full; pilot flame length / thermocouple leads damaged - change pilot unit; thermocouple connections in back of valve - ensure sealed; if pilot still will not stay lit change valve; flue working - rectify flue"
+  }
+ ],
+ "faultsRef": "Troubleshooting: handset error codes, page 10 (PDF page 10); Fault Finding Charts, pages 33-34; Electronic Control Valve Fault Analysis (indicator light), page 35 (PDF page 35)",
+ "gaps": [
+  "No GC numbers are printed in this Gazco manual (Gazco identifies appliances by model number, e.g. on the data badge); GC column set to 'not stated in manual' and Gazco model numbers given in 'models'.",
+  "Gas rate at low fire is not given (only kW input at low).",
+  "Red-indicator rows (page 35): the manual gives action only for errors (cool, check batteries, reset, see page 10); other rows have check 'not stated in manual'.",
+  "Fault chart 2/3 wording read from a rendered (rotated) page image of the identical Stockton 5 CF chart; Huntingdon 30 CF page 34 text matches it.",
+  "Parts tables read from rendered page images (pages 47-48); the L/H and R/H burner are both printed GZ18011 for NG.",
+  "Review: Gazco manuals print no GC numbers; the Gazco model number (on the data badge) is stored in the GC column as \"Model NNN-NNN\" so it is searchable."
+ ]
+}
