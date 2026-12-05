@@ -1,0 +1,238 @@
+{
+ "id": "z11",
+ "new": {
+  "b": "gz",
+  "r": "Riva2 600 & 600HL Inset Convector Fire - Conventional Flue (thermostatic remote control)",
+  "t": "Gas fire",
+  "v": [
+   [
+    "Riva2 600 CF NG",
+    "Model 134-297"
+   ],
+   [
+    "Riva2 600HL CF NG",
+    "Model 134-316"
+   ]
+  ],
+  "d": [
+   [
+    "Installation, maintenance & user",
+    "https://www.stovax.com/download/Technical%20Documents/2.%20Fires/Built%20In%20&%20Wall%20Mounted%20Fires/Gas/Riva2%20600/Riva2%20600%20Conventional%20Flue/Riva2%20600_600HL%20Conventional%20Flue%20Installation%20Instructions.pdf"
+   ]
+  ],
+  "s": "https://www.stovax.com/download/Technical%20Documents/2.%20Fires/Built%20In%20&%20Wall%20Mounted%20Fires/Gas/Riva2%20600/Riva2%20600%20Conventional%20Flue/Riva2%20600_600HL%20Conventional%20Flue%20Installation%20Instructions.pdf"
+ },
+ "addGc": [],
+ "models": [
+  {
+   "variant": "Riva2 600 CF NG",
+   "gazcoModelNo": "134-297"
+  },
+  {
+   "variant": "Riva2 600HL CF NG",
+   "gazcoModelNo": "134-316"
+  }
+ ],
+ "manual": {
+  "url": "https://www.stovax.com/download/Technical%20Documents/2.%20Fires/Built%20In%20&%20Wall%20Mounted%20Fires/Gas/Riva2%20600/Riva2%20600%20Conventional%20Flue/Riva2%20600_600HL%20Conventional%20Flue%20Installation%20Instructions.pdf",
+  "title": "Riva2 600 & 600 HL Inset Convector Fire - Conventional Flue with Thermostatic Remote Control - Instructions for Use, Installation and Servicing (GB, IE)",
+  "edition": "PR2547.11.03.2026 (as printed on cover)",
+  "official": true
+ },
+ "limits": null,
+ "gas": {
+  "inlet": "20mb working pressure (Natural G20); minimum pressure requirement NG 17.5mbar (commissioning checklist); gauge on the test point on the inlet fitting, check at maximum against the data badge",
+  "rates": [
+   {
+    "size": "Riva2 600 CF",
+    "max": "0.657 m³/h, 6.9 kW gross",
+    "min": "4.6 kW gross (gas rate at low not stated in manual)"
+   },
+   {
+    "size": "Riva2 600HL CF",
+    "max": "0.733 m³/h, 7.7 kW gross (net input 6.9 kW)",
+    "min": "4.6 kW gross (gas rate at low not stated in manual)"
+   }
+  ],
+  "extra": [
+   [
+    "Injector (NG)",
+    "600: 390 (part IN0028), aeration 2 x 4.5mm; 600HL: 78A (part IN0100), aeration 2 x 6mm"
+   ],
+   [
+    "Gas category",
+    "I2H"
+   ],
+   [
+    "Spillage test",
+    "Run on maximum for 5 minutes with doors and windows closed; hold a lit smoke match just inside the draught diverter opening (under the canopy) and check all smoke is drawn in; if in doubt run a further 10 minutes and repeat; repeat with extractor fans on maximum; if spillage persists disconnect and seek expert advice"
+   ],
+   [
+    "Flue",
+    "Top exit Ø127mm; rear exit 178mm ø minimum; minimum flue specification T250/N2/0/D/1; maximum flue temp 220°C"
+   ],
+   [
+    "Ventilation note",
+    "600HL NG net input 6.9kW - does not normally require additional purpose-provided ventilation"
+   ],
+   [
+    "Gas inlet",
+    "Ø 8mm"
+   ],
+   [
+    "Spark test",
+    "Ignition lead tip held 4mm from pilot pipework should spark (fault chart 2)"
+   ]
+  ],
+  "ref": "Technical Specification, page 15 (PDF page 15); Gas soundness pressure check, page 28 (PDF page 28); Commissioning, page 35 (PDF page 35)",
+  "quote": "Riva2 600 I2H Natural (G20) 20mb 2 x 4.5mm 390 0.657 6.9 4.6 GB, IE; Riva2 600HL I2H Natural (G20) 20mb 2 x 6mm 78A 0.733 7.7* 4.6 GB, IE; Minimum Pressure Requirement: NG - 17.5mbar"
+ },
+ "service": {
+  "pdfPage": 36,
+  "ref": "Servicing/Fault Finding Charts - Servicing Requirements, page 36; replacing parts from page 39",
+  "replace": [
+   "Glass panels: must be replaced if any damage is seen on the front face (scratches, scores, cracks or other surface defects); do not use the fire until replaced",
+   "Complete pilot unit: compulsory change in years 2, 4 and 6 under the extended warranty",
+   "Cable ties cut during servicing must be replaced on reassembly"
+  ],
+  "checklist": [
+   "Check the glass panels for damage; isolate the fire if damaged",
+   "Gas soundness test the property before servicing",
+   "Check the operation of the appliance before testing",
+   "Turn off gas at the isolation device; remove the glass frame, logs and burners",
+   "Clean the burners with a soft-brush vacuum; clear all burner ports",
+   "Clean lint/fluff from the pilot and from under the burner",
+   "Check the spark gap on the pilot is correct",
+   "Refit the glass frame with the rope seal on the back intact and all retaining screws in place",
+   "Correct any faults found and re-commission (including spillage test)",
+   "Advise the customer of any remedial work"
+  ]
+ },
+ "parts": [
+  {
+   "name": "Pilot assembly (NG)",
+   "number": "PI0097",
+   "ref": "Spares lists, pages 46-47"
+  },
+  {
+   "name": "Injector (600, NG)",
+   "number": "IN0028",
+   "ref": "page 46"
+  },
+  {
+   "name": "Injector (600HL, NG)",
+   "number": "IN0100",
+   "ref": "page 47"
+  },
+  {
+   "name": "Inlet silicone seal",
+   "number": "FA0354",
+   "ref": "page 46"
+  },
+  {
+   "name": "Door & glass assembly (600)",
+   "number": "GZ15472",
+   "ref": "page 46"
+  },
+  {
+   "name": "Glass assembly (600)",
+   "number": "GZ15474",
+   "ref": "page 46"
+  },
+  {
+   "name": "Door & glass assembly (600HL)",
+   "number": "GZ14746",
+   "ref": "page 47"
+  },
+  {
+   "name": "Glass assembly (600HL)",
+   "number": "GZ14728",
+   "ref": "page 47"
+  },
+  {
+   "name": "Log set",
+   "number": "CE1922",
+   "ref": "pages 46-47"
+  },
+  {
+   "name": "Embaglow",
+   "number": "GZ8471",
+   "ref": "pages 46-47"
+  },
+  {
+   "name": "Mag unit",
+   "number": "GC0166",
+   "ref": "Control assembly, page 48"
+  },
+  {
+   "name": "Gas comb control (valve)",
+   "number": "GC0123K",
+   "ref": "page 48"
+  },
+  {
+   "name": "Receiver",
+   "number": "EL0589",
+   "ref": "page 48"
+  },
+  {
+   "name": "Thermostatic handset",
+   "number": "EL0571",
+   "ref": "page 48"
+  },
+  {
+   "name": "Pressure test restrictor elbow",
+   "number": "GC0095",
+   "ref": "page 48"
+  }
+ ],
+ "partsNote": "",
+ "faults": [
+  {
+   "code": "Frequent beeps for 3 seconds after operation request",
+   "meaning": "Batteries low in appliance",
+   "check": "Replace appliance batteries"
+  },
+  {
+   "code": "No ignition, 5 second continuous tone (may be several short beeps before)",
+   "meaning": "Loose/damaged wire",
+   "check": "Check interrupter block and wires"
+  },
+  {
+   "code": "No ignition, no tone, motor turns slightly when operated",
+   "meaning": "Receiver board damaged",
+   "check": "Replace receiver"
+  },
+  {
+   "code": "No pilot flame and control continues to spark",
+   "meaning": "Thermocouple circuit wired incorrectly",
+   "check": "Correct wiring"
+  },
+  {
+   "code": "Pilot lights, control continues to spark, valve shuts down after 10 - 30 seconds",
+   "meaning": "1. No spark at pilot burner 2. Loose/damaged wire",
+   "check": "1. Rectify spark at pilot burner 2. Check interrupter and wires"
+  },
+  {
+   "code": "Pilot will not light",
+   "meaning": "Ignition functional check 1",
+   "check": "Gas on (isolation tap, meter); purge air; gas pressure correct - if not, blockage: check inlet test point, mag seating, valve and pilot filter; pilot lights with match - check pilot head alignment, change ignition lead"
+  },
+  {
+   "code": "No spark",
+   "meaning": "Ignition functional check 2",
+   "check": "Clear debris; lead attached; spark with lead tip 4mm from pilot pipework; replace lead / piezo / electrode as chart"
+  },
+  {
+   "code": "Pilot will not stay lit / fire goes out in use",
+   "meaning": "Flame failure functional check 3",
+   "check": "Clear debris and pilot aeration fluff; hold knob 10 s; gas pressure as data badge; pilot flame length; thermocouple connection; run max 60 s then off: mag unit should take more than 7 s to shut - else replace thermocouple / change mag unit; flue working - rectify flue"
+  }
+ ],
+ "faultsRef": "Electronic Control Valve Fault Analysis, page 36; Fault Finding Charts, pages 37-38 (PDF pages 36-38)",
+ "gaps": [
+  "No GC numbers are printed in this Gazco manual (Gazco identifies appliances by model number, e.g. on the data badge); GC column set to 'not stated in manual' and Gazco model numbers given in 'models'.",
+  "Gas rate at low fire is not given (only kW input at low).",
+  "Parts list prints inlet plate as 'GZ3746'.",
+  "Review: Gazco manuals print no GC numbers; the Gazco model number (on the data badge) is stored in the GC column as \"Model NNN-NNN\" so it is searchable."
+ ]
+}

@@ -1,0 +1,225 @@
+{
+ "id": "z8",
+ "new": {
+  "b": "gz",
+  "r": "Riva2 500 Inset Convector Fire - Balanced Flue (thermostatic remote control)",
+  "t": "Gas fire",
+  "v": [
+   [
+    "Riva2 500 BF NG",
+    "Model 134-249"
+   ]
+  ],
+  "d": [
+   [
+    "Installation, maintenance & user",
+    "https://www.stovax.com/download/Technical%20Documents/2.%20Fires/Built%20In%20&%20Wall%20Mounted%20Fires/Gas/Riva2%20500/Serial%20Number%20Range%2060000/Riva2%20500%20Balanced%20Flue%20Installation%20Instructions.pdf"
+   ]
+  ],
+  "s": "https://www.stovax.com/download/Technical%20Documents/2.%20Fires/Built%20In%20&%20Wall%20Mounted%20Fires/Gas/Riva2%20500/Serial%20Number%20Range%2060000/Riva2%20500%20Balanced%20Flue%20Installation%20Instructions.pdf"
+ },
+ "addGc": [],
+ "models": [
+  {
+   "variant": "Riva2 500 BF NG",
+   "gazcoModelNo": "134-249"
+  }
+ ],
+ "manual": {
+  "url": "https://www.stovax.com/download/Technical%20Documents/2.%20Fires/Built%20In%20&%20Wall%20Mounted%20Fires/Gas/Riva2%20500/Serial%20Number%20Range%2060000/Riva2%20500%20Balanced%20Flue%20Installation%20Instructions.pdf",
+  "title": "Riva2 500 Inset Convector Fire - Balanced Flue with Thermostatic Remote Control - Installation & User Instructions",
+  "edition": "PR2013.6.11.2020 (as printed on cover)",
+  "official": true
+ },
+ "limits": null,
+ "gas": {
+  "inlet": "20mbar working pressure (Natural G20); minimum pressure requirement NG 17.5mbar (commissioning checklist); gauge on the test point on the inlet fitting (via the access panel at the gas connection, burner in position)",
+  "rates": [
+   {
+    "size": "Riva2 500 BF",
+    "max": "0.552 m³/h, 5.8 kW gross",
+    "min": "2.9 kW gross (gas rate at low not stated in manual)"
+   }
+  ],
+  "extra": [
+   [
+    "Injector (NG)",
+    "375 (part IN0045); aeration 2 x 7.5mm Ø"
+   ],
+   [
+    "Gas category",
+    "I2H"
+   ],
+   [
+    "Electrode gap",
+    "Gap between electrode and burner tab 4.0mm (fault chart 2)"
+   ],
+   [
+    "Flue",
+    "Balanced flue: outlet Ø100mm, inlet Ø152mm"
+   ],
+   [
+    "Flue restrictor",
+    "Vertical & horizontal: 500-999mm vertical (up to 500mm horizontal) N/A; 1000-1499mm (up to 1000mm) N/A; 1500-2499mm (up to 5000mm) 70mm; 2500-3000mm (up to 5000mm) 60mm. Top exit vertical only incl. offset: 3000-5999mm 52mm; 6000-10000mm 47mm"
+   ],
+   [
+    "Gas inlet",
+    "Ø 8mm"
+   ],
+   [
+    "Spillage test",
+    "not stated in manual (balanced flue)"
+   ]
+  ],
+  "ref": "Technical Specification and restrictor table, page 15 (PDF page 15); Commissioning, page 37 (PDF page 37)",
+  "quote": "Riva2 500 I2H Natural (G20) 20mbar 2 x 7.5mm Ø 375 0.552 5.8 2.9 GB, IE; Flue Outlet Size Ø 100mm; Flue Inlet Size Ø 152mm; Minimum Pressure Requirement: NG - 17.5mbar"
+ },
+ "service": {
+  "pdfPage": 38,
+  "ref": "Servicing / Fault Finding Charts - Servicing Requirements, page 38; Servicing (replacing parts) from page 41",
+  "replace": [
+   "Glass panels: must be replaced if any damage is seen on the front face (scratches, scores, cracks or other surface defects); do not use the fire until replaced",
+   "Complete pilot unit: compulsory change in years 2 and 4 under the extended warranty",
+   "Cable ties cut during servicing must be replaced on reassembly"
+  ],
+  "checklist": [
+   "Check the glass panels for damage; isolate the fire if damaged",
+   "Gas soundness test the property before servicing",
+   "Check the operation of the appliance before testing",
+   "Turn off gas at the isolation device; remove the glass frame, logs and burner",
+   "Clean the burners with a soft-brush vacuum; clear all burner ports",
+   "Clean lint/fluff from the pilot and from under the burner",
+   "Check the spark gap on the pilot is correct",
+   "Refit the glass securely with all retaining screws in place",
+   "Correct any faults found during the initial test",
+   "Re-commission the appliance (working pressure via the access panel)",
+   "Advise the customer of any remedial work"
+  ]
+ },
+ "parts": [
+  {
+   "name": "Pilot burner (NG)",
+   "number": "PI0069",
+   "ref": "Spares list - control assembly, page 49"
+  },
+  {
+   "name": "Thermocouple",
+   "number": "PI0074",
+   "ref": "page 49"
+  },
+  {
+   "name": "Electrode",
+   "number": "PI0075",
+   "ref": "page 49"
+  },
+  {
+   "name": "Injector (NG)",
+   "number": "IN0045",
+   "ref": "page 49"
+  },
+  {
+   "name": "Inner flue gasket",
+   "number": "CE0210",
+   "ref": "Spares list - main assembly, page 48"
+  },
+  {
+   "name": "Outer flue gasket",
+   "number": "CE0211",
+   "ref": "page 48"
+  },
+  {
+   "name": "Inlet plate silicone seal",
+   "number": "FA0354",
+   "ref": "page 48"
+  },
+  {
+   "name": "Glass & ropeseal assembly",
+   "number": "GZ11033",
+   "ref": "page 48"
+  },
+  {
+   "name": "Door assembly",
+   "number": "GZ10986",
+   "ref": "page 48"
+  },
+  {
+   "name": "Log set",
+   "number": "CE1058",
+   "ref": "page 48"
+  },
+  {
+   "name": "Embaglow",
+   "number": "GZ8471",
+   "ref": "page 48"
+  },
+  {
+   "name": "Mag unit",
+   "number": "GC0166",
+   "ref": "page 49"
+  },
+  {
+   "name": "Control unit",
+   "number": "GC0123K",
+   "ref": "page 49"
+  },
+  {
+   "name": "Receiver",
+   "number": "EL0589",
+   "ref": "page 49"
+  },
+  {
+   "name": "Thermostatic handset",
+   "number": "EL0571",
+   "ref": "page 49"
+  }
+ ],
+ "partsNote": "",
+ "faults": [
+  {
+   "code": "Frequent beeps for 3 seconds after operation request",
+   "meaning": "Batteries low in appliance",
+   "check": "Replace appliance batteries"
+  },
+  {
+   "code": "No ignition, 5 second continuous tone (may be several short beeps before)",
+   "meaning": "Loose/damaged wire",
+   "check": "Check interrupter block and wires"
+  },
+  {
+   "code": "No ignition, no tone, motor turns slightly when operated",
+   "meaning": "Receiver board damaged",
+   "check": "Replace receiver"
+  },
+  {
+   "code": "No pilot flame and control continues to spark",
+   "meaning": "Thermocouple circuit wired incorrectly",
+   "check": "Correct wiring"
+  },
+  {
+   "code": "Pilot lights, control continues to spark, valve shuts down after 10 - 30 seconds",
+   "meaning": "1. No spark at pilot burner 2. Loose/damaged wire",
+   "check": "1. Rectify spark at pilot burner 2. Check interrupter and wires"
+  },
+  {
+   "code": "Pilot will not light",
+   "meaning": "Ignition functional check 1",
+   "check": "Gas on (isolation tap, meter); purge air; gas pressure correct - if not, blockage: check inlet test point, mag seating and valve; pilot lights with match - check pilot head alignment, change ignition lead"
+  },
+  {
+   "code": "No spark",
+   "meaning": "Ignition functional check 2",
+   "check": "Clear debris; lead attached and connection good; gap between electrode and burner tab 4.0mm; test spark from lead held near pilot pipework; replace electrode or ignition lead as chart"
+  },
+  {
+   "code": "Pilot will not stay lit / fire goes out in use",
+   "meaning": "Flame failure functional check 3",
+   "check": "Clear debris and pilot aeration fluff; gas pressure as data badge; pilot flame length; thermocouple connection; mag unit should take more than 7 s to shut - else replace thermocouple / change mag unit; flue working - rectify flue"
+  }
+ ],
+ "faultsRef": "Electronic Control Valve Fault Analysis, page 38; Fault Finding Charts, pages 39-40 (PDF pages 38-40)",
+ "gaps": [
+  "No GC numbers are printed in this Gazco manual (Gazco identifies appliances by model number, e.g. on the data badge); GC column set to 'not stated in manual' and Gazco model numbers given in 'models'.",
+  "Gas rate at low fire is not given (only kW input at low).",
+  "Review: Gazco manuals print no GC numbers; the Gazco model number (on the data badge) is stored in the GC column as \"Model NNN-NNN\" so it is searchable."
+ ]
+}

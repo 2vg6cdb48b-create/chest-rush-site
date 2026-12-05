@@ -1,0 +1,253 @@
+{
+ "id": "z15",
+ "new": {
+  "b": "gz",
+  "r": "Studio 1, 2 & 3 Glass Fronted - Balanced Flue (Mk2, thermostatic remote control)",
+  "t": "Gas fire",
+  "v": [
+   [
+    "Studio 1 BF NG",
+    "Model 123-024"
+   ],
+   [
+    "Studio 2 BF NG",
+    "Model 123-030"
+   ],
+   [
+    "Studio 3 BF NG",
+    "Model 123-043"
+   ]
+  ],
+  "d": [
+   [
+    "Installation, maintenance & user",
+    "https://www.stovax.com/download/Technical%20Documents/2.%20Fires/Built%20In%20&%20Wall%20Mounted%20Fires/Gas/Studio%201,%202%20&%203/Studio%20Glass%20Fronted/Mk2%20models/Studio%20Mk2%20Balanced%20Flue%20Installation%20&%20User%20Instructions.pdf"
+   ]
+  ],
+  "s": "https://www.stovax.com/download/Technical%20Documents/2.%20Fires/Built%20In%20&%20Wall%20Mounted%20Fires/Gas/Studio%201,%202%20&%203/Studio%20Glass%20Fronted/Mk2%20models/Studio%20Mk2%20Balanced%20Flue%20Installation%20&%20User%20Instructions.pdf"
+ },
+ "addGc": [],
+ "models": [
+  {
+   "variant": "Studio 1 BF NG",
+   "gazcoModelNo": "123-024"
+  },
+  {
+   "variant": "Studio 2 BF NG",
+   "gazcoModelNo": "123-030"
+  },
+  {
+   "variant": "Studio 3 BF NG",
+   "gazcoModelNo": "123-043"
+  }
+ ],
+ "manual": {
+  "url": "https://www.stovax.com/download/Technical%20Documents/2.%20Fires/Built%20In%20&%20Wall%20Mounted%20Fires/Gas/Studio%201,%202%20&%203/Studio%20Glass%20Fronted/Mk2%20models/Studio%20Mk2%20Balanced%20Flue%20Installation%20&%20User%20Instructions.pdf",
+  "title": "Studio Balanced Flue with Thermostatic Remote Control (Studio 1 / 2 / 3)",
+  "edition": "PR2359 Issue 6 (December 2019)",
+  "official": true
+ },
+ "limits": null,
+ "gas": {
+  "inlet": "20mbar working pressure (Natural Gas G20); minimum pressure requirement NG 17.5mbar (commissioning checklist); manometer on the pressure test point (via access panel / control assembly), check at highest flame setting",
+  "rates": [
+   {
+    "size": "Studio 1 BF",
+    "max": "0.600 m³/h, 6.3 kW gross",
+    "min": "4.0 kW gross (gas rate at low not stated in manual)"
+   },
+   {
+    "size": "Studio 2 BF",
+    "max": "0.810 m³/h, 8.5 kW gross",
+    "min": "4.4 kW gross (gas rate at low not stated in manual)"
+   },
+   {
+    "size": "Studio 3 BF",
+    "max": "0.962 m³/h, 10.1 kW gross",
+    "min": "5.2 kW gross (gas rate at low not stated in manual)"
+   }
+  ],
+  "extra": [
+   [
+    "Injector (NG)",
+    "Studio 1: 400, aeration 8mm x 15mm (L); Studio 2: 600 (IN0005), aeration 12mm x 15mm (H); Studio 3: 184 x 2 (IN0061), aeration (6mm x 8mm (N)) x 2"
+   ],
+   [
+    "Gas category",
+    "I2H"
+   ],
+   [
+    "Electrode gap",
+    "Gap between electrode and thermocouple 4.0mm (fault chart 2)"
+   ],
+   [
+    "Flue",
+    "Balanced flue: outlet Ø100mm, inlet Ø150mm"
+   ],
+   [
+    "Flue restrictor",
+    "Studio 1 - vert/horiz: 200-999mm N/A; 1000-1499mm (horiz up to 1000mm) 70mm; 1500-1999mm (up to 5000mm) 70mm; 2000-3000mm (up to 5000mm) 60mm; top exit 2000-4999mm 52mm, 5000-10,000mm 47mm. Studio 2 - 700-1999mm N/A; 2000-3000mm (up to 5000mm) 75mm; top exit 2000-4999mm 60mm, 5000-10,000mm 52mm. Studio 3 - 1000-3000mm N/A; top exit 2000-4999mm 70mm, 5000-10,000mm 60mm"
+   ],
+   [
+    "Gas inlet",
+    "Ø 8mm"
+   ],
+   [
+    "Spillage test",
+    "not stated in manual (balanced flue)"
+   ]
+  ],
+  "ref": "Technical Specification and restrictor tables, page 9 (PDF page 9); Commissioning, page 43 (PDF page 43); Pressure and leak testing, Section 16, page 53 (PDF page 53)",
+  "quote": "Studio 1 I2H Natural Gas (G20) 20mbar 8mm x 15mm (L) 400 0.600 6.3 4.0; Studio 2 I2H Natural Gas (G20) 20mbar 12mm x 15mm (H) 600 0.810 8.5 4.4; Studio 3 I2H Natural Gas (G20) 20mbar (6mm x 8mm (N)) x 2 184 x 2 0.962 10.1 5.2; Minimum Pressure Requirement: NG - 17.5mbar"
+ },
+ "service": {
+  "pdfPage": 44,
+  "ref": "Servicing Instructions - Section 1 Servicing Requirements, page 44",
+  "replace": [
+   "Glass panel: must be replaced if any damage is seen on the front face (scratches, scores, cracks or other surface defects); do not use the fire until replaced",
+   "Complete pilot unit: compulsory change in years 2 and 4 under the extended warranty",
+   "Inner spigot seal: must be replaced if the flue has been removed from the appliance"
+  ],
+  "checklist": [
+   "Check the glass panel for damage; isolate the fire if damaged",
+   "Gas soundness test the property before servicing",
+   "Check the operation of the appliance before testing",
+   "Replace batteries before attempting to rectify any faults",
+   "Clean the burner with a soft-brush vacuum; clear all burner ports",
+   "Clean lint/fluff from the pilot and from under the burner",
+   "Check the spark gap on the pilot is correct",
+   "Correct any faults found during the initial test",
+   "Pressure and leak test (Section 16): check inlet working pressure at highest setting",
+   "Re-commission the appliance",
+   "Advise the customer of any remedial work"
+  ]
+ },
+ "parts": [
+  {
+   "name": "Pilot (NG)",
+   "number": "PI0069",
+   "ref": "Spares lists, pages 54-56"
+  },
+  {
+   "name": "Thermocouple",
+   "number": "PI0077",
+   "ref": "pages 54-56"
+  },
+  {
+   "name": "Electrode",
+   "number": "PI0075",
+   "ref": "pages 54-56"
+  },
+  {
+   "name": "Inner flue spigot gasket",
+   "number": "CE0210",
+   "ref": "pages 54-56"
+  },
+  {
+   "name": "Outer flue spigot gasket (Studio 2 & 3)",
+   "number": "CE0211",
+   "ref": "pages 55-56 (Studio 1 list prints MEC0211)"
+  },
+  {
+   "name": "Elbow injector, Studio 2 (NG, size 600)",
+   "number": "IN0005",
+   "ref": "page 55"
+  },
+  {
+   "name": "Elbow injector, Studio 3 (NG, size 184, x2)",
+   "number": "IN0061",
+   "ref": "page 56"
+  },
+  {
+   "name": "Glass & ropeseal assembly (Studio 1)",
+   "number": "GZ8743",
+   "ref": "page 54"
+  },
+  {
+   "name": "Glass & ropeseal assembly (Studio 2)",
+   "number": "GZ7353",
+   "ref": "page 55"
+  },
+  {
+   "name": "Glass & ropeseal assembly (Studio 3)",
+   "number": "GZ8006",
+   "ref": "page 56"
+  },
+  {
+   "name": "Embaglow",
+   "number": "GZ8471",
+   "ref": "page 54"
+  },
+  {
+   "name": "Mag unit",
+   "number": "GC0166",
+   "ref": "Control assembly, page 57"
+  },
+  {
+   "name": "Gas valve",
+   "number": "GC0123K",
+   "ref": "page 57"
+  },
+  {
+   "name": "Receiver",
+   "number": "EL0589",
+   "ref": "page 57"
+  },
+  {
+   "name": "Handset",
+   "number": "EL0571",
+   "ref": "page 57"
+  }
+ ],
+ "partsNote": "",
+ "faults": [
+  {
+   "code": "Frequent beeps for 3 seconds after operation request",
+   "meaning": "Batteries low in appliance",
+   "check": "Replace appliance batteries"
+  },
+  {
+   "code": "No ignition, 5 second continuous tone (may be several short beeps before)",
+   "meaning": "Loose/damaged wire",
+   "check": "Check interrupter block and wires"
+  },
+  {
+   "code": "No ignition, no tone, motor turns slightly when operated",
+   "meaning": "Receiver board damaged",
+   "check": "Replace receiver"
+  },
+  {
+   "code": "No pilot flame and control continues to spark",
+   "meaning": "Thermocouple circuit wired incorrectly",
+   "check": "Correct wiring"
+  },
+  {
+   "code": "Pilot lights, control continues to spark, valve shuts down after 10 - 30 seconds",
+   "meaning": "1. No spark at pilot burner 2. Loose/damaged wire",
+   "check": "1. Rectify spark at pilot burner 2. Check interrupter and wires"
+  },
+  {
+   "code": "Pilot will not light",
+   "meaning": "Ignition functional check 1",
+   "check": "Replace batteries first; gas on (isolation tap, meter); purge air; gas pressure correct - if not, blockage: check inlet test point, mag seating and valve, thermocouple leads; check pilot head alignment, change ignition lead"
+  },
+  {
+   "code": "No spark",
+   "meaning": "Ignition functional check 2",
+   "check": "Clear debris; lead attached; electrode-thermocouple gap 4.0mm; replace electrode/lead as chart"
+  },
+  {
+   "code": "Pilot will not stay lit / fire goes out in use",
+   "meaning": "Flame failure functional check 3",
+   "check": "Clear debris; gas pressure as data badge; thermocouple connection; mag unit should take more than 7 s to shut - else replace thermocouple / change mag unit; flue working - rectify flue"
+  }
+ ],
+ "faultsRef": "Electronic Control Valve Fault Analysis, page 44; Fault Finding Charts, pages 44-45 (PDF pages 44-45)",
+ "gaps": [
+  "No GC numbers are printed in this Gazco manual (Gazco identifies appliances by model number, e.g. on the data badge); GC column set to 'not stated in manual' and Gazco model numbers given in 'models'.",
+  "Gas rate at low fire is not given (only kW input at low).",
+  "Studio 1 NG elbow injector part number is printed as 'IN007' (appears truncated) - not listed.",
+  "Studio 1 outer flue spigot gasket printed as MEC0211; Studio 2/3 lists print CE0211.",
+  "Review: Gazco manuals print no GC numbers; the Gazco model number (on the data badge) is stored in the GC column as \"Model NNN-NNN\" so it is searchable."
+ ]
+}

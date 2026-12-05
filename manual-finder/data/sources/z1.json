@@ -1,0 +1,252 @@
+{
+ "id": "z1",
+ "new": {
+  "b": "gz",
+  "r": "Logic HE Conventional Flue (coal & white stone; manual, remote & slide control)",
+  "t": "Gas fire",
+  "v": [
+   [
+    "Coal, manual control NG",
+    "Model 101-151"
+   ],
+   [
+    "Coal, remote control NG",
+    "Model 101-088"
+   ],
+   [
+    "Coal, slide control NG",
+    "Model 101-037"
+   ],
+   [
+    "White stone, manual control NG",
+    "Model 101-324"
+   ],
+   [
+    "White stone, remote control NG",
+    "Model 101-131"
+   ],
+   [
+    "White stone, slide control NG",
+    "Model 101-110"
+   ]
+  ],
+  "d": [
+   [
+    "Installation, maintenance & user",
+    "https://www.stovax.com/download/Technical%20Documents/2.%20Fires/Hearth%20Mounted/Gas/Logic/Logic%20HE%20Conventional%20Flue%20Combined%20Controls%20Installation%20&%20User%20Instructions.pdf"
+   ]
+  ],
+  "s": "https://www.stovax.com/download/Technical%20Documents/2.%20Fires/Hearth%20Mounted/Gas/Logic/Logic%20HE%20Conventional%20Flue%20Combined%20Controls%20Installation%20&%20User%20Instructions.pdf"
+ },
+ "addGc": [],
+ "models": [
+  {
+   "variant": "Coal, manual control NG",
+   "gazcoModelNo": "101-151"
+  },
+  {
+   "variant": "Coal, remote control NG",
+   "gazcoModelNo": "101-088"
+  },
+  {
+   "variant": "Coal, slide control NG",
+   "gazcoModelNo": "101-037"
+  },
+  {
+   "variant": "White stone, manual control NG",
+   "gazcoModelNo": "101-324"
+  },
+  {
+   "variant": "White stone, remote control NG",
+   "gazcoModelNo": "101-131"
+  },
+  {
+   "variant": "White stone, slide control NG",
+   "gazcoModelNo": "101-110"
+  }
+ ],
+ "manual": {
+  "url": "https://www.stovax.com/download/Technical%20Documents/2.%20Fires/Hearth%20Mounted/Gas/Logic/Logic%20HE%20Conventional%20Flue%20Combined%20Controls%20Installation%20&%20User%20Instructions.pdf",
+  "title": "Logic HE Range Conventional Flue - Instructions for Use, Installation and Servicing (GB, IE)",
+  "edition": "PR1868 Issue 11 (May 2019)",
+  "official": true
+ },
+ "limits": null,
+ "gas": {
+  "inlet": "20 mbar working pressure (Natural G20); minimum pressure requirement NG 17.5 mbar (appliance working pressure on high, measured at the inlet connection test point)",
+  "rates": [
+   {
+    "size": "Coal effect (manual/remote/slide)",
+    "max": "0.486 m³/h, 5.1 kW gross",
+    "min": "0.238 m³/h, 2.5 kW gross"
+   },
+   {
+    "size": "White stone effect (manual/remote/slide)",
+    "max": "0.390 m³/h, 4.1 kW gross",
+    "min": "0.238 m³/h, 2.5 kW gross"
+   }
+  ],
+  "extra": [
+   [
+    "Injector (coal, NG)",
+    "063; aeration 5 x 16"
+   ],
+   [
+    "Injector (white stone, NG)",
+    "240; aeration 6mm x 6mm"
+   ],
+   [
+    "Gas category",
+    "I2H"
+   ],
+   [
+    "Spillage test",
+    "Close windows and doors, run on maximum for 5 minutes, pass a lit smoke match along the top front of the draught diverter (just inside); if it spills run a further 10 minutes and re-check; repeat with any extractor fans on maximum; if spillage persists disconnect the appliance and seek expert advice"
+   ],
+   [
+    "Minimum flue",
+    "5\" diameter; pre-cast 90mm x 183mm (16,500mm²); flue spec T250/N2/0/D/1"
+   ],
+   [
+    "Gas inlet",
+    "8mm"
+   ],
+   [
+    "Pressure check",
+    "Remove sealing screw from inlet connection, fit U-gauge, run on maximum and check running pressure against the data badge"
+   ]
+  ],
+  "ref": "Technical Specification - Stone Effect p12 and Coal Effect p13 (PDF pages 12-13); Commissioning Checklist p3 (PDF page 3); Gas connection 4.16-4.18 p24 (PDF page 24); Commissioning p28 (PDF page 28)",
+  "quote": "Logic HE Remote I2H Natural G20 20mb 5 x 16 063 0.486 0.238 5.1 2.5 GB, IE [coal]; Logic HE Remote I2H Natural G20 20mb 6mm x 6mm 240 0.390 0.238 4.1 2.5 GB, IE [stone]; Minimum Pressure Requirement: NG - 17.5mbar; Min Flue Size - 5\" diameter"
+ },
+ "service": {
+  "pdfPage": 29,
+  "ref": "Servicing Instructions - Servicing Requirements, page 29; annual service/burner removal Section 1, page 32",
+  "replace": [
+   "Glass panel: must be replaced if any damage is seen on the front face (scratches, scores, cracks or other surface defects); do not use the fire until replaced",
+   "Complete pilot (ODS) unit: compulsory change in years 2 and 4 under the extended warranty; also replace the complete unit if pilot injector, ignition electrode or thermocouple is faulty (non-serviceable unit)",
+   "Manual control: ignition lead and piezo are one unit and must be replaced together"
+  ],
+  "checklist": [
+   "Check the glass panel for damage; isolate the fire if damaged",
+   "Gas soundness test the property before servicing",
+   "Check the operation of the appliance before testing",
+   "Inspect the space behind the firebox for debris fallen down the chimney",
+   "Remove the glass frame (4 screws) and remove the burner unit",
+   "Clean the burner with a soft-brush vacuum; clear all burner ports",
+   "Clean lint/fluff from the pilot, especially the pilot aeration hole, and from under the burner",
+   "Check the pilot spark gap is correct (Diagram 24)",
+   "Refit the glass frame with the fibre glass seal intact and every retaining screw in place",
+   "Correct any faults found during the initial test",
+   "Re-commission the appliance (including spillage test)",
+   "Advise the customer of any remedial work"
+  ]
+ },
+ "parts": [
+  {
+   "name": "Pilot (ODS) unit",
+   "number": "PI0036",
+   "ref": "Spares lists 11a/11c, pages 42-48 (NG column)"
+  },
+  {
+   "name": "Burner skin gasket (coal)",
+   "number": "CE0273",
+   "ref": "Spares list 11a, page 42"
+  },
+  {
+   "name": "Silicon seal",
+   "number": "FA0354",
+   "ref": "Spares lists, pages 41, 43, 45"
+  },
+  {
+   "name": "Gasket plate",
+   "number": "ME3746",
+   "ref": "Spares lists, pages 41, 43"
+  },
+  {
+   "name": "Door/glass assembly",
+   "number": "GZ8372",
+   "ref": "Spares lists, pages 41, 43"
+  },
+  {
+   "name": "Injector (coal, NG)",
+   "number": "IN0064",
+   "ref": "Spares list, page 42"
+  },
+  {
+   "name": "Injector (white stone, NG)",
+   "number": "IN0044",
+   "ref": "Spares list, page 44"
+  },
+  {
+   "name": "Valve (manual control, NG)",
+   "number": "GC0156",
+   "ref": "Spares list, page 42"
+  },
+  {
+   "name": "Mag unit (remote control)",
+   "number": "GC0166",
+   "ref": "Spares list 11b, page 49"
+  },
+  {
+   "name": "Ignition lead (remote control)",
+   "number": "GC0090",
+   "ref": "Spares list 11b, page 49"
+  },
+  {
+   "name": "Ignitor (slide control)",
+   "number": "EL0573",
+   "ref": "Spares list 11c, page 51"
+  },
+  {
+   "name": "Moulded coal set",
+   "number": "CE1031",
+   "ref": "Spares list 11a, page 41"
+  },
+  {
+   "name": "Front coals - black",
+   "number": "CE0490",
+   "ref": "Spares list 11a, page 41"
+  },
+  {
+   "name": "White ceramic stones 1.15L",
+   "number": "CE1085",
+   "ref": "Spares list, page 43"
+  },
+  {
+   "name": "Rear lining (coal)",
+   "number": "CE0497",
+   "ref": "Spares list 11a, page 41"
+  }
+ ],
+ "partsNote": "",
+ "faults": [
+  {
+   "code": "Pilot will not light",
+   "meaning": "Ignition functional check 1",
+   "check": "Gas on (isolation tap, meter); purge air; control used correctly; gas pressure correct - if not, blockage: check inlet test point, mag seating, valve, pilot filter; if no spark go to check 2"
+  },
+  {
+   "code": "No spark (manual & remote)",
+   "meaning": "Ignition functional check 2A",
+   "check": "Clear debris/soot round pilot; ignition lead attached; electrode-thermocouple gap per Diagram 24; test spark with lead held 3.5mm from pipework; replace ignition lead, piezo or ODS unit as chart"
+  },
+  {
+   "code": "No spark (slide control)",
+   "meaning": "Ignition functional check 2B",
+   "check": "Replace ignitor batteries; check lead and gap; check microswitch, leads and control mechanism; replace ignitor unit"
+  },
+  {
+   "code": "Pilot will not stay lit / appliance goes out",
+   "meaning": "Flame failure functional check 3 (ODS may have operated)",
+   "check": "Do not use until cause found; clear debris and fluff in pilot aeration hole; hold knob in 10 s; gas pressure as data badge with pilot and on full; thermocouple connection at valve; pilot flame length (Diagram 24); run 3 min then turn off: mag unit should take more than 7 s to shut with a click - if not, check thermocouple connection, replace ODS unit, then change mag unit; if pilot flame wrong length change ODS unit"
+  }
+ ],
+ "faultsRef": "Servicing/Fault Finding Charts, pages 29-31 (PDF pages 29-31)",
+ "gaps": [
+  "No GC numbers are printed in this Gazco manual (Gazco identifies appliances by model number, e.g. on the data badge); GC column set to 'not stated in manual' and Gazco model numbers given in 'models'.",
+  "Fault finding is given as flow charts, summarised here by symptom.",
+  "Parts list shows NG and LPG columns; NG codes used. Spare parts lists, pages 41-53.",
+  "Review: Gazco manuals print no GC numbers; the Gazco model number (on the data badge) is stored in the GC column as \"Model NNN-NNN\" so it is searchable."
+ ]
+}

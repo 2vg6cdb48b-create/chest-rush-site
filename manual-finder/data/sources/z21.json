@@ -1,0 +1,224 @@
+{
+ "id": "z21",
+ "new": {
+  "b": "gz",
+  "r": "Stockton2 Small / Medium - Balanced Flue log effect stove",
+  "t": "Gas fire",
+  "v": [
+   [
+    "Stockton2 Small BF NG",
+    "Model 504-078"
+   ],
+   [
+    "Stockton2 Medium BF NG",
+    "Model 504-085"
+   ]
+  ],
+  "d": [
+   [
+    "Installation, maintenance & user",
+    "https://www.stovax.com/download/Technical%20Documents/1.%20Stoves/Traditional/Gas/Stockton2/Stockton2%20Balanced%20Flue%20User%20&%20Installation%20Instructions.pdf"
+   ]
+  ],
+  "s": "https://www.stovax.com/download/Technical%20Documents/1.%20Stoves/Traditional/Gas/Stockton2/Stockton2%20Balanced%20Flue%20User%20&%20Installation%20Instructions.pdf"
+ },
+ "addGc": [],
+ "models": [
+  {
+   "variant": "Stockton2 Small BF NG",
+   "gazcoModelNo": "504-078"
+  },
+  {
+   "variant": "Stockton2 Medium BF NG",
+   "gazcoModelNo": "504-085"
+  }
+ ],
+ "manual": {
+  "url": "https://www.stovax.com/download/Technical%20Documents/1.%20Stoves/Traditional/Gas/Stockton2/Stockton2%20Balanced%20Flue%20User%20&%20Installation%20Instructions.pdf",
+  "title": "Stockton2 Balanced Flue Log Effect Stove Range With Upgradeable Control Valve - Instructions for Use, Installation & Servicing",
+  "edition": "PR2485 Issue 4 (May 2019)",
+  "official": true
+ },
+ "limits": null,
+ "gas": {
+  "inlet": "20mbar working pressure (Natural G20); minimum pressure requirement NG 17.5mbar (commissioning checklist); gauge on the inlet test point, check at maximum against the data badge",
+  "rates": [
+   {
+    "size": "Stockton2 Small",
+    "max": "0.305 m³/h, 3.2 kW gross",
+    "min": "2.0 kW gross (gas rate at low not stated in manual)"
+   },
+   {
+    "size": "Stockton2 Medium",
+    "max": "0.628 m³/h, 6.6 kW gross",
+    "min": "3.9 kW gross (gas rate at low not stated in manual)"
+   }
+  ],
+  "extra": [
+   [
+    "Injector (NG)",
+    "Small: 185 (part IN0040), aeration 6mm x 6mm; Medium: 390 (part IN0028), aeration 2 x 9mm"
+   ],
+   [
+    "Gas category",
+    "I2H"
+   ],
+   [
+    "Spillage test",
+    "Not applicable - balanced flue (commissioning checklist: 'Spillage Test N/A')"
+   ],
+   [
+    "Flue",
+    "Balanced flue: outlet ø 150mm, inlet ø 100mm; rear exit wall thickness min 200mm / max 550mm; a restrictor must be fitted with vertical flues"
+   ],
+   [
+    "Flue restrictor (Medium only, NG)",
+    "Vertical 500-999mm (horizontal up to 1000mm): Ø 80mm; 1000-1499mm (up to 1000mm): Ø 70mm; 1500-3000mm (up to 2000mm): Ø 60mm; 1500-3000mm (2000-5000mm): Ø 70mm; top exit vertical only 2000-2999mm: Ø 52mm (sliding), 3000-5999mm: Ø 47mm (sliding), 6000-10000mm: Ø 40mm (sliding)"
+   ],
+   [
+    "Gas inlet",
+    "8mm ø"
+   ],
+   [
+    "Spark test",
+    "Ignition lead tip held 4mm from pilot pipework should spark (fault chart 2)"
+   ]
+  ],
+  "ref": "Technical Specification, page 11 (PDF page 11); Restrictor Tables, page 12 (PDF page 12); Commissioning checklist, page 3 (PDF page 3)",
+  "quote": "Stockton2 Small I2H Natural (G20) 20mbar 6mm x 6mm 185 0.305 3.2 2.0; Stockton2 Medium I2H Natural (G20) 20mbar 2 x 9mm 390 0.628 6.6 3.9; Flue Outlet Size ø 150mm, Flue Inlet Size ø 100mm"
+ },
+ "service": {
+  "pdfPage": 27,
+  "ref": "Servicing Instructions - Servicing Requirements, section 1, page 27; Replacing Parts from page 29",
+  "replace": [
+   "Glass panel: must be replaced if any damage is seen on the front face; do not use the appliance until replaced",
+   "Door/glass: refit ensuring that the rope seal is intact",
+   "Pilot gasket: if damaged, replace with a new item; always replace the gasket first when reassembling the pilot components",
+   "Sealant surrounding the electrode and thermocouple leads: replace if disturbed",
+   "Complete pilot unit: compulsory change in years 2 and 4 under the extended warranty"
+  ],
+  "checklist": [
+   "Check the glass panel for damage; isolate the appliance if damaged",
+   "Gas soundness test the property before servicing",
+   "Check the operation of the appliance before testing",
+   "Clean the burner with a soft-brush vacuum; clear all burner ports",
+   "Clean lint/fluff from the pilot, especially the pilot aeration holes",
+   "Clean lint/fluff from under the burner",
+   "Check the spark gap on the pilot is correct (Diagram 1)",
+   "Check the screws securing the burner skins and tighten if loose",
+   "Secure the door with all retaining nuts in place; rope seal intact",
+   "Correct any faults found and re-commission",
+   "Advise the customer of any remedial work"
+  ]
+ },
+ "parts": [
+  {
+   "name": "Outer spigot gasket",
+   "number": "CE0211",
+   "ref": "Spare Parts List - Stockton2 Small, page 36 (item 2); Medium, page 37 (items 2, 26)"
+  },
+  {
+   "name": "Inner spigot gasket",
+   "number": "CE0210",
+   "ref": "page 36 (item 4); page 37 (items 4, 24)"
+  },
+  {
+   "name": "Thermocouple (Small)",
+   "number": "PI0010",
+   "ref": "page 36 (item 9)"
+  },
+  {
+   "name": "Pilot burner body (Small)",
+   "number": "PI0051",
+   "ref": "page 36 (item 13)"
+  },
+  {
+   "name": "Pilot injector (Small, NG)",
+   "number": "PI0026",
+   "ref": "page 36 (item 12)"
+  },
+  {
+   "name": "Pilot gasket (Small)",
+   "number": "PI0052",
+   "ref": "page 36 (item 5)"
+  },
+  {
+   "name": "Electrode (Small)",
+   "number": "PI0053",
+   "ref": "page 36 (item 8)"
+  },
+  {
+   "name": "Main injector (Small, NG)",
+   "number": "IN0040",
+   "ref": "page 36 (item 11)"
+  },
+  {
+   "name": "Glass frame assembly (Small)",
+   "number": "GZ14964",
+   "ref": "page 36 (item 20)"
+  },
+  {
+   "name": "Pilot (Medium, NG)",
+   "number": "PI0069",
+   "ref": "Spare Parts List - Stockton2 Medium, page 37 (item 6)"
+  },
+  {
+   "name": "Thermocouple (Medium)",
+   "number": "PI0074",
+   "ref": "page 37 (item 5)"
+  },
+  {
+   "name": "Electrode (Medium)",
+   "number": "PI0075",
+   "ref": "page 37 (item 7)"
+  },
+  {
+   "name": "Main injector (Medium, NG)",
+   "number": "IN0028",
+   "ref": "page 37 (item 8)"
+  },
+  {
+   "name": "Glass & frame assembly (Medium)",
+   "number": "GZ14965",
+   "ref": "page 37 (item 15)"
+  },
+  {
+   "name": "Mag unit",
+   "number": "GC0166",
+   "ref": "Spare Parts List - Control Assembly, page 38 (item 8)"
+  },
+  {
+   "name": "Control valve",
+   "number": "GC0088K",
+   "ref": "page 38 (item 10)"
+  }
+ ],
+ "partsNote": "",
+ "faults": [
+  {
+   "code": "Pilot will not light",
+   "meaning": "Ignition functional check 1",
+   "check": "Control operated correctly; gas on (isolation tap, meter); purge air; gas pressure correct - if not, blockage: check inlet test point, mag seating, valve and pilot filter; pilot lights with match - check pilot burner head alignment, change ignition lead; no spark - go to chart 2"
+  },
+  {
+   "code": "No spark",
+   "meaning": "Ignition functional check 2",
+   "check": "Clear debris; valve clicks (else check control knob spindle/cam, piezo location); pilot burner horizontal; ignition lead attached; spark with lead tip 4mm from pilot pipework - else replace electrode lead / combined lead and piezo; spark from piezo to valve body - else replace piezo and gas valve; else replace electrode"
+  },
+  {
+   "code": "Pilot will not stay lit or fire goes out in use",
+   "meaning": "Flame failure functional check 3",
+   "check": "Clear debris and pilot aeration fluff; hold knob in 10 s; gas pressure as data badge; pilot flame length - replace pilot unit; thermocouple connection in back of valve; run no more than 60 s then off: mag unit should take more than 7 s to shut - else replace thermocouple / change mag unit; flue working - rectify flue"
+  }
+ ],
+ "faultsRef": "Servicing/Fault Finding Charts, pages 27-28 (PDF pages 27-28)",
+ "gaps": [
+  "No GC numbers are printed in this Gazco manual (Gazco identifies appliances by model number, e.g. on the data badge); GC column set to 'not stated in manual' and Gazco model numbers given in 'models'.",
+  "Gas rate at low fire is not given (only kW input at low).",
+  "No electronic/remote fault analysis table in this manual; only the three flow-chart fault finding charts.",
+  "No restrictor table is printed for the Small model (tables are headed 'MEDIUM ONLY').",
+  "Pilot spark gap is shown only as a diagram (page 27, Diagram 1); not transcribed.",
+  "Parts tables read from rendered page images (pages 36-38).",
+  "Review: Gazco manuals print no GC numbers; the Gazco model number (on the data badge) is stored in the GC column as \"Model NNN-NNN\" so it is searchable."
+ ]
+}

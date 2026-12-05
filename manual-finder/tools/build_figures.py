@@ -46,8 +46,11 @@ def build_one(d, errors):
             rows.append([r['check'], txt(r.get('max')), txt(r.get('min')), k])
         out['L'] = {'rows': rows, 'notes': L.get('notes') or [], 'ref': L.get('ref', '')}
     G = d.get('gas')
-    if G and (G.get('inlet') or G.get('rates')):
+    if G and (G.get('inlet') or G.get('rates') or G.get('extra')):
         out['G'] = {'inlet': txt(G.get('inlet')), 'rates': [[r.get('size', ''), txt(r.get('max')), txt(r.get('min'))] for r in G.get('rates') or []], 'ref': G.get('ref', '')}
+        extra = [[str(x[0]), txt(x[1])] for x in G.get('extra') or [] if len(x) >= 2]
+        if extra:
+            out['G']['extra'] = extra
     S = d.get('service')
     if S:
         p = S.get('pdfPage')

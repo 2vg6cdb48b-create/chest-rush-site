@@ -1,0 +1,256 @@
+{
+ "id": "z6",
+ "new": {
+  "b": "gz",
+  "r": "Logic HE Convector Balanced Flue - coal effect (Mk3; manual, slide & remote control)",
+  "t": "Gas fire",
+  "v": [
+   [
+    "Coal, manual control NG",
+    "Model 101-097"
+   ],
+   [
+    "Coal, slide control NG",
+    "Model 101-141"
+   ],
+   [
+    "Coal, remote control NG",
+    "Model 101-160"
+   ]
+  ],
+  "d": [
+   [
+    "Installation, maintenance & user",
+    "https://www.stovax.com/download/Technical%20Documents/2.%20Fires/Hearth%20Mounted/Gas/Logic%20HE%20Convector%20MK3/Logic%20HE%20Convector%20Balanced%20Flue%20Instructions.pdf"
+   ]
+  ],
+  "s": "https://www.stovax.com/download/Technical%20Documents/2.%20Fires/Hearth%20Mounted/Gas/Logic%20HE%20Convector%20MK3/Logic%20HE%20Convector%20Balanced%20Flue%20Instructions.pdf"
+ },
+ "addGc": [],
+ "models": [
+  {
+   "variant": "Coal, manual control NG",
+   "gazcoModelNo": "101-097"
+  },
+  {
+   "variant": "Coal, slide control NG",
+   "gazcoModelNo": "101-141"
+  },
+  {
+   "variant": "Coal, remote control NG",
+   "gazcoModelNo": "101-160"
+  }
+ ],
+ "manual": {
+  "url": "https://www.stovax.com/download/Technical%20Documents/2.%20Fires/Hearth%20Mounted/Gas/Logic%20HE%20Convector%20MK3/Logic%20HE%20Convector%20Balanced%20Flue%20Instructions.pdf",
+  "title": "Logic HE Balanced Flue Coal Effect Convector Range - Instructions for Use, Installation and Servicing (GB, IE)",
+  "edition": "PR3187.4.03.2026 (as printed on cover)",
+  "official": true
+ },
+ "limits": null,
+ "gas": {
+  "inlet": "20mbar working pressure (Natural Gas G20); minimum pressure requirement NG 17.5mbar (commissioning checklist)",
+  "rates": [
+   {
+    "size": "Coal effect convector BF (manual/slide/remote)",
+    "max": "0.380 m³/h, 3.9 kW gross",
+    "min": "0.210 m³/h, 2.2 kW gross"
+   }
+  ],
+  "extra": [
+   [
+    "Injector (NG)",
+    "260 (elbow injector IN0001); aeration 9mm"
+   ],
+   [
+    "Gas category",
+    "I2H"
+   ],
+   [
+    "Electrode gap",
+    "Gap between electrode and thermocouple 4mm / 4.0mm (fault charts)"
+   ],
+   [
+    "Flue",
+    "Balanced flue: outlet Ø100mm, inlet Ø152mm"
+   ],
+   [
+    "Gas inlet",
+    "Ø 8mm"
+   ],
+   [
+    "Spillage test",
+    "As printed in the commissioning section: close windows and doors, run on maximum for 5 minutes, test for spillage with a smoke match along the top front of the draught diverter; if it spills run a further 10 minutes and re-check; repeat with extractor fans on maximum; if spillage persists disconnect and seek expert advice"
+   ]
+  ],
+  "ref": "Technical Specification, page 20 (PDF page 20); Commissioning, page 39 (PDF page 39)",
+  "quote": "LOGIC HE MANUAL/SLIDE/REMOTE I2H Natural Gas G20 20mbar 9mm 260 0.380 0.210 3.9 2.2 GB, IE; FLUE OUTLET SIZE Ø 100mm; Minimum Pressure Requirement: NG - 17.5mbar"
+ },
+ "service": {
+  "pdfPage": 40,
+  "ref": "Servicing Requirements / Fault Finding Charts, page 40",
+  "replace": [
+   "Glass panel: must be replaced if any damage is seen (scratches, scores, cracks or other surface defects); do not use the fire until replaced",
+   "Complete pilot unit: compulsory change in years 2, 4 and 6 under the extended warranty"
+  ],
+  "checklist": [
+   "Check the glass panel for damage; isolate the fire if damaged",
+   "Gas soundness test the property before servicing",
+   "Check the operation of the appliance before testing",
+   "Clean the burner with a soft-brush vacuum; clear all burner ports",
+   "Clean lint/fluff from the pilot and from under the burner",
+   "Check the pilot spark gap is correct",
+   "Refit the glass frame securely with all retaining screws in place",
+   "Correct any faults found during the initial test",
+   "Re-commission the appliance",
+   "Advise the customer of any remedial work"
+  ]
+ },
+ "parts": [
+  {
+   "name": "Thermocouple (manual/slide)",
+   "number": "PI0077",
+   "ref": "Spares list - common parts, page 57"
+  },
+  {
+   "name": "Thermocouple (remote)",
+   "number": "PI0096",
+   "ref": "page 57"
+  },
+  {
+   "name": "Pilot (NG)",
+   "number": "PI0069",
+   "ref": "page 57"
+  },
+  {
+   "name": "Electrode",
+   "number": "PI0075",
+   "ref": "page 57"
+  },
+  {
+   "name": "Glass frame assembly",
+   "number": "GZ17024",
+   "ref": "page 57"
+  },
+  {
+   "name": "Door seal",
+   "number": "FA0600",
+   "ref": "page 57"
+  },
+  {
+   "name": "Burner gasket (NG)",
+   "number": "CE2165",
+   "ref": "page 57"
+  },
+  {
+   "name": "Elbow injector (NG)",
+   "number": "IN0001",
+   "ref": "page 57"
+  },
+  {
+   "name": "Aeration plate (NG)",
+   "number": "GZ11217",
+   "ref": "page 57"
+  },
+  {
+   "name": "Compression elbow",
+   "number": "GC0095",
+   "ref": "page 57"
+  },
+  {
+   "name": "Coal set",
+   "number": "CE2203",
+   "ref": "page 57"
+  },
+  {
+   "name": "Rear flame baffle",
+   "number": "CE2202",
+   "ref": "page 57"
+  },
+  {
+   "name": "Front flame baffle",
+   "number": "CE2201",
+   "ref": "page 57"
+  },
+  {
+   "name": "Slide control valve / ignition unit",
+   "number": "GC0168 / EL0573",
+   "ref": "page 58"
+  },
+  {
+   "name": "Remote gas control valve / handset",
+   "number": "GC0182K / EL0807",
+   "ref": "page 58"
+  }
+ ],
+ "partsNote": "",
+ "faults": [
+  {
+   "code": "E00",
+   "meaning": "Failed to light after all automatic (re)start cycles (lockout)",
+   "check": "No gas to pilot/main burner; pilot pipe or pilot injector blocked; pilot head damaged/contaminated; loose embers/media in pilot area; pilot aeration hole blocked by lint; no spark (tracking); aged/damaged thermocouple or damaged insulation shorting to chassis"
+  },
+  {
+   "code": "E01",
+   "meaning": "Good flame signal, thermocouple was hot enough then cooled",
+   "check": "CO too high in room air; chimney or room air inlet problems; incorrect balanced flue configuration or restrictor; unstable pilot flame/thermocouple position; contaminated pilot; intermittent thermocouple when hot; fire not sealed correctly in opening"
+  },
+  {
+   "code": "E02",
+   "meaning": "Gas valve in the fire too hot (exceeded 72°C)",
+   "check": "High ambient temperature round valve; chimney problems (insufficient air circulation); incorrect enclosure ventilation on balanced flue"
+  },
+  {
+   "code": "E03",
+   "meaning": "Thermocouple connection to valve issue / incorrect reading",
+   "check": "Thermocouple not connected, reversed or wrongly connected; insulated wire shorting to chassis; damaged or worn-out thermocouple"
+  },
+  {
+   "code": "E04",
+   "meaning": "Flame detected on pilot after valve has shut down",
+   "check": "Carbon or soapy/conductive contamination on spark electrode; combustible material burning on pilot near electrode"
+  },
+  {
+   "code": "E05",
+   "meaning": "Flame detected on pilot before valve has started",
+   "check": "Carbon or soapy/conductive contamination on spark electrode; combustible material burning on pilot near electrode"
+  },
+  {
+   "code": "E06 & E07",
+   "meaning": "Supply voltage too low to operate the valve",
+   "check": "Flat batteries (may show random codes); damaged/dirty battery contacts; short in battery box wiring; defective USB supply or wiring; slide switch contact problem; batteries wrong way round"
+  },
+  {
+   "code": "E24",
+   "meaning": "Thermocouple does not reach final temperature within 1 minute",
+   "check": "Aged thermocouple; damaged insulation shorting; chimney/room air inlet problems; unstable pilot flame; contaminated pilot; poor position of ceramic parts (coals, logs, matrix)"
+  },
+  {
+   "code": "E48",
+   "meaning": "Control detects a short circuit of the thermocouple",
+   "check": "Thermocouple reversed/incorrectly connected; insulated wire shorting to chassis; damaged/worn-out thermocouple; weak thermocouple connection to valve"
+  },
+  {
+   "code": "Pilot will not light",
+   "meaning": "Ignition functional check 1",
+   "check": "Gas on (isolation tap, meter); purge air; gas pressure correct - if not, blockage: check inlet test point, mag seating and valve; pilot lights with match - check pilot head alignment, change ignition lead"
+  },
+  {
+   "code": "No spark",
+   "meaning": "Ignition functional checks 2",
+   "check": "Clear debris round pilot; lead connections; electrode-thermocouple gap 4mm; test spark 3.5mm from pipework; replace electrode/ignition lead/piezo; slide: ignitor batteries, microswitch, ignitor unit"
+  },
+  {
+   "code": "Pilot will not stay lit / goes out in use",
+   "meaning": "Flame failure functional check 3",
+   "check": "Clear debris; hold knob 10 s; gas pressure as data badge; thermocouple connection; flue working - rectify flue; mag unit should take more than 7 s to shut after 3 min run"
+  }
+ ],
+ "faultsRef": "Troubleshooting error codes, page 12 (PDF page 12); Fault Finding Charts, pages 40-43 (PDF pages 40-43)",
+ "gaps": [
+  "No GC numbers are printed in this Gazco manual (Gazco identifies appliances by model number, e.g. on the data badge); GC column set to 'not stated in manual' and Gazco model numbers given in 'models'.",
+  "The commissioning page of this balanced-flue manual prints a smoke-match spillage test referring to a 'draught diverter' (wording shared with the conventional flue manual); recorded as printed.",
+  "Fault charts summarised by symptom.",
+  "Review: Gazco manuals print no GC numbers; the Gazco model number (on the data badge) is stored in the GC column as \"Model NNN-NNN\" so it is searchable."
+ ]
+}

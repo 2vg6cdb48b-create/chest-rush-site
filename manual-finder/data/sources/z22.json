@@ -1,0 +1,219 @@
+{
+ "id": "z22",
+ "new": {
+  "b": "gz",
+  "r": "Marlborough2 Small / Medium - Conventional Flue log effect stove",
+  "t": "Gas fire",
+  "v": [
+   [
+    "Marlborough2 Small CF NG",
+    "Model 559-009"
+   ],
+   [
+    "Marlborough2 Medium CF NG",
+    "Model 559-018"
+   ]
+  ],
+  "d": [
+   [
+    "Installation, maintenance & user",
+    "https://www.stovax.com/download/Technical%20Documents/1.%20Stoves/Traditional/Gas/Marlborough2%20/Marlborough2%20Conventional%20Flue%20User%20&%20Installation%20Instructions.pdf"
+   ]
+  ],
+  "s": "https://www.stovax.com/download/Technical%20Documents/1.%20Stoves/Traditional/Gas/Marlborough2%20/Marlborough2%20Conventional%20Flue%20User%20&%20Installation%20Instructions.pdf"
+ },
+ "addGc": [],
+ "models": [
+  {
+   "variant": "Marlborough2 Small CF NG",
+   "gazcoModelNo": "559-009"
+  },
+  {
+   "variant": "Marlborough2 Medium CF NG",
+   "gazcoModelNo": "559-018"
+  }
+ ],
+ "manual": {
+  "url": "https://www.stovax.com/download/Technical%20Documents/1.%20Stoves/Traditional/Gas/Marlborough2%20/Marlborough2%20Conventional%20Flue%20User%20&%20Installation%20Instructions.pdf",
+  "title": "Marlborough2 Conventional Flue Log Effect Stove With Upgradeable Control Valve - Instructions for Use, Installation & Servicing",
+  "edition": "PR2482 Issue 4 (September 2019)",
+  "official": true
+ },
+ "limits": null,
+ "gas": {
+  "inlet": "20mbar working pressure (Natural G20); minimum pressure requirement NG 17.5mbar (commissioning checklist); gauge on the inlet test point, check at maximum against the data badge",
+  "rates": [
+   {
+    "size": "Marlborough2 Small",
+    "max": "0.314 m³/h, 3.3 kW gross",
+    "min": "2.0 kW gross (gas rate at low not stated in manual)"
+   },
+   {
+    "size": "Marlborough2 Medium",
+    "max": "0.628 m³/h, 6.6 kW gross",
+    "min": "3.9 kW gross (gas rate at low not stated in manual)"
+   }
+  ],
+  "extra": [
+   [
+    "Injector (NG)",
+    "Small: 185 (part IN0040), aeration 1 x 6mm Ø; Medium: 067 (part IN0076), aeration 2 x 6mm Ø"
+   ],
+   [
+    "Gas category",
+    "I2H"
+   ],
+   [
+    "Spillage test",
+    "Close doors and windows; run on maximum for 10 minutes; hold a lighted smoke match just inside the draught diverter opening at the rear and check all smoke is drawn in; if in doubt run a further 10 minutes and repeat; repeat with extractor fans in adjacent rooms on maximum and interconnecting doors open; if spillage persists disconnect and seek expert advice"
+   ],
+   [
+    "Flue",
+    "Outlet 127mm (5\") ø; minimum flue specification T250 / N2 / O / D / 1; maximum flue temperature 180°C (Small), 220°C (Medium)"
+   ],
+   [
+    "Gas inlet",
+    "8mm ø"
+   ],
+   [
+    "Spark test",
+    "Ignition lead tip held 4mm from pilot pipework should spark (fault chart 2)"
+   ]
+  ],
+  "ref": "Technical Specification, page 11 (PDF page 11); Commissioning, page 21 (PDF page 21)",
+  "quote": "Marlborough2 Small I2H Natural (G20) 20mbar 1 x 6mm Ø 185 0.314 3.3 2.0; Marlborough2 Medium I2H Natural (G20) 20mbar 2 x 6mm Ø 067 0.628 6.6 3.9; Flue Outlet Size 127mm (5”) ø; Minimum flue specification T250 / N2 / O / D / 1"
+ },
+ "service": {
+  "pdfPage": 22,
+  "ref": "Servicing Instructions - Servicing Requirements, section 1, page 22; Replacing Parts from page 24",
+  "replace": [
+   "Glass panel: must be replaced if any damage is seen on the front face; do not use the appliance until replaced",
+   "Door/glass: refit ensuring that the rope seal is intact",
+   "Pilot gasket: if damaged, replace with a new item; always replace the gasket first when reassembling the pilot components",
+   "Sealant surrounding the electrode and thermocouple leads: replace if disturbed",
+   "Complete pilot unit: compulsory change in years 2 and 4 under the extended warranty"
+  ],
+  "checklist": [
+   "Check the glass panel for damage; isolate the appliance if damaged",
+   "Gas soundness test the property before servicing",
+   "Check the operation of the appliance before testing",
+   "Clean the burner with a soft-brush vacuum; clear all burner ports",
+   "Clean lint/fluff from the pilot, especially the pilot aeration holes",
+   "Clean lint/fluff from under the burner",
+   "Check the spark gap on the pilot is correct (Diagram 1)",
+   "Check the screws securing the burner skins and tighten if loose",
+   "Secure the door with all retaining nuts in place; rope seal intact",
+   "Correct any faults found and re-commission (including spillage test)",
+   "Advise the customer of any remedial work"
+  ]
+ },
+ "parts": [
+  {
+   "name": "Thermocouple (Small)",
+   "number": "PI0010",
+   "ref": "Spare Parts List - Marlborough2 Small, page 32 (item 11)"
+  },
+  {
+   "name": "Pilot burner body (Small)",
+   "number": "PI0051",
+   "ref": "page 32 (item 5)"
+  },
+  {
+   "name": "Pilot injector (Small, NG)",
+   "number": "PI0026",
+   "ref": "page 32 (item 6)"
+  },
+  {
+   "name": "Pilot gasket (Small)",
+   "number": "PI0052",
+   "ref": "page 32 (item 13)"
+  },
+  {
+   "name": "Electrode (Small)",
+   "number": "PI0053",
+   "ref": "page 32 (item 8)"
+  },
+  {
+   "name": "Main injector (Small, NG)",
+   "number": "IN0040",
+   "ref": "page 32 (item 10)"
+  },
+  {
+   "name": "Glass frame assembly (Small)",
+   "number": "GZ14963",
+   "ref": "page 32 (item 20)"
+  },
+  {
+   "name": "Log set (Small)",
+   "number": "CE1559",
+   "ref": "page 32 (item 23)"
+  },
+  {
+   "name": "Pilot (Medium, NG)",
+   "number": "PI0069",
+   "ref": "Spare Parts List - Marlborough2 Medium, page 33 (item 4)"
+  },
+  {
+   "name": "Thermocouple (Medium)",
+   "number": "PI0074",
+   "ref": "page 33 (item 3)"
+  },
+  {
+   "name": "Electrode (Medium)",
+   "number": "PI0075",
+   "ref": "page 33 (item 5)"
+  },
+  {
+   "name": "Main injector (Medium, NG)",
+   "number": "IN0076",
+   "ref": "page 33 (item 6)"
+  },
+  {
+   "name": "Glass & frame assembly (Medium)",
+   "number": "GZ14965",
+   "ref": "page 33 (item 15)"
+  },
+  {
+   "name": "Mag unit",
+   "number": "GC0166",
+   "ref": "Spare Parts List - Control Assembly, page 34 (item 9)"
+  },
+  {
+   "name": "Control valve",
+   "number": "GC0088K",
+   "ref": "page 34 (item 11)"
+  },
+  {
+   "name": "Ignition lead",
+   "number": "GC0090",
+   "ref": "page 34 (item 14)"
+  }
+ ],
+ "partsNote": "",
+ "faults": [
+  {
+   "code": "Pilot will not light",
+   "meaning": "Ignition functional check 1",
+   "check": "Control operated correctly; gas on (isolation tap, meter); purge air; gas pressure correct - if not, blockage: check inlet test point, mag seating, valve and pilot filter; pilot lights with match - check pilot burner head alignment, change ignition lead; no spark - go to chart 2"
+  },
+  {
+   "code": "No spark",
+   "meaning": "Ignition functional check 2",
+   "check": "Clear debris; valve clicks (else check control knob spindle/cam, piezo location); pilot burner horizontal; ignition lead attached; spark with lead tip 4mm from pilot pipework - else replace electrode lead / combined lead and piezo; spark from piezo to valve body - else replace piezo and gas valve; else replace electrode"
+  },
+  {
+   "code": "Pilot will not stay lit or fire goes out in use",
+   "meaning": "Flame failure functional check 3",
+   "check": "Clear debris and pilot aeration fluff; hold knob in 10 s; gas pressure as data badge; pilot flame length - replace pilot unit; thermocouple connection in back of valve; run no more than 60 s then off: mag unit should take more than 7 s to shut - else replace thermocouple / change mag unit; flue working - rectify flue"
+  }
+ ],
+ "faultsRef": "Servicing/Fault Finding Charts, pages 22-23 (PDF pages 22-23)",
+ "gaps": [
+  "No GC numbers are printed in this Gazco manual (Gazco identifies appliances by model number, e.g. on the data badge); GC column set to 'not stated in manual' and Gazco model numbers given in 'models'.",
+  "Gas rate at low fire is not given (only kW input at low).",
+  "No electronic/remote fault analysis table in this manual; only the three flow-chart fault finding charts.",
+  "Pilot spark gap is shown only as a diagram (page 22, Diagram 1); not transcribed.",
+  "Parts tables read from rendered page images (pages 32-34).",
+  "Review: Gazco manuals print no GC numbers; the Gazco model number (on the data badge) is stored in the GC column as \"Model NNN-NNN\" so it is searchable."
+ ]
+}

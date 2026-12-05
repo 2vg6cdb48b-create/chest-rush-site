@@ -1,0 +1,253 @@
+{
+ "id": "z19",
+ "new": {
+  "b": "gz",
+  "r": "Vogue Midi / Vogue Midi T - Balanced Flue log effect stove",
+  "t": "Gas fire",
+  "v": [
+   [
+    "Vogue Midi NG",
+    "Model 563-016"
+   ],
+   [
+    "Vogue Midi T 3 Sided NG",
+    "Model 563-025"
+   ],
+   [
+    "Vogue Midi Midline NG",
+    "Model 563-258"
+   ],
+   [
+    "Vogue Midi T Midline 3 Sided NG",
+    "Model 563-300"
+   ],
+   [
+    "Vogue Midi T Wall Mounted 3 Sided NG",
+    "Model 563-013"
+   ],
+   [
+    "Vogue Midi T Highline 3 Sided NG",
+    "Model 563-216"
+   ]
+  ],
+  "d": [
+   [
+    "Installation, maintenance & user",
+    "https://www.stovax.com/download/Technical%20Documents/1.%20Stoves/Contemporary/Gas/Vogue/Vogue%20Balanced%20Flue%20Installation%20&%20User%20Instructions.pdf"
+   ]
+  ],
+  "s": "https://www.stovax.com/download/Technical%20Documents/1.%20Stoves/Contemporary/Gas/Vogue/Vogue%20Balanced%20Flue%20Installation%20&%20User%20Instructions.pdf"
+ },
+ "addGc": [],
+ "models": [
+  {
+   "variant": "Vogue Midi NG",
+   "gazcoModelNo": "563-016"
+  },
+  {
+   "variant": "Vogue Midi T 3 Sided NG",
+   "gazcoModelNo": "563-025"
+  },
+  {
+   "variant": "Vogue Midi Midline NG",
+   "gazcoModelNo": "563-258"
+  },
+  {
+   "variant": "Vogue Midi T Midline 3 Sided NG",
+   "gazcoModelNo": "563-300"
+  },
+  {
+   "variant": "Vogue Midi T Wall Mounted 3 Sided NG",
+   "gazcoModelNo": "563-013"
+  },
+  {
+   "variant": "Vogue Midi T Highline 3 Sided NG",
+   "gazcoModelNo": "563-216"
+  }
+ ],
+ "manual": {
+  "url": "https://www.stovax.com/download/Technical%20Documents/1.%20Stoves/Contemporary/Gas/Vogue/Vogue%20Balanced%20Flue%20Installation%20&%20User%20Instructions.pdf",
+  "title": "Vogue Range Balanced Flue Log Effect Stove Range with Thermostatic Remote Control - User & Installation Instructions",
+  "edition": "PR2246.12.11.2022 (as printed)",
+  "official": true
+ },
+ "limits": null,
+ "gas": {
+  "inlet": "20mbar working pressure (Natural G20); minimum pressure requirement NG 17.5mbar (commissioning checklist); gauge on the inlet test point, appliance on maximum, check supply pressure against the data badge",
+  "rates": [
+   {
+    "size": "Vogue Midi / Vogue Midi Midline",
+    "max": "0.457 m³/h, 4.8 kW gross",
+    "min": "2.5 kW gross (gas rate at low not stated in manual)"
+   },
+   {
+    "size": "Vogue Midi T 3 Sided / T Wall Mounted 3 Sided / T Midline 3 Sided / T Highline 3 Sided",
+    "max": "0.543 m³/h, 5.7 kW gross",
+    "min": "3.5 kW gross (gas rate at low not stated in manual)"
+   }
+  ],
+  "extra": [
+   [
+    "Injector (NG)",
+    "063 (part IN0064), aeration 2 x Ø7.5mm (Vogue Midi / Midline); 440 (part IN0039), aeration 2 x Ø8mm (Vogue Midi T models)"
+   ],
+   [
+    "Gas category",
+    "I2H"
+   ],
+   [
+    "Spillage test",
+    "Not applicable - balanced flue (commissioning checklist: 'Spillage Test N/A')"
+   ],
+   [
+    "Flue",
+    "Balanced flue: outlet ø 150mm, inlet ø 100mm; rear exit wall thickness min 200mm / max 550mm; restrictor per flue height/length table (page 17), must be fitted with vertical flues"
+   ],
+   [
+    "Flue restrictor (NG, Vogue Midi / Midline)",
+    "Vertical 500-1499mm: none; 1500-3000mm: Ø 70mm; top exit vertical only 2000-4999mm: Ø 52mm (sliding), 5000-10,000mm: Ø 47mm (sliding)"
+   ],
+   [
+    "Flue restrictor (Vogue Midi T models)",
+    "Vertical 500-999mm: none; 1000-1499mm: Ø 70mm; 1500-3000mm: Ø 60mm; top exit vertical only 2000-4999mm: Ø 52mm, 5000-10,000mm: Ø 47mm"
+   ],
+   [
+    "Gas inlet",
+    "ø 8mm"
+   ],
+   [
+    "Spark test",
+    "Ignition lead tip held 4mm from pilot pipework should spark (fault chart 2)"
+   ]
+  ],
+  "ref": "Technical Specification, page 16 (PDF page 16); restrictor tables page 17 (PDF page 17); Commissioning checklist, page 3 (PDF page 3)",
+  "quote": "VOGUE MIDI / VOGUE MIDI MIDLINE I2H Natural (G20) 20mbar 2 x Ø7.5mm 063 0.457 4.8 2.5; VOGUE MIDI T 3 SIDED / ... HIGHLINE 3 SIDED I2H Natural (G20) 20mbar 2 x Ø8mm 440 0.543 5.7 3.5; Flue Outlet Size ø 150mm, Flue Inlet Size ø 100mm; Minimum Pressure Requirement: NG - 17.5mbar"
+ },
+ "service": {
+  "pdfPage": 36,
+  "ref": "Servicing Instructions - Servicing Requirements, page 36; parts replacement from page 39",
+  "replace": [
+   "Glass panel: must be replaced if any damage is seen (scratches, scores, cracks or other surface defects); do not use the appliance until replaced",
+   "Sealant surrounding the electrode and thermocouple leads: replace if disturbed or removed",
+   "Complete pilot unit: compulsory change in years 2 and 4 under the extended warranty"
+  ],
+  "checklist": [
+   "Check the glass panel for damage; isolate the appliance if damaged",
+   "Gas soundness test the property before servicing",
+   "Check the operation of the appliance before testing",
+   "Turn off gas at the isolation device; remove the door/glass frame and fuel bed",
+   "Clean the burner with a soft-brush vacuum; clear all burner ports",
+   "Clean lint/fluff from the pilot and from under the burner",
+   "Check the spark gap on the pilot is correct",
+   "Refit the burner so it engages with the injector",
+   "Secure the glass frame with all retaining screws in place",
+   "Correct any faults found and re-commission",
+   "Advise the customer of any remedial work"
+  ]
+ },
+ "parts": [
+  {
+   "name": "Door seal (Midi / Midline)",
+   "number": "FA0725",
+   "ref": "Spares list, page 46 (item 6)"
+  },
+  {
+   "name": "Door seal (Midi T models)",
+   "number": "FA0726",
+   "ref": "page 46 (item 6)"
+  },
+  {
+   "name": "Inner spigot gasket",
+   "number": "CE0210",
+   "ref": "page 46 (item 7)"
+  },
+  {
+   "name": "Outer spigot gasket",
+   "number": "CE0211",
+   "ref": "page 46 (item 9)"
+  },
+  {
+   "name": "Glass frame assembly (Midi / Midline; Midi T models)",
+   "number": "GZ13410 / GZ13513",
+   "ref": "page 46 (item 5)"
+  },
+  {
+   "name": "Burner (NG; Midi / Midline; Midi T models)",
+   "number": "GZ13225 / GZ14317",
+   "ref": "page 46 (item 2)"
+  },
+  {
+   "name": "Injector (NG; Midi / Midline; Midi T models)",
+   "number": "IN0064 / IN0039",
+   "ref": "page 46 (item 14)"
+  },
+  {
+   "name": "Pilot (NG)",
+   "number": "PI0069",
+   "ref": "page 46 (item 17)"
+  },
+  {
+   "name": "Electrode",
+   "number": "PI0075",
+   "ref": "page 46 (item 11)"
+  },
+  {
+   "name": "Thermocouple",
+   "number": "PI0074",
+   "ref": "page 46 (item 12)"
+  },
+  {
+   "name": "Pilot bracket assembly",
+   "number": "GZ13443",
+   "ref": "page 46 (item 16)"
+  },
+  {
+   "name": "Log set",
+   "number": "CE1755",
+   "ref": "page 46 (item 3)"
+  },
+  {
+   "name": "Mag unit",
+   "number": "GC0166",
+   "ref": "Spares list - control assembly, page 47 (item 8)"
+  },
+  {
+   "name": "Control valve",
+   "number": "GC0088K",
+   "ref": "page 47 (item 10)"
+  },
+  {
+   "name": "Ignition lead",
+   "number": "GC0090",
+   "ref": "page 47 (item 13)"
+  }
+ ],
+ "partsNote": "",
+ "faults": [
+  {
+   "code": "Pilot will not light",
+   "meaning": "Ignition functional check 1",
+   "check": "Control operated correctly; gas on (isolation tap, meter); purge air; gas pressure correct - if not, blockage: check inlet test point, mag seating, valve and pilot filter; pilot lights with match - check pilot burner head alignment, change ignition lead; no spark - go to chart 2"
+  },
+  {
+   "code": "No spark",
+   "meaning": "Ignition functional check 2",
+   "check": "Clear debris; valve clicks (else check control knob spindle/cam, piezo location); pilot burner horizontal; ignition lead attached; spark with lead tip 4mm from pilot pipework - else replace electrode lead / combined lead and piezo; spark from piezo to valve body - else replace piezo and gas valve; else replace electrode"
+  },
+  {
+   "code": "Pilot will not stay lit or fire goes out in use",
+   "meaning": "Flame failure functional check 3",
+   "check": "Clear debris and pilot aeration fluff; hold knob in 10 s; gas pressure as data badge; pilot flame length - change pilot unit; thermocouple connection in back of valve; run max 60 s then off: mag unit should take more than 7 s to shut - else replace thermocouple / change mag unit; flue working - rectify flue"
+  }
+ ],
+ "faultsRef": "Servicing Instructions / Fault Finding Charts, pages 36-37 (PDF pages 36-37)",
+ "gaps": [
+  "No GC numbers are printed in this Gazco manual (Gazco identifies appliances by model number, e.g. on the data badge); GC column set to 'not stated in manual' and Gazco model numbers given in 'models'.",
+  "Gas rate at low fire is not given (only kW input at low).",
+  "No electronic/remote fault analysis table in this manual; only the three flow-chart fault finding charts.",
+  "Pilot spark gap is shown only as a diagram (page 36: 30mm / 10mm / 10mm); not transcribed as a figure.",
+  "Manual's flue section says restrictor sizes are on 'page 14'; they are actually on printed page 17.",
+  "Tech spec and parts tables were read from rendered page images (pages 16, 46, 47).",
+  "Review: Gazco manuals print no GC numbers; the Gazco model number (on the data badge) is stored in the GC column as \"Model NNN-NNN\" so it is searchable."
+ ]
+}

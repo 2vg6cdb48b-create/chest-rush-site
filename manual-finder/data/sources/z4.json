@@ -1,0 +1,242 @@
+{
+ "id": "z4",
+ "new": {
+  "b": "gz",
+  "r": "Logic HE Balanced Flue Log Effect (remote & slide control)",
+  "t": "Gas fire",
+  "v": [
+   [
+    "Log, remote control NG",
+    "Model 101-014"
+   ],
+   [
+    "Log, slide control NG",
+    "Model 101-281"
+   ]
+  ],
+  "d": [
+   [
+    "Installation, maintenance & user",
+    "https://www.stovax.com/download/Technical%20Documents/2.%20Fires/Hearth%20Mounted/Gas/Logic/Logic%20HE%20Balanced%20Flue%20Log%20Installation%20&%20User%20Instructions.pdf"
+   ]
+  ],
+  "s": "https://www.stovax.com/download/Technical%20Documents/2.%20Fires/Hearth%20Mounted/Gas/Logic/Logic%20HE%20Balanced%20Flue%20Log%20Installation%20&%20User%20Instructions.pdf"
+ },
+ "addGc": [],
+ "models": [
+  {
+   "variant": "Log, remote control NG",
+   "gazcoModelNo": "101-014"
+  },
+  {
+   "variant": "Log, slide control NG",
+   "gazcoModelNo": "101-281"
+  }
+ ],
+ "manual": {
+  "url": "https://www.stovax.com/download/Technical%20Documents/2.%20Fires/Hearth%20Mounted/Gas/Logic/Logic%20HE%20Balanced%20Flue%20Log%20Installation%20&%20User%20Instructions.pdf",
+  "title": "Logic HE Range Balanced Flue Log Effect - Instructions for Use, Installation & Servicing (GB, IE)",
+  "edition": "PR2756.5.04.2026 (as printed on cover)",
+  "official": true
+ },
+ "limits": null,
+ "gas": {
+  "inlet": "20mbar working pressure (Natural Gas G20); minimum pressure requirement NG 17.5mbar (commissioning checklist); gauge on the test point on the inlet elbow, check at maximum against the data badge",
+  "rates": [
+   {
+    "size": "BF Log, remote control",
+    "max": "0.400 m³/h, 4.2 kW gross",
+    "min": "2.5 kW gross (gas rate at low not stated in manual)"
+   },
+   {
+    "size": "BF Log, slide control",
+    "max": "0.419 m³/h, 4.3 kW gross",
+    "min": "2.6 kW gross (gas rate at low not stated in manual)"
+   }
+  ],
+  "extra": [
+   [
+    "Injector (NG)",
+    "161 (part IN0073); aeration 2 x 4mm"
+   ],
+   [
+    "Gas category",
+    "I2H"
+   ],
+   [
+    "Electrode gap",
+    "Gap between electrode and thermocouple 4.0mm (fault chart 2A)"
+   ],
+   [
+    "Flue",
+    "Balanced flue: outlet Ø100mm, inlet Ø152mm; check terminal position complies and is not obstructed"
+   ],
+   [
+    "Gas inlet",
+    "Ø 8mm"
+   ],
+   [
+    "Spillage test",
+    "not stated in manual (balanced flue; commissioning checklist lists flue checks)"
+   ]
+  ],
+  "ref": "Technical Specification, page 16 (PDF page 16); Commissioning Checklist, page 3; gas connection, page 25 (PDF page 25)",
+  "quote": "Logic HE BF Log Remote I2H Natural Gas G20 20mbar 2 x 4mm 161 0.400 4.2 2.5 GB, IE; Logic HE BF Log Slide I2H Natural Gas G20 20mbar 2 x 4mm 161 0.419 4.3 2.6; Minimum Pressure Requirement: NG - 17.5mbar"
+ },
+ "service": {
+  "pdfPage": 35,
+  "ref": "Servicing Requirements / Fault Finding Charts, page 35; Replacing parts from page 39",
+  "replace": [
+   "Glass panel: must be replaced if any damage is seen on the front face (scratches, scores, cracks or other surface defects); do not use the fire until replaced",
+   "Complete pilot unit: compulsory change in years 2, 4 and 6 under the extended warranty",
+   "Cover plate: re-seal the aperture with silicone sealant when refitted"
+  ],
+  "checklist": [
+   "Check the glass panel for damage; isolate the fire if damaged",
+   "Gas soundness test the property before servicing",
+   "Check the operation of the appliance before testing",
+   "Remote: switch the control box power switch OFF; slide: remove the battery",
+   "Remove the glass frame, logs and burner as described",
+   "Clean the burner with a soft-brush vacuum; clear all burner ports",
+   "Check the flue terminal position complies and is not obstructed",
+   "Clean away any debris under the burner",
+   "Check the condition of the ceramics, pilot and burner cover gasket",
+   "Refit the glass frame with the rope seal intact and all retaining screws in place",
+   "Correct any faults found and re-commission",
+   "Advise the customer of any remedial action taken"
+  ]
+ },
+ "parts": [
+  {
+   "name": "Pilot unit (remote, NG)",
+   "number": "PI0090",
+   "ref": "Spares list - remote burner assembly, page 48"
+  },
+  {
+   "name": "Oxypilot (slide, NG)",
+   "number": "PI0044",
+   "ref": "Spares list - slide burner assembly, page 50"
+  },
+  {
+   "name": "Injector (NG, size 161)",
+   "number": "IN0073",
+   "ref": "Spares lists, pages 48, 50"
+  },
+  {
+   "name": "Inlet silicone seal",
+   "number": "FA0354",
+   "ref": "Spares lists, pages 47, 49"
+  },
+  {
+   "name": "Rubber venturi seal",
+   "number": "FA0171",
+   "ref": "Spares lists, pages 48, 50"
+  },
+  {
+   "name": "Lint arrester shield",
+   "number": "PI0056",
+   "ref": "Spares list, page 48"
+  },
+  {
+   "name": "Door assembly",
+   "number": "GZ14017",
+   "ref": "Spares lists, pages 47, 49"
+  },
+  {
+   "name": "Log set",
+   "number": "CE1755",
+   "ref": "Spares lists, pages 47, 49"
+  },
+  {
+   "name": "Embaglow",
+   "number": "GZ8472",
+   "ref": "Spares lists, pages 47, 49"
+  },
+  {
+   "name": "Gas control valve (remote)",
+   "number": "GC0182K",
+   "ref": "Spares list, page 48"
+  },
+  {
+   "name": "Control valve (slide)",
+   "number": "GC0168",
+   "ref": "Spares list, page 50"
+  },
+  {
+   "name": "Slide control ignitor",
+   "number": "EL0573",
+   "ref": "Spares list, page 50"
+  }
+ ],
+ "partsNote": "",
+ "faults": [
+  {
+   "code": "E00",
+   "meaning": "Failed to light after all automatic (re)start cycles (lockout)",
+   "check": "No gas to pilot/main burner; pilot pipe or pilot injector blocked; pilot head damaged/contaminated; loose embers/media in pilot area; pilot aeration hole blocked by lint; no spark (tracking); aged/damaged thermocouple or damaged insulation shorting to chassis"
+  },
+  {
+   "code": "E01",
+   "meaning": "Good flame signal, thermocouple was hot enough then cooled",
+   "check": "CO too high in room air; chimney or room air inlet problems; incorrect balanced flue configuration or restrictor; unstable pilot flame/thermocouple position; contaminated pilot; intermittent thermocouple when hot; fire not sealed correctly in opening"
+  },
+  {
+   "code": "E02",
+   "meaning": "Gas valve in the fire too hot (exceeded 72°C)",
+   "check": "High ambient temperature round valve; chimney problems (insufficient air circulation); incorrect enclosure ventilation on balanced flue"
+  },
+  {
+   "code": "E03",
+   "meaning": "Thermocouple connection to valve issue / incorrect reading",
+   "check": "Thermocouple not connected, reversed or wrongly connected; insulated wire shorting to chassis; damaged or worn-out thermocouple"
+  },
+  {
+   "code": "E04",
+   "meaning": "Flame detected on pilot after valve has shut down",
+   "check": "Carbon or soapy/conductive contamination on spark electrode; combustible material burning on pilot near electrode"
+  },
+  {
+   "code": "E05",
+   "meaning": "Flame detected on pilot before valve has started",
+   "check": "Carbon or soapy/conductive contamination on spark electrode; combustible material burning on pilot near electrode"
+  },
+  {
+   "code": "E06 & E07",
+   "meaning": "Supply voltage too low to operate the valve",
+   "check": "Flat batteries (may show random codes); damaged/dirty battery contacts; short in battery box wiring; defective USB supply or wiring; slide switch contact problem; batteries wrong way round"
+  },
+  {
+   "code": "E24",
+   "meaning": "Thermocouple does not reach final temperature within 1 minute",
+   "check": "Aged thermocouple; damaged insulation shorting; chimney/room air inlet problems; unstable pilot flame; contaminated pilot; poor position of ceramic parts (coals, logs, matrix)"
+  },
+  {
+   "code": "E48",
+   "meaning": "Control detects a short circuit of the thermocouple",
+   "check": "Thermocouple reversed/incorrectly connected; insulated wire shorting to chassis; damaged/worn-out thermocouple; weak thermocouple connection to valve"
+  },
+  {
+   "code": "Pilot will not light",
+   "meaning": "Ignition functional check 1",
+   "check": "Gas on (isolation tap, meter); purge air; gas pressure correct - if not, blockage: check inlet test point (slide: also mag seating and valve); remote: check spark gap; slide: check pilot head alignment"
+  },
+  {
+   "code": "No spark",
+   "meaning": "Ignition functional checks 2A (remote) / 2B (slide)",
+   "check": "Clear debris round pilot; check lead connections; electrode-thermocouple gap 4.0mm; remote: handset and valve batteries; slide: ignitor batteries, microswitch, control mechanism, ignitor unit"
+  },
+  {
+   "code": "Pilot will not stay lit / goes out in use",
+   "meaning": "Flame failure functional check 3",
+   "check": "Clear debris; hold knob 10 s; gas pressure as data badge; pilot flame length; thermocouple position and connection; flue working - rectify flue; mag unit should take more than 7 s to shut after 3 min run - else replace thermocouple/ODS / change mag unit"
+  }
+ ],
+ "faultsRef": "Troubleshooting (handset) error codes, page 11 (PDF page 11); Fault Finding Charts, pages 35-38 (PDF pages 35-38)",
+ "gaps": [
+  "No GC numbers are printed in this Gazco manual (Gazco identifies appliances by model number, e.g. on the data badge); GC column set to 'not stated in manual' and Gazco model numbers given in 'models'.",
+  "Gas rate at low fire is not given (only kW input at low).",
+  "The spares lists label CE0210/CE0211 inconsistently as inner/outer flue spigot gasket (p47 vs p49) - confirm with Gazco before ordering.",
+  "Review: flue spigot gasket numbers CE0210/CE0211 dropped (labels inconsistent in the manual).",
+  "Review: Gazco manuals print no GC numbers; the Gazco model number (on the data badge) is stored in the GC column as \"Model NNN-NNN\" so it is searchable."
+ ]
+}
