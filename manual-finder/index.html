@@ -158,7 +158,8 @@ ul.plain li{margin:4px 0}
 {"id":"bx","name":"Baxi","ab":"BX","domain":"baxi.co.uk"},
 {"id":"id","name":"Ideal","ab":"ID","domain":"idealheating.com","page":"https://idealheating.com/user-guides"},
 {"id":"gw","name":"Glow-worm","ab":"GW","domain":"glow-worm.co.uk","page":"https://www.glow-worm.co.uk/homeowner/repairs-and-servicing/literature/"},
-{"id":"vi","name":"Viessmann","ab":"VI","domain":"viessmann.co.uk","page":"https://www.viessmann.co.uk/en/products/gas/vitodens.html"}
+{"id":"vi","name":"Viessmann","ab":"VI","domain":"viessmann.co.uk","page":"https://www.viessmann.co.uk/en/products/gas/vitodens.html"},
+{"id":"gz","name":"Gazco","ab":"GZ","domain":"gazco.com","fire":true,"page":"https://www.gazco.com/"}
 ],
 "boilers":[
 {"id":"w1","b":"wb","r":"Greenstar 4000 combi","t":"Combi","v":[["25 C NG","47-800-30"],["25 C LPG","47-800-31"],["30 C LPG","47-800-33"],["30 C NG","47-800-32"]],"d":[["Installation & maintenance","https://installer.worcester-bosch.co.uk/support/literature/download/6720891161"]],"s":"https://www.worcester-bosch.co.uk/spares/category/boilers"},
@@ -326,9 +327,9 @@ function faultsHtml(b, f) {
 }
 function gasHtml(b, f) {
   const G = f && f.G; if (!G) return '';
-  let h = `<div class="sec" id="gas"><div class="sech"><h2>Gas rate and inlet pressure</h2><span class="note">Natural gas</span></div><div class="card">`;
-  h += `<table><tbody><tr><td>Inlet pressure</td>${cell(G.inlet)}</tr></tbody></table>`;
-  if ((G.rates || []).length) h += `<div class="subh">Gas rate</div><table><thead><tr><th>Model</th><th>Max rate</th><th>Min rate</th></tr></thead><tbody>${G.rates.map(r => `<tr><td>${esc(r[0] || '—')}</td>${cell(r[1])}${cell(r[2])}</tr>`).join('')}</tbody></table>`;
+  let h = `<div class="sec" id="gas"><div class="sech"><h2>${b.t === 'Gas fire' ? 'Gas and pressures' : 'Gas rate and inlet pressure'}</h2><span class="note">Natural gas</span></div><div class="card">`;
+  h += `<table><tbody><tr><td>Inlet pressure</td>${cell(G.inlet)}</tr>${(G.extra || []).map(r => `<tr><td>${esc(r[0])}</td>${cell(r[1])}</tr>`).join('')}</tbody></table>`;
+  if ((G.rates || []).length) h += `<div class="subh">${b.t === 'Gas fire' ? 'Gas rate / heat input' : 'Gas rate'}</div><table><thead><tr><th>Model</th><th>${b.t === 'Gas fire' ? 'High' : 'Max rate'}</th><th>${b.t === 'Gas fire' ? 'Low' : 'Min rate'}</th></tr></thead><tbody>${G.rates.map(r => `<tr><td>${esc(r[0] || '—')}</td>${cell(r[1])}${cell(r[2])}</tr>`).join('')}</tbody></table>`;
   return h + srcLine(f, G.ref, '') + `</div></div>`;
 }
 function ownHtml(b, m) {
@@ -492,16 +493,19 @@ function home(makeId) {
     const list = makeId === 'other' ? all.filter(b => b.custom && b.t !== 'Gas fire') : makeId === 'fires' ? all.filter(b => b.t === 'Gas fire') : all.filter(b => b.b === makeId);
     if (!BR[makeId] && makeId !== 'other' && makeId !== 'fires') { home(); return; }
     const name = makeId === 'other' ? 'Your added boilers' : makeId === 'fires' ? 'Gas fires' : BR[makeId].name;
-    h += `<div class="sec"><div class="sech"><h2>${esc(name)}</h2><a href="#home" class="note">All makes</a></div><div class="card">${list.map(b => rowFor(b, b.t === 'Gas fire' ? b.make + (b.v.length && b.v[0][1] ? ' · GC ' + b.v[0][1] : '') : undefined)).join('') || `<div class="empty">${makeId === 'fires' ? 'No gas fires yet. Use <a href="#add">Add</a> and pick “Gas fire”, with the GC number from its data badge.' : 'Nothing here yet.'}</div>`}</div>`;
+    if (BR[makeId] && BR[makeId].fire) list.sort((a, z) => a.r.localeCompare(z.r));
+    if (makeId === 'fires') list.sort((a, z) => a.make.localeCompare(z.make) || a.r.localeCompare(z.r));
+    h += `<div class="sec"><div class="sech"><h2>${esc(name)}</h2><a href="#home" class="note">All makes</a></div><div class="card">${list.map(b => rowFor(b, b.t === 'Gas fire' ? b.make + (b.v.length && b.v[0][1] ? ' · GC ' + b.v[0][1] + (b.v.length > 1 ? ' +' + (b.v.length - 1) : '') : '') : undefined)).join('') || `<div class="empty">${makeId === 'fires' ? 'No gas fires yet. Use <a href="#add">Add</a> and pick “Gas fire”, with the GC number from its data badge.' : 'Nothing here yet.'}</div>`}</div>`;
     if (BR[makeId]) h += `<p class="note">Model not listed? <a href="${esc(google('site:' + BR[makeId].domain + ' installation manual pdf'))}" target="_blank" rel="noopener">Search ${esc(name)}’s website for manuals</a>.</p>`;
     h += `</div>`;
     view.innerHTML = h; return;
   }
   h += `<div class="sec"><div class="sech"><h2>Recent</h2></div><div class="card">${recent.length ? recent.map(b => rowFor(b)).join('') : '<div class="empty">Boilers you open will show here.</div>'}</div></div>`;
   const counts = id => all.filter(b => b.b === id).length;
-  h += `<div class="sec"><div class="sech"><h2>Browse by make</h2></div><div class="grid">${DATA.brands.map(b => `<button class="tile" data-make="${b.id}">${esc(b.name)}<small>${counts(b.id)} ranges</small></button>`).join('')}${(n => n ? `<button class="tile" data-make="other">Yours<small>${n} added</small></button>` : '')(all.filter(b => b.custom && b.t !== 'Gas fire').length)}<button class="tile" data-make="fires">Gas fires<small>${all.filter(b => b.t === 'Gas fire').length || 'Add yours'}</small></button></div></div>`;
+  h += `<div class="sec"><div class="sech"><h2>Browse by make</h2></div><div class="grid">${DATA.brands.filter(b => !b.fire).map(b => `<button class="tile" data-make="${b.id}">${esc(b.name)}<small>${counts(b.id)} ranges</small></button>`).join('')}${(n => n ? `<button class="tile" data-make="other">Yours<small>${n} added</small></button>` : '')(all.filter(b => b.custom && b.t !== 'Gas fire').length)}<button class="tile" data-make="fires">Gas fires<small>${all.filter(b => b.t === 'Gas fire').length || 'Add yours'}</small></button></div></div>`;
   const nGc = DATA.boilers.reduce((n, b) => n + b.v.length, 0);
-  h += `<p class="note">${DATA.boilers.length} boiler ranges and ${nGc} GC numbers, each GC number taken from a manufacturer’s manual or website (the source link is on every boiler page). Always check the data badge on the boiler itself.</p>`;
+  const nFire = DATA.boilers.filter(b => b.t === 'Gas fire').length;
+  h += `<p class="note">${DATA.boilers.length - nFire} boiler ranges${nFire ? ', ' + nFire + ' gas fire ranges' : ''} and ${nGc} GC numbers, each GC number taken from a manufacturer’s manual or website (the source link is on every boiler page). Always check the data badge on the boiler itself.</p>`;
   view.innerHTML = h;
 }
 
