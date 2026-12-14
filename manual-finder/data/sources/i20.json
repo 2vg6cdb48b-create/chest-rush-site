@@ -202,5 +202,43 @@
   "App's i20 entry has no GC numbers; this manual prints 47-349-21/22/23 (natural gas) - added in addGc",
   "No service-section CO ppm limit; CO2 limits come from the General Data table (±0.7 tolerance as printed)",
   "Servicing text says 'see page 66' for max/min setting, but the procedure is printed on page 68 (flowchart page); cited page 68"
- ]
+ ],
+ "fire": {
+  "found": true,
+  "pdfPage": 68,
+  "ref": "Flowchart for CO level and combustion ratio check, Setting to Maximum Rate / Setting to Minimum Rate, page 68 (PDF page 68); see also 2.26 Accessing the Installer Mode, page 38",
+  "max": [
+   "Make sure the boiler is in normal operation with a heat demand",
+   "Hold the 'RESTART' and Function buttons together for more than 5 seconds",
+   "The last 3 faults are shown, then 'SL'",
+   "At 'SL', press the Function button",
+   "At 'SH', press 'RESTART': the burner runs at maximum rate for 10 minutes"
+  ],
+  "min": [
+   "Make sure the boiler is in normal operation with a heat demand",
+   "Hold the 'RESTART' and Function buttons together for more than 5 seconds",
+   "The last 3 faults are shown, then 'SL'",
+   "At 'SL', press 'RESTART': the burner runs at minimum rate for 10 minutes"
+  ],
+  "exit": [
+   "Press 'RESTART' to exit maximum or minimum rate mode"
+  ],
+  "notes": [
+   "The burner runs for 10 minutes at the selected rate"
+  ],
+  "quotes": [
+   {
+    "page": 68,
+    "text": "IMPORTANT: Ensure boiler is in normal operation with a heat demand before setting Maximum / Minimum rate function."
+   },
+   {
+    "page": 68,
+    "text": "Setting to Maximum Rate: 1. Hold “RESTART” & Function buttons together for more than 5s 2. Last 3 faults will be shown 3. SL shown, press the Function button 4. SH shown, press “RESTART” 5. Burner will run for 10 minutes at maximum rate. 6. Press “RESTART” to exit Maximum rate mode."
+   },
+   {
+    "page": 68,
+    "text": "Setting to Minimum Rate: 1. Hold “RESTART” & Function buttons together for more than 5s 2. Last 3 faults will be shown 3. SL shown, press “RESTART” 4. Burner will run for 10 minutes at minimum rate. 5. Press “RESTART” to exit Minimum rate mode."
+   }
+  ]
+ }
 }

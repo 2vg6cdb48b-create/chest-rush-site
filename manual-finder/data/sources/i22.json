@@ -232,5 +232,52 @@
   "The app entry has no GC numbers; the three NG GC numbers from page 7 are in addGc.",
   "CH max input is 24.3 kW (2.512 m³/h) on all three sizes per Table 2; only DHW max differs.",
   "Review: CO 350 ppm relabelled commissioning (flowchart); CO/CO2 ratio labelled service (servicing schedule uses 0.004)."
- ]
+ ],
+ "fire": {
+  "found": true,
+  "pdfPage": 65,
+  "ref": "Section 6 - Benchmark to Commissioning, Setting to Maximum / Minimum Rate, page 65 (PDF page 65); also 2.29 Accessing the Installer Mode, page 33 (PDF page 33)",
+  "max": [
+   "Make sure the boiler is in normal operation with a heat demand",
+   "Hold the \"MODE\" and \"RESTART\" buttons together for more than 5 seconds",
+   "The last 3 faults are shown",
+   "When \"SH\" is shown, press \"RESTART\"",
+   "The burner runs at maximum rate for 10 minutes"
+  ],
+  "min": [
+   "Make sure the boiler is in normal operation with a heat demand",
+   "Hold the \"MODE\" and \"RESTART\" buttons together for more than 5 seconds",
+   "The last 3 faults are shown",
+   "When \"SH\" is shown, press \"MODE\"",
+   "When \"SL\" is shown, press \"RESTART\"",
+   "The burner runs at minimum rate for 10 minutes"
+  ],
+  "exit": [
+   "Press \"RESTART\" to exit Maximum Rate or Minimum Rate mode",
+   "Otherwise the burner runs at the set rate for 10 minutes"
+  ],
+  "notes": [
+   "The boiler must be in normal operation with a heat demand before setting maximum or minimum rate",
+   "At minimum rate, if the return temperature is under 40°C the fan runs for 30 s at maximum rate before ramping down over 60 s to minimum",
+   "In the Installer Mode section, \"PH\" (preheat) is shown before \"SH\"; press \"MODE\" to move past it without changing the setting"
+  ],
+  "quotes": [
+   {
+    "page": 65,
+    "text": "IMPORTANT: Ensure boiler is in normal operation with a heat demand before setting Maximum / Minimum rate function."
+   },
+   {
+    "page": 65,
+    "text": "Setting to Maximum Rate: 1. Hold “MODE” & “RESTART” buttons together for more than 5s 2. Last 3 faults will be shown 3. SH shown, press “RESTART” button 4. Burner will run for 10 minutes at maximum rate 5. Press “RESTART” to exit Maximum Rate mode"
+   },
+   {
+    "page": 65,
+    "text": "3. SH shown, press “MODE” button 4. SL shown, press “RESTART” 5. If the return temperature is under 40°C then the fan will run for 30s at maximum rate before ramping down over 60s to minimum rate. 6. Burner will run for 10 minutes at minimum rate 7. Press “RESTART” to exit Minimum Rate mode"
+   },
+   {
+    "page": 33,
+    "text": "To change the preheat setting press Restart, press Mode, then press Restart again, otherwise press Mode."
+   }
+  ]
+ }
 }

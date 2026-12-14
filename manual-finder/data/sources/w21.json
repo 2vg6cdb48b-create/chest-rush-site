@@ -810,5 +810,48 @@
   "Minimum gas rate is not stated in the manual.",
   "Service section gives no CO/CO2 ratio; the 0.004 figure is the commissioning flow-chart value.",
   "LPG GC numbers (47-800-35, 47-800-37) are printed but not included (NG only)."
- ]
+ ],
+ "fire": {
+  "found": true,
+  "pdfPage": 50,
+  "ref": "6.5 Chimney sweep mode, page 50 (PDF page 50)",
+  "max": [
+   "Open a hot water outlet if needed, to stop the appliance shutting down on high temperature during testing",
+   "Press the ok button for at least 5 seconds",
+   "The appliance enters chimney sweep mode and goes to maximum output: the display shows 100% alternating with the flow temperature",
+   "Wait approximately 30 to 35 seconds for it to ramp up to maximum output"
+  ],
+  "min": [
+   "With the appliance already in chimney sweep mode at maximum output, press the decrease (down) arrow button shown in the manual",
+   "The display shows the minimum percentage of the power alternating with the flow temperature",
+   "Wait approximately 30 to 35 seconds for it to ramp down, and allow it to stabilise at minimum output"
+  ],
+  "exit": [
+   "Press the ok button and the appliance returns to normal operation",
+   "If left in chimney sweep mode, it returns to normal operation after 30 minutes"
+  ],
+  "notes": [
+   "You have 30 minutes to take measurements; the chimney sweep symbol is shown while in this mode",
+   "Check CO and combustion ratio at maximum output and at minimum output in chimney sweep mode (6.11 Flue gas analysis, page 54)",
+   "The decrease button is key [7] in Fig. 62 (page 48): \"To navigate through menus and decrease settings\""
+  ],
+  "quotes": [
+   {
+    "page": 50,
+    "text": "Press the ok button for at least 5 seconds. controls and timer remain active. – The appliance enters chimney sweep mode and automatically enters maximum output. NOTICE – The display shows the maximum percentage of the power 100%"
+   },
+   {
+    "page": 51,
+    "text": "Whilst the appliance is already in chimney sweep mode - maximum output. Commissioning must not take place outside of the permissible pressure ▶ Press the  button to set the appliance to minimum output."
+   },
+   {
+    "page": 51,
+    "text": "▶ Press the ok button and the appliance will return to normal operation. – If left in the chimney sweep mode the control will return to normal Gas pressure within the system operation after 30 minutes."
+   },
+   {
+    "page": 50,
+    "text": "You have 30 minutes to take your measurements or to check or adjust the 6.4.6 Setting the heating control device appliance settings. After this time the appliance returns to normal operation."
+   }
+  ]
+ }
 }

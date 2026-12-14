@@ -668,5 +668,51 @@
   "CO2 tolerance '± 0.4' is printed under the CO2 figures; the ranges in notes are simple arithmetic from it.",
   "LPG GC numbers not included (NG only).",
   "Older range (superseded by 8000+); manual edition as served by worcester-bosch.co.uk."
- ]
+ ],
+ "fire": {
+  "found": true,
+  "pdfPage": 47,
+  "ref": "6.4 Chimney sweep mode, page 47 (PDF page 47); ok key described in 6.3.1 Control panel overview, page 46 (PDF page 46)",
+  "max": [
+   "Press the ok key (chimney sweeper key) for 5 seconds",
+   "When the countdown is completed and Chimney sweep is displayed, press the ok key",
+   "Confirm the query with Yes",
+   "Use the increase/decrease arrow keys to set the maximum rated output",
+   "Wait 2 seconds until the value is accepted and marked with a tick"
+  ],
+  "min": [
+   "Press the ok key (chimney sweeper key) for 5 seconds",
+   "When the countdown is completed and Chimney sweep is displayed, press the ok key",
+   "Confirm the query with Yes",
+   "Use the increase/decrease arrow keys to set the minimum rated output",
+   "Wait 2 seconds until the value is accepted and marked with a tick"
+  ],
+  "exit": [
+   "Press the ok key or the d key",
+   "Otherwise the appliance returns to normal operation after 30 minutes"
+  ],
+  "notes": [
+   "You have 30 minutes to take measurements before the appliance returns to normal operation",
+   "Run water through the domestic hot water circuit so the appliance does not overheat in chimney sweep mode",
+   "Siphon filling mode is interrupted when chimney sweep mode is started"
+  ],
+  "quotes": [
+   {
+    "page": 46,
+    "text": "[2] and keys: To navigate through menus and increase/decrease settings The siphon filling mode is interrupted when the chimney sweep mode is [3] d key: Return/back started. [4] ok key: Save settings, Chimney sweeper key: press 5 s for chimney sweeper mode"
+   },
+   {
+    "page": 47,
+    "text": "You have 30 minutes to take your measurements or to make your ▶ Unscrew the screw on the test point for the gas supply pressure and settings. After this time the appliance returns to normal operation."
+   },
+   {
+    "page": 47,
+    "text": "It will be necessary to run water through the domestic hot water circuit to ensure that the appliance will not overheat whilst in chimney sweep mode. In chimney sweep mode the rated output of the appliance can be selected. ▶ Press the ok key when the countdown is completed and Chimney sweep is displayed. ▶ Confirm the query with Yes."
+   },
+   {
+    "page": 47,
+    "text": "▶ Set the desired rated output using the  or the  keys. The value is accepted after 2 seconds and marked with a tick. ▶ To exit the chimney sweep mode, press the ok key or the d key. Adjustment with casing removed in chimney sweep mode 1. Set the chimney sweep mode and start up the appliance at maximum rated output. 2. Set the chimney sweep mode and set the appliance at minimum rated output."
+   }
+  ]
+ }
 }

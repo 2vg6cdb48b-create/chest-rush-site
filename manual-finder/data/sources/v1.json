@@ -399,5 +399,51 @@
   "This manual covers 825/832/835/838 (VUW) only. The 938 (VUI 286/5-5, GC 47-044-87) has its own manual: https://professional.vaillant.co.uk/downloads/product-manuals/ecotec-plus-1/ecotec-plus-storage-combi-installation-instructions-2422737.pdf (0020244998_06). Its CO2/O2/CO/ratio set-value table (page 32) and inlet pressure range are the same figures; its gas rate (4.2 m³/h) is listed above.",
   "No minimum gas rate in m³/h is printed; only minimum heat input in kW.",
   "Fault table also contains 'Communication fault' (no F code) and an actoSTOR LED status row (not a fault, omitted)."
- ]
+ ],
+ "fire": {
+  "found": true,
+  "pdfPage": 20,
+  "ref": "7.7 Using check programmes, page 20 (PDF page 20); Check programmes – Overview, Appendix E, page 48",
+  "max": [
+   "Navigate to Menu → Installer level and confirm",
+   "Set the value 17 (code) and confirm",
+   "Go to Test programs → Check programs",
+   "Select P.01 Maximum load and set it to Yes",
+   "After successful ignition the product runs at maximum heat input"
+  ],
+  "min": [
+   "Navigate to Menu → Installer level and confirm",
+   "Set the value 17 (code) and confirm",
+   "Go to Test programs → Check programs",
+   "Select P.02 Minimum load and set it to Yes",
+   "After successful ignition the product runs at minimum heat input"
+  ],
+  "exit": [
+   "End the check programme (the manual does not say which button)",
+   "Allow the boiler to cool down by letting the pump overrun run for at least two minutes"
+  ],
+  "notes": [
+   "Turn up the room thermostat so maximum heat can be dissipated into the heating system",
+   "For the CO₂ check, wait at least five minutes at P.01 until the product reaches its operating temperature",
+   "Only call up the installer level if you are a competent person"
+  ],
+  "quotes": [
+   {
+    "page": 18,
+    "text": "Set the value 17 (code) and confirm by pressing ."
+   },
+   {
+    "page": 37,
+    "text": "Installer level → Test programs → Check programs → P.00 Purging – – – Yes, No – P.01 Maximum load – – – Yes, No – P.02 Minimum load"
+   },
+   {
+    "page": 48,
+    "text": "P.01 Maximum load After successful ignition, the product is operated at maximum heat input. P.02 Minimum load After successful ignition, the product is operated at minimum heat input."
+   },
+   {
+    "page": 24,
+    "text": "▶ End the check programme P.01. ▶ Allow the boiler to cool down by allowing pump overrun to operate for a minimum of two minutes."
+   }
+  ]
+ }
 }

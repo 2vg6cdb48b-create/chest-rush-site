@@ -200,5 +200,26 @@
   "Manual prints GC numbers with spaces (41 397 95); written here with hyphens to match the app.",
   "Manual gives no CO2 % range and no CO ppm limit; only the 0.004 CO/CO2 ratio in the servicing schedule.",
   "Fault frame 70 flowchart wording was read from extracted text; checks are summarised."
- ]
+ ],
+ "fire": {
+  "found": false,
+  "pdfPage": 35,
+  "ref": "Servicing schedule, gas analyser check (step 12), page 35 (PDF page 35)",
+  "max": [],
+  "min": [],
+  "exit": [],
+  "notes": [
+   "The manual gives no way to force maximum or minimum rate; it only says to check the gas rate after 10 minutes with the boiler at full output, and calls the flue gas analyser check an optional test with a CO/CO2 limit of 0.004"
+  ],
+  "quotes": [
+   {
+    "page": 34,
+    "text": "Operate the boiler for 10 minutes. Check the boiler"
+   },
+   {
+    "page": 35,
+    "text": "terminal if access is possible (optional test). For correct boiler operation, the CO/CO2 content of the flue"
+   }
+  ]
+ }
 }

@@ -652,5 +652,50 @@
   "CO2 tolerance '± 0.4' is printed under the CO2 figures; the ranges in notes are simple arithmetic from it.",
   "Commissioning flow chart prints the ratio as 'CO2 ratio< 0.004'.",
   "LPG GC numbers not included (NG only)."
- ]
+ ],
+ "fire": {
+  "found": true,
+  "pdfPage": 46,
+  "ref": "6.5 Chimney sweep mode, page 46 (PDF page 46)",
+  "max": [
+   "Press and hold the ok (chimney sweeper) key for 5 seconds",
+   "When the countdown is completed and 'Chimney sweep' is displayed, press the ok key",
+   "Confirm the query with 'Yes'",
+   "Set maximum rated output with the increase/decrease (navigation) keys",
+   "The value is accepted after 2 seconds and marked with a tick"
+  ],
+  "min": [
+   "Press and hold the ok (chimney sweeper) key for 5 seconds",
+   "When the countdown is completed and 'Chimney sweep' is displayed, press the ok key",
+   "Confirm the query with 'Yes'",
+   "Set minimum rated output with the increase/decrease (navigation) keys",
+   "The value is accepted after 2 seconds and marked with a tick"
+  ],
+  "exit": [
+   "Press the ok key or the return/back key",
+   "Otherwise the appliance returns to normal operation after 30 minutes"
+  ],
+  "notes": [
+   "You have 30 minutes to take measurements",
+   "The appliance runs both the central heating and hot water circuits: run water through the hot water circuit so it does not overheat"
+  ],
+  "quotes": [
+   {
+    "page": 45,
+    "text": "[4] ok key: Save settings, Chimney sweeper key: press 5 s for chimney sweeper mode"
+   },
+   {
+    "page": 46,
+    "text": "In chimney sweep mode the rated output of the appliance can be selected. Ā Press the ok key when the countdown is completed and Chimney sweep is displayed. Ā Confirm the query with Yes. Ā Set the desired rated output using the c or the d keys. The value is accepted after 2 seconds and marked with a tick. Ā To exit the chimney sweep mode, press the ok key or the d key."
+   },
+   {
+    "page": 46,
+    "text": "You have 30 minutes to take your measurements or to make your Ā Unscrew the screw on the test point for the gas supply pressure and settings. After this time the appliance returns to normal operation."
+   },
+   {
+    "page": 46,
+    "text": "running in the chimney sweep mode, the appliance will operate both the central heating and the domestic hot water circuits. This is to allow sufficient time for this part of the commissioning procedure. It will be necessary to run water through the domestic hot water circuit to ensure that the appliance will not overheat whilst in chimney sweep mode."
+   }
+  ]
+ }
 }

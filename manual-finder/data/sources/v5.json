@@ -303,5 +303,51 @@
   "The app lists GC 47-044-88 as 'pro 24' only; the 28 NG (47-044-89) and 30 (47-044-52) are in addGc. 28 LPG (47-044-90) left out (LPG).",
   "No minimum gas rate in m³/h is printed.",
   "Fault table for the pro 30 manual was not separately extracted."
- ]
+ ],
+ "fire": {
+  "found": true,
+  "pdfPage": 26,
+  "ref": "8.3 Calling up the installer level, page 26 (PDF page 26); 9.5 Using check programmes, page 28 (PDF page 28); E Check programmes – Overview, page 48 (PDF page 48)",
+  "max": [
+   "Press the two buttons shown in the manual (\"i\") at the same time; S.xx appears in the display",
+   "Press the button shown in the manual to access the installer level; \"Code\" and \"--\" appear",
+   "Set the code value 17 and confirm",
+   "Press the button shown in the manual to access the check programmes (P)",
+   "Select check programme P.01 (Maximum load) and confirm",
+   "Turn up the room thermostat so maximum heat can be dissipated into the heating system"
+  ],
+  "min": [
+   "Press the two buttons shown in the manual (\"i\") at the same time; S.xx appears in the display",
+   "Press the button shown in the manual to access the installer level; \"Code\" and \"--\" appear",
+   "Set the code value 17 and confirm",
+   "Press the button shown in the manual to access the check programmes (P)",
+   "Select check programme P.02 (Minimum load) and confirm"
+  ],
+  "exit": [
+   "Press the button shown in the manual to cancel a setting or exit the installer level"
+  ],
+  "notes": [
+   "Only call up the installer level if you are a competent person",
+   "Wait at least five minutes until the product reaches its operating temperature before measuring CO2 and CO/CO2",
+   "P.01/P.02 operate the product at maximum/minimum heat input after successful ignition"
+  ],
+  "quotes": [
+   {
+    "page": 26,
+    "text": "1. Only call up the installer level if you are a competent person. 2. Press and (\"i\") at the same time. ◁ S.xx appears in the display (current unit status). 3. Press to access the installer level. ◁ Code and -- appear in the display. 4. Set the value 17 (code) and confirm by pressing ."
+   },
+   {
+    "page": 26,
+    "text": "5. Press to access the check programmes (P) and the fault codes (F) and to return to the diagnostics codes (D). 6. Use or to set the required value and confirm by pressing . 7. Confirm by pressing ( ). 8. Press to cancel a setting or exit the installer level."
+   },
+   {
+    "page": 48,
+    "text": "P.01 Maximum load After successful ignition, the product is operated at maximum heat input. P.02 Minimum load After successful ignition, the product is operated at minimum heat input."
+   },
+   {
+    "page": 30,
+    "text": "1. Start up the product with the check programme P.01. 7. In addition, ensure that maximum heat can be dissip- 2. Wait at least five minutes until the product reaches its ated into the heating system by turning up the room operating temperature."
+   }
+  ]
+ }
 }

@@ -172,5 +172,46 @@
   "Manual gives no CO2 % range and no service-section CO ppm limit; only the CO/CO2 ratio (0.004) in servicing and 350 ppm / 0.0040 in the commissioning flowchart",
   "This is the January 2014 A12 edition hosted on inspectapedia (official Ideal document); a later edition may exist",
   "c0 meaning is inferred from Frame 81 wording ('after switching power on and c0 being shown, press reset'); fault chart only says 'RESET BOILER'. User guide codes are graphics and could not be read as text"
- ]
+ ],
+ "fire": {
+  "found": true,
+  "pdfPage": 62,
+  "ref": "Flowchart for CO level and combustion ratio check on commissioning, pages 62-63 (PDF page 62); see also 31 Commissioning and Testing, page 30",
+  "max": [
+   "Fully open a hot tap to maximum flow to set the boiler to maximum rate",
+   "Allow time for combustion to stabilise before inserting the analyser probe"
+  ],
+  "min": [
+   "Turn the CH temperature control knob to the 10 o'clock position",
+   "Create a CH demand: system controls calling for heat and the Mode knob in the Winter position",
+   "Within 3 seconds, turn the CH temperature knob fully clockwise, back to 10 o'clock, then fully clockwise again",
+   "Check 'S' is shown on the display: output is reduced to minimum"
+  ],
+  "exit": [
+   "The boiler stays at minimum rate for 5 minutes, then reverts to normal operation by itself"
+  ],
+  "notes": [
+   "Minimum rate lasts only 5 minutes",
+   "Do not insert the analyser probe while combustion is stabilising, to avoid flooding the sensor",
+   "Do not adjust the air/gas ratio valve: it is factory set"
+  ],
+  "quotes": [
+   {
+    "page": 30,
+    "text": "Set up the boiler to operate at maximum rate by"
+   },
+   {
+    "page": 62,
+    "text": "Turn the CH temperature control knob into the 10 O’clock position."
+   },
+   {
+    "page": 62,
+    "text": "Within an overall time of 3 seconds, turn the CH temperature control knob fully clockwise, back to 10 O’clock and then fully clockwise again."
+   },
+   {
+    "page": 62,
+    "text": "“S” will be shown on the display and the boiler output will be reduced to minimum 5. The boiler will remain at minimum rate for 5 minutes before reverting to normal operation"
+   }
+  ]
+ }
 }

@@ -198,5 +198,49 @@
   "No numeric fault codes in this manual (text display); 'Too Many Restarts' has no check procedure",
   "Manual gives no burner gasket replacement instruction in the servicing text",
   "No service-section CO ppm limit; CO2 limits come from the General Data table (±0.7 tolerance as printed)"
- ]
+ ],
+ "fire": {
+  "found": true,
+  "pdfPage": 36,
+  "ref": "2.31 Menu Operation and 2.32 Setting Maximum and Minimum Rates, page 36 (PDF page 36)",
+  "max": [
+   "Press the Menu button",
+   "Scroll down the menu with the Down button to Maximum DHW Rate",
+   "Press Enter to select it",
+   "Check the display shows Maximum DHW Rate with target and actual fan speed and time remaining"
+  ],
+  "min": [
+   "Press the Menu button",
+   "Scroll down the menu with the Down button to Minimum Rate",
+   "Press Enter to select it",
+   "Check the display shows Minimum Rate with target and actual fan speed and time remaining"
+  ],
+  "exit": [
+   "Press Exit",
+   "Otherwise the boiler runs at the selected rate for 10 minutes"
+  ],
+  "notes": [
+   "Maximum DHW Rate runs for 10 minutes as long as there is sufficient cooling load",
+   "Minimum Rate: if the return temperature is under 40°C the fan runs for 30 s at maximum rate, then ramps down over 60 s to minimum",
+   "If the return temperature is above 40°C the fan ramps down over 60 s to minimum rate"
+  ],
+  "quotes": [
+   {
+    "page": 36,
+    "text": "The installer should scroll down the menu and press enter to select the desired option. Menu Service Contact Name Service Phone Number Change Service Time Exit Down Enter"
+   },
+   {
+    "page": 36,
+    "text": "2.32 SETTING MAXIMUM AND MINIMUM RATES Maximum DHW and Minimum Rate can be accessed through the menu option."
+   },
+   {
+    "page": 36,
+    "text": "The boiler will run at Maximum DHW Rate for The boiler will run at Minimum Rate for 10mins 10mins as long as there is sufficient cooling load"
+   },
+   {
+    "page": 36,
+    "text": "If the return temperature is under 40°C then the fan will run for 30s at maximum rate before ramping down over 60s to minimum rate. If the return temperature is above 40°C then the fan will ramp down over 60s to minimum rate."
+   }
+  ]
+ }
 }

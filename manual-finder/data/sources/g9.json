@@ -219,5 +219,22 @@
   "Micron 100FF and 120FF also exist (listed on dhsspares) but are not covered here.",
   "LED table is an image; read from a rendered page (5-point star = slow flash, 8-point = fast flash). Same table checked in the 30FF and 80FF manuals. Reviewer should confirm.",
   "Fault table gives conditions only; per-code checks mostly not stated."
- ]
+ ],
+ "fire": {
+  "found": false,
+  "pdfPage": 20,
+  "ref": "8 Servicing, Products of Combustion Check, page 20 (PDF page 20)",
+  "max": [],
+  "min": [],
+  "exit": [],
+  "notes": [
+   "The manual gives no way to force maximum or minimum rate; for a combustion reading it only says to connect the analyser to the sampling point on top of the inner casing and operate the boiler"
+  ],
+  "quotes": [
+   {
+    "page": 20,
+    "text": "NOTE: To obtain a products of combustion reading, remove the cap from the sampling point, located on top of the inner casing, see diagram 8.1. Connect the analyser tube onto the nipple. CLEAR AIR Switch on the electrical supply and gas supply then operate the"
+   }
+  ]
+ }
 }

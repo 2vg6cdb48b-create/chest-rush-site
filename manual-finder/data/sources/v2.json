@@ -507,5 +507,50 @@
   "A newer revision 0020308118_07 (21.08.2026) is linked from Vaillant's product page. Spot-checked: same 350 ppm, gas pressure and gas rates, but its fault table has more codes. This file uses _05 (the app's link).",
   "O2 limits are only drawn as graphs; no CO2 set value is given.",
   "No minimum gas rate in m³/h; only min heat input in kW."
- ]
+ ],
+ "fire": {
+  "found": true,
+  "pdfPage": 39,
+  "ref": "8.9 Running the chimney sweep mode (combustion analysis), page 39 (PDF page 39)",
+  "max": [
+   "Press the button shown in the manual",
+   "Press the chimney sweep button shown in the manual, or go to MENU → SETTINGS → Chimney sweep mode",
+   "Select 'Max. DHW heat input'",
+   "Confirm with the button shown in the manual",
+   "Wait until the status changes from S.093 to S.004, S.014 or S.024 before measuring"
+  ],
+  "min": [
+   "Press the button shown in the manual",
+   "Press the chimney sweep button shown in the manual, or go to MENU → SETTINGS → Chimney sweep mode",
+   "Select 'Min. heat input'",
+   "Confirm with the button shown in the manual",
+   "Wait until the status changes from S.093 to S.004, S.014 or S.024 before measuring"
+  ],
+  "exit": [
+   "Chimney sweep mode runs for 15 minutes",
+   "Cancel it at any time with the button shown in the manual"
+  ],
+  "notes": [
+   "Do not take measurements while S.093 (calibration) is displayed",
+   "'Adjustable heat load' can also be selected and set"
+  ],
+  "quotes": [
+   {
+    "page": 39,
+    "text": "2. Press or navigate to MENU → SETTINGS → Chim- ney sweep mode."
+   },
+   {
+    "page": 39,
+    "text": "3. To carry out the combustion analysis, select one of the Check this list before power on and first commissioning. following heat loads: – Adjustable heat load Num- Check Yes – Max. DHW heat input ber (✓) – Min. heat input"
+   },
+   {
+    "page": 39,
+    "text": "The chimney sweep mode runs for 15 minutes. It can be cancelled at any time by"
+   },
+   {
+    "page": 39,
+    "text": "Only start a measurement once the product enables the measurement. The measurement is enabled when 1. Call up the installer level. (→ Section 8.2) the status switches from S.093 to S.004, S.014 or 2. Navigate to the Test modes → Actuator test menu S.024. Do not carry out any measurements if S.093"
+   }
+  ]
+ }
 }

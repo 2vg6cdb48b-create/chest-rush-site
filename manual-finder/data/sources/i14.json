@@ -189,5 +189,26 @@
   "Used the November 2010 edition (UIN 206025 A02) hosted on heatingspareparts.com; the app's linked February 2019 edition (UIN 215353 A08, S15-S30 naming) is on idealboilers.com which cannot be reached here. The 2019 edition likely adds the Benchmark CO flowchart (350 ppm / 0.0040 commissioning limits as in other Logic manuals) but this was NOT verified for this model, so no commissioning CO row is given.",
   "Manual gives no CO2 % range and no CO ppm figure; only the 0.004 servicing ratio.",
   "Gas rates are given in l/s and ft3/h only (no m3/h)."
- ]
+ ],
+ "fire": {
+  "found": false,
+  "pdfPage": 31,
+  "ref": "34 Commissioning and testing (General), page 31 (PDF page 31)",
+  "max": [],
+  "min": [],
+  "exit": [],
+  "notes": [
+   "The manual only says to 'set up the boiler to operate at maximum rate' for the gas inlet pressure check, without saying how, and gives no minimum-rate procedure; it states no measurement of the combustion is necessary at commissioning"
+  ],
+  "quotes": [
+   {
+    "page": 31,
+    "text": "data plate. No measurement of the combustion is necessary. Do not adjust the air/gas ratio valve."
+   },
+   {
+    "page": 31,
+    "text": "Set up the boiler to operate at maximum rate. With the boiler operating in the"
+   }
+  ]
+ }
 }

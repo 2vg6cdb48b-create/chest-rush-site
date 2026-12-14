@@ -196,5 +196,47 @@
   "No CO ppm limit in the servicing section; the 350 ppm limit is from the Benchmark commissioning flowchart (pages 62-63).",
   "No part numbers printed in the manual.",
   "Review: app entry renamed to Logic Max System2 to match this manual, and its GC numbers added."
- ]
+ ],
+ "fire": {
+  "found": true,
+  "pdfPage": 34,
+  "ref": "2.30 Maximum and Minimum Rates, page 34 (PDF page 34)",
+  "max": [
+   "Press 'Menu'",
+   "Scroll down the menu to 'Maximum Rate'",
+   "Press 'Enter' to select it"
+  ],
+  "min": [
+   "Press 'Menu'",
+   "Scroll down the menu to 'Minimum Rate'",
+   "Press 'Enter' to select it"
+  ],
+  "exit": [
+   "Press 'Exit'",
+   "Otherwise the boiler runs at the selected rate for 10 minutes ('Time remaining' is shown)"
+  ],
+  "notes": [
+   "Maximum rate only holds as long as there is sufficient cooling load",
+   "At minimum, if the return temperature is under 40°C the fan runs for 30s at maximum before ramping down over 60s",
+   "Check the inlet gas pressure with the boiler at maximum rate (page 31)"
+  ],
+  "quotes": [
+   {
+    "page": 34,
+    "text": "The user should scroll down the menu and press enter to select the desired option."
+   },
+   {
+    "page": 34,
+    "text": "Maximum and Minimum Rate can be accessed through the menu option."
+   },
+   {
+    "page": 34,
+    "text": "The boiler will run at Maximum Rate for 10mins as The boiler will run at Minimum Rate for 10mins long as there is sufficient cooling load"
+   },
+   {
+    "page": 34,
+    "text": "If the return temperature is under 40°C then the fan will run for 30s at maximum rate before ramping down over 60s to minimum rate."
+   }
+  ]
+ }
 }

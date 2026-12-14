@@ -192,5 +192,46 @@
   "This boiler shows text fault messages, not numeric codes; the 'code' field holds the message name. 'No CH operation', 'No DHW operation' and 'No display' charts also exist (4.11-4.13).",
   "No CO ppm limit in the servicing section; the 350 ppm limit is from the Benchmark commissioning flowchart.",
   "No part numbers printed in the manual."
- ]
+ ],
+ "fire": {
+  "found": true,
+  "pdfPage": 34,
+  "ref": "2.30 Maximum and Minimum Rates, page 34 (PDF page 34)",
+  "max": [
+   "Open the menu",
+   "Scroll down the menu to 'Maximum Rate' and press Enter",
+   "The display shows 'Maximum Rate' with target and actual fan speed and time remaining"
+  ],
+  "min": [
+   "Open the menu",
+   "Scroll down the menu to 'Minimum Rate' and press Enter",
+   "The display shows 'Minimum Rate' with target and actual fan speed and time remaining"
+  ],
+  "exit": [
+   "Press 'Exit'",
+   "Otherwise the boiler runs at the selected rate for 10 minutes"
+  ],
+  "notes": [
+   "Maximum rate runs for 10 minutes as long as there is sufficient cooling load",
+   "At minimum rate, if the return temperature is under 40°C the fan runs for 30 s at maximum before ramping down over 60 s to minimum"
+  ],
+  "quotes": [
+   {
+    "page": 34,
+    "text": "The menu option contains a list of attributes that informs the user about the operating state of the boiler. The user should scroll down the menu and press enter to select the desired option."
+   },
+   {
+    "page": 34,
+    "text": "2.30 MAXIMUM AND MINIMUM RATES Maximum and Minimum Rate can be accessed through the menu option. Maximum Rate Minimum Rate Target Fan Speed: 6800rpm Target Fan Speed: 1400rpm Actual Fan Speed: 6800rpm Actual Fan Speed: 1400rpm Time remaining: 10 mins Time remaining: 10 mins Exit Exit Press Press"
+   },
+   {
+    "page": 34,
+    "text": "The boiler will run at Maximum Rate for 10mins as The boiler will run at Minimum Rate for 10mins long as there is sufficient cooling load"
+   },
+   {
+    "page": 34,
+    "text": "If the return temperature is under 40°C then the fan will run for 30s at maximum rate before ramping down over 60s to minimum rate."
+   }
+  ]
+ }
 }

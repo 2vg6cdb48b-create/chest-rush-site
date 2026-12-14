@@ -773,5 +773,46 @@
   "This manual is the GR2300iW (GC 47-800-26 to -29, matching the app). The later GR2301iW (2023) has its own manual; added as w21.",
   "Minimum gas rate is not stated in the manual.",
   "Manual gives no CO/CO2 ratio in the service section; the 0.004 figure is the commissioning flow-chart value."
- ]
+ ],
+ "fire": {
+  "found": true,
+  "pdfPage": 48,
+  "ref": "6.5 Chimney sweep mode (6.5.1 to 6.5.3), page 48 (PDF page 48)",
+  "max": [
+   "Open a hot water outlet if needed, so the appliance does not shut down on high temperature during testing",
+   "Press the ok button for at least 5 seconds",
+   "The appliance enters chimney sweep mode at maximum output; the display shows 100% alternating with the flow temperature"
+  ],
+  "min": [
+   "With the appliance already in chimney sweep mode at maximum output, press the decrease arrow key",
+   "The display shows the minimum percentage alternating with the flow temperature",
+   "Allow about 30 to 35 seconds for it to ramp down, then let it stabilise at minimum output"
+  ],
+  "exit": [
+   "Press the ok button to return to normal operation",
+   "If left in chimney sweep mode the control returns to normal operation after 30 minutes"
+  ],
+  "notes": [
+   "Chimney sweep mode lasts 30 minutes, then the appliance returns to normal operation",
+   "Keep heat transfer available by opening radiator valves and zone valves; a hot water tap can also be opened"
+  ],
+  "quotes": [
+   {
+    "page": 48,
+    "text": "▶ A hot water outlet can be opened to prevent the appliance from shutting down due to high temperature during testing. ▶ Press the ok button for at least 5 seconds. – The appliance enters chimney sweep mode and automatically 1 2 enters maximum output. – The display shows the maximum percentage of the power 100% alternating with the flow temperature."
+   },
+   {
+    "page": 48,
+    "text": "▶ Press the  button to set the appliance to minimum output. – The display shows the minimum percentage of the power alternating with the flow temperature. 0010035320-001 – The appliance will take approximately 30 to 35 seconds to ramp down to minimum output. Fig. 63 Checking the gas supply pressure (above: SIT valve, below: – Allow the appliance to stabilise at minimum output."
+   },
+   {
+    "page": 48,
+    "text": "▶ Press the ok button and the appliance will return to normal operation. ▶ Open the gas isolator and switch on the appliance. – If left in the chimney sweep mode the control will return to normal ▶ Ensure that there is heat transfer by opening the radiator valves and operation after 30 minutes. any zone valves fitted. A hot water tap can also be opened for additional heat transfer."
+   },
+   {
+    "page": 46,
+    "text": "[7]  key: To navigate through menus and decrease settings"
+   }
+  ]
+ }
 }

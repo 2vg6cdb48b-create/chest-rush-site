@@ -5,6 +5,10 @@ Each source file holds the figures for one boiler range, taken from its official
 installation and servicing manual, with page references and verbatim quotes so they
 can be checked. The app only gets what it shows (no quotes).
 
+`fire` is how to force the boiler to maximum rate (high fire) and minimum rate (low fire)
+for combustion analysis, and how to leave that mode: steps for max, min and exit, notes,
+the PDF page to open the manual at, and verbatim quotes.
+
 Also applies `new` (a range not yet in the index) and `addGc` (natural gas GC numbers
 from the manual that the index is missing) to the data block in index.html.
 
@@ -64,6 +68,21 @@ def build_one(d, errors):
     if faults:
         out['F'] = faults
         out['FR'] = d.get('faultsRef', '')
+    H = d.get('fire')
+    if H:
+        p = H.get('pdfPage')
+        if p is not None and not (isinstance(p, int) and p > 0):
+            errors.append(f'{i}: fire.pdfPage must be a positive whole number, got {p!r}')
+            p = None
+        if H.get('found'):
+            if not H.get('max') and not H.get('min'):
+                errors.append(f'{i}: fire found but no max or min steps')
+            if not H.get('quotes'):
+                errors.append(f'{i}: fire found but no quotes from the manual')
+            out['H'] = {'page': p, 'ref': H.get('ref', ''), 'max': H.get('max') or [], 'min': H.get('min') or [],
+                        'exit': H.get('exit') or [], 'notes': H.get('notes') or []}
+        else:
+            out['H'] = {'page': p, 'ref': H.get('ref', ''), 'none': (H.get('notes') or [NA])[0]}
     if out and 'm' not in out:
         errors.append(f'{i}: figures given but no https manual url')
     return out

@@ -184,5 +184,48 @@
   "This 2013 edition gives no CO2 or CO ppm limits and says no combustion measurement is needed on commissioning; only the CO/CO2 ratio 0.004 in servicing. Do not substitute Vogue Max or Gen2 figures.",
   "Copy hosted on dhsspares.co.uk (official Ideal document, UIN 208548 A04); could not find this edition on idealheating.com.",
   "No part numbers printed in this manual."
- ]
+ ],
+ "fire": {
+  "found": true,
+  "pdfPage": 38,
+  "ref": "39 Menu Operation: Service Mode Minimum Rate / Service Mode Maximum Rate, page 38 (PDF page 38)",
+  "max": [
+   "Make sure a CH demand is already present",
+   "Press ENTER to open the MENU",
+   "Press \"-\" until Service Mode Maximum Rate is shown",
+   "Press ENTER: the display shows Service Mode Maximum Rate with Fan Target and Fan Actual"
+  ],
+  "min": [
+   "Make sure a CH demand is already present",
+   "Press ENTER to open the MENU",
+   "Press \"-\" until Service Mode Minimum Rate is shown",
+   "Press ENTER: the display shows Service Mode Minimum Rate with Fan Target and Fan Actual"
+  ],
+  "exit": [
+   "Press EXIT twice to return to normal operation"
+  ],
+  "notes": [
+   "Gas rate will reduce as flow temperature approaches 80°C",
+   "Carry out the maximum rate check when the system is cool so the boiler is operating at maximum (commissioning, page 31)",
+   "Maximum rate in this mode is maximum heat output in central heating mode"
+  ],
+  "quotes": [
+   {
+    "page": 38,
+    "text": "This feature will run the burner at maximum rate. Note that Spark Generator and Gas Valve press ENTER and the a CH demand has to already be present for the feature to be following screen will be displayed. active. Gas rate will reduce as flow temperature approached 80oC. To activate the feature press ENTER and the following"
+   },
+   {
+    "page": 38,
+    "text": "This feature will run the burner at minimum rate. Note that a To view the efficiency level of the boiler press ENTER and the CH demand has to already be present for the feature to be"
+   },
+   {
+    "page": 38,
+    "text": "Press “-” until the following screen is displayed. MENU Press “-“ until the following screen is displayed."
+   },
+   {
+    "page": 38,
+    "text": "Press EXIT twice to return to normal operation. Press EXIT twice to return to normal operation."
+   }
+  ]
+ }
 }

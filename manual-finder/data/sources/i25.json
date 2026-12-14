@@ -194,5 +194,26 @@
   "Manual prints GC numbers with spaces (47 348 31); written here with hyphens to match the app.",
   "Manual gives no CO2 % range and no CO ppm limit; only the 0.004 CO/CO2 ratio in the servicing schedule. No commissioning combustion check figures in this 2008 edition.",
   "CH input is the same for all three sizes (24.4 kW max net); higher sizes only differ on DHW gas rate."
- ]
+ ],
+ "fire": {
+  "found": false,
+  "pdfPage": 36,
+  "ref": "44 Initial Lighting / 45 General Checks, page 36 (PDF page 36)",
+  "max": [],
+  "min": [],
+  "exit": [],
+  "notes": [
+   "No max/min (service) mode is described. The DHW checks only say that with the DHW thermostat at maximum and the furthest DHW tap fully open the boiler should be firing at maximum rate; no minimum-rate method is given and the service combustion check names no rate."
+  ],
+  "quotes": [
+   {
+    "page": 36,
+    "text": "With the boiler firing, set the DHW thermostat knob (Y) to"
+   },
+   {
+    "page": 36,
+    "text": "Close all taps except the furthest one from the boiler and"
+   }
+  ]
+ }
 }

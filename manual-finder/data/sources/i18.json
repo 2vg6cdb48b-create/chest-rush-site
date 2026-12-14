@@ -208,5 +208,49 @@
   "This boiler shows text fault messages, not numeric codes (only 'Fd' for no water flow is named); the 'code' field holds the message name. 'No CH operation', 'No DHW operation' and 'No display' charts also exist (4.11-4.13).",
   "No CO ppm limit in the servicing section; the 350 ppm limit is from the Benchmark commissioning flowchart.",
   "No part numbers printed in the manual (the exploded-diagram key numbers are not part numbers)."
- ]
+ ],
+ "fire": {
+  "found": true,
+  "pdfPage": 40,
+  "ref": "2.36 Menu Operation and 2.37 Maximum and Minimum Rates, page 40 (PDF page 40)",
+  "max": [
+   "Press the Menu button",
+   "Scroll down the menu with the Down button to Maximum Rate",
+   "Press Enter to select it",
+   "Check the display shows Maximum Rate with target and actual fan speed and time remaining"
+  ],
+  "min": [
+   "Press the Menu button",
+   "Scroll down the menu with the Down button to Minimum Rate",
+   "Press Enter to select it",
+   "Check the display shows Minimum Rate with target and actual fan speed and time remaining"
+  ],
+  "exit": [
+   "Press Exit",
+   "Otherwise the boiler runs at the selected rate for 10 minutes"
+  ],
+  "notes": [
+   "Maximum Rate runs for 10 minutes as long as there is sufficient cooling load",
+   "Minimum Rate: if the return temperature is under 40°C the fan runs for 30 s at maximum rate, then ramps down over 60 s to minimum",
+   "If the return temperature is above 40°C the fan ramps down over 60 s to minimum rate"
+  ],
+  "quotes": [
+   {
+    "page": 40,
+    "text": "The user should scroll down the menu and press enter to select the desired option. Menu Service Contact Name Service Phone Number Change Service Time Exit Down Enter"
+   },
+   {
+    "page": 40,
+    "text": "2.37 MAXIMUM AND MINIMUM RATES Maximum and Minimum Rate can be accessed through the menu option."
+   },
+   {
+    "page": 40,
+    "text": "The boiler will run at Maximum Rate for 10 mins The boiler will run at Minimum Rate for 10mins as long as there is sufficient cooling load"
+   },
+   {
+    "page": 40,
+    "text": "If the return temperature is under 40°C then the fan will run for 30s at maximum rate before ramping down over 60s to minimum rate. If the return temperature is above 40°C then the fan will ramp down over 60s to minimum rate."
+   }
+  ]
+ }
 }

@@ -195,5 +195,51 @@
   "No part numbers printed in this manual.",
   "The app entry has no GC numbers; NG GC numbers from page 9 are in addGc.",
   "Review: CO 350 ppm relabelled commissioning (flowchart); CO/CO2 ratio labelled service (servicing schedule uses 0.004)."
- ]
+ ],
+ "fire": {
+  "found": true,
+  "pdfPage": 68,
+  "ref": "Section 6 Flue & integrity checks, Setting to Maximum Rate / Setting to Minimum Rate, page 68 (PDF page 68)",
+  "max": [
+   "Make sure the boiler is in normal operation with a heat demand",
+   "Hold the \"preheat\" and \"restart\" buttons together for more than 5s",
+   "The last 3 faults will be shown",
+   "When SH is shown, press \"restart\"",
+   "The burner will run for 10 minutes at maximum rate"
+  ],
+  "min": [
+   "Make sure the boiler is in normal operation with a heat demand",
+   "Hold the \"preheat\" and \"restart\" buttons together for more than 5s",
+   "The last 3 faults will be shown",
+   "When SH is shown, press \"preheat\"",
+   "When SL is shown, press \"restart\"",
+   "The burner will run for 10 minutes at minimum rate"
+  ],
+  "exit": [
+   "Press \"restart\" to exit Maximum Rate or Minimum Rate mode"
+  ],
+  "notes": [
+   "Maximum rate here is the DHW max. gas rate, operating in CH mode",
+   "Each mode runs the burner for 10 minutes",
+   "Measure CO and CO2 at maximum rate, then at minimum rate (servicing, page 37)"
+  ],
+  "quotes": [
+   {
+    "page": 68,
+    "text": "IMPORTANT: Ensure boiler is in normal operation with a heat demand before setting Maximum / Minimum rate function."
+   },
+   {
+    "page": 68,
+    "text": "*Setting to Maximum Rate (DHW max. gas rate, operating in CH mode): 1. Hold “preheat” & “restart” buttons together for more than 5s 2. Last 3 faults will be shown 3. SH shown, press “restart” 4. Burner will run for 10 minutes at maximum rate. 5. Press “restart” to exit Maximum Rate mode."
+   },
+   {
+    "page": 68,
+    "text": "*Setting to Minimum Rate: 1. Hold “preheat” & “restart” buttons together for more than 5s 2. Last 3 faults will be shown 3. SH shown, press “preheat” 4. SL shown, press “restart” 5. Burner will run for 10 minutes at minimum rate. 6. Press “restart” to exit Minimum Rate mode."
+   },
+   {
+    "page": 37,
+    "text": "CO2 at maximum rate. To set the boiler to Maximum and Minimum"
+   }
+  ]
+ }
 }

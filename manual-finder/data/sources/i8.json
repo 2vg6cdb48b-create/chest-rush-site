@@ -237,5 +237,43 @@
   "No part numbers printed in this edition.",
   "The app entry has no GC numbers; the four NG GC numbers from page 9 are in addGc.",
   "Review: CO 350 ppm relabelled commissioning (flowchart); CO/CO2 ratio labelled service (servicing schedule uses 0.004)."
- ]
+ ],
+ "fire": {
+  "found": true,
+  "pdfPage": 43,
+  "ref": "Menu Operation cont'd: Service Mode Minimum Rate / Service Mode Maximum Rate, page 43 (PDF page 43)",
+  "max": [
+   "Make sure a heat demand is present",
+   "Press MENU",
+   "Press the scroll button shown in the manual until SERVICE MODE is shown, then press SELECT",
+   "Choose MAXIMUM CH RATE and press SELECT"
+  ],
+  "min": [
+   "Make sure a CH demand is present",
+   "Press MENU",
+   "Press the scroll button shown in the manual until SERVICE MODE is shown, then press SELECT",
+   "Choose MINIMUM CH RATE and press SELECT"
+  ],
+  "exit": [
+   "Press EXIT to end manually, otherwise operation ends automatically after 10 minutes"
+  ],
+  "notes": [
+   "Run maximum rate when the system is cool; gas rate reduces as the flow temperature approaches 80ºC",
+   "The feature only works if a heat (CH) demand is already present"
+  ],
+  "quotes": [
+   {
+    "page": 36,
+    "text": "Set up the boiler to operate at maximum rate by referring to page 43, Service Mode Maximum Rate. This mode will operate the boiler at maximum heat output. To ensure the boiler is operating at maximum this must be carried out when the system is cool."
+   },
+   {
+    "page": 43,
+    "text": "minimum rate. Note that a CH demand maximum rate. Note that a heat demand"
+   },
+   {
+    "page": 43,
+    "text": "SERVICE MODE MAXIMUM CH RATE FAN TARGET 73% FAN ACTUAL 73% TIME LEFT 15 min EXIT Operation will end automatically after 10 mins or press EXIT to end manually."
+   }
+  ]
+ }
 }

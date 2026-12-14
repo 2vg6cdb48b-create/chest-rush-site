@@ -638,5 +638,50 @@
   "CO2 tolerance '± 0.4' is printed under the CO2 figures; the ranges in notes are simple arithmetic from it.",
   "LPG GC numbers not included (NG only).",
   "Older range (superseded by 8000+); manual edition as served by worcester-bosch.co.uk."
- ]
+ ],
+ "fire": {
+  "found": true,
+  "pdfPage": 45,
+  "ref": "6.4 Chimney sweep mode, page 45 (PDF page 45)",
+  "max": [
+   "Press and hold the ok (chimney sweeper) key for 5 seconds",
+   "When the countdown is completed and 'Chimney sweep' is displayed, press the ok key",
+   "Confirm the query with 'Yes'",
+   "Set maximum rated output with the increase/decrease (navigation) keys",
+   "The value is accepted after 2 seconds and marked with a tick"
+  ],
+  "min": [
+   "Press and hold the ok (chimney sweeper) key for 5 seconds",
+   "When the countdown is completed and 'Chimney sweep' is displayed, press the ok key",
+   "Confirm the query with 'Yes'",
+   "Set minimum rated output with the increase/decrease (navigation) keys",
+   "The value is accepted after 2 seconds and marked with a tick"
+  ],
+  "exit": [
+   "Press the ok key or the return/back key",
+   "Otherwise the appliance returns to normal operation after 15 minutes"
+  ],
+  "notes": [
+   "You have 15 minutes to take measurements",
+   "Set external controls so the appliance does not overheat: turn on external controls, set TRVs to maximum, programmer continuously ON and room thermostat to maximum"
+  ],
+  "quotes": [
+   {
+    "page": 44,
+    "text": "[4] ok key: Save settings, Chimney sweeper key (Service Engineer ▶ Turn on the water main and open the system valves. function): press 5 s for chimney sweeper mode"
+   },
+   {
+    "page": 45,
+    "text": "Press the ok key when the countdown is completed and Chimney sweep is displayed. ▶ Confirm the query with Yes. ▶ Set the desired rated output using the  or the  keys. The value is accepted after 2 seconds and marked with a tick. ▶ To exit the chimney sweep mode, press the ok key or the d key."
+   },
+   {
+    "page": 45,
+    "text": "You have 15 minutes to take your measurements or to make your settings. After this time the appliance returns to normal operation."
+   },
+   {
+    "page": 45,
+    "text": "Turn on any external controls. ▶ Set the thermostatic radiator controls to maximum temperature. ▶ Set the clock/programmer to continuously ON and the room thermostat to maximum temperature."
+   }
+  ]
+ }
 }
