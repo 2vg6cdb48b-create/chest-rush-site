@@ -221,5 +221,50 @@
   "GC numbers 41-750-88 to 41-750-91 in the app match this Gen2 manual (page 9). The first-generation Vogue System (GC 41-750-53 to 41-750-56, UIN 208549) is a different manual and not covered here.",
   "Figures and servicing/fault content are the same as the Vogue Max System manual (checked page by page).",
   "Review: CO 350 ppm relabelled commissioning (flowchart); CO/CO2 ratio labelled service (servicing schedule uses 0.004)."
- ]
+ ],
+ "fire": {
+  "found": true,
+  "pdfPage": 43,
+  "ref": "Section 2 Installation, Menu operation: Service mode minimum rate / Service mode maximum rate, page 43 (PDF page 43)",
+  "max": [
+   "Make sure a heat demand is already present",
+   "Press MENU",
+   "Press the scroll button shown in the manual until SERVICE MODE is shown, then press SELECT",
+   "Move to MAXIMUM CH RATE using the button shown in the manual and press SELECT",
+   "The display shows SERVICE MODE MAXIMUM CH RATE with FAN TARGET, FAN ACTUAL and TIME LEFT"
+  ],
+  "min": [
+   "Make sure a CH demand is already present",
+   "Press MENU",
+   "Press the scroll button shown in the manual until SERVICE MODE is shown, then press SELECT",
+   "With MINIMUM CH RATE shown, press SELECT",
+   "The display shows SERVICE MODE MINIMUM CH RATE with FAN TARGET, FAN ACTUAL and TIME LEFT"
+  ],
+  "exit": [
+   "Press EXIT to end manually, or operation ends automatically after 10 mins"
+  ],
+  "notes": [
+   "Carry out the maximum rate check when the system is cool so the boiler is operating at maximum",
+   "Gas rate will reduce as flow temperature approaches 80ºC",
+   "Measure CO and CO2 at maximum rate, then repeat at minimum rate (servicing, page 46)"
+  ],
+  "quotes": [
+   {
+    "page": 36,
+    "text": "Set up the boiler to operate at maximum rate by referring to page 43, Service Mode Maximum Rate. This mode will operate the boiler at maximum heat output. To ensure the boiler is operating at maximum this must be carried out when the system is cool."
+   },
+   {
+    "page": 43,
+    "text": "minimum rate. Note that a CH demand maximum rate. Note that a heat demand"
+   },
+   {
+    "page": 43,
+    "text": "Operation will end automatically after 10 mins or press EXIT to end manually."
+   },
+   {
+    "page": 43,
+    "text": "to be active. To activate the feature press to be active. Gas rate will reduce as following screen be displayed. MENU and the following screen will be flow temperature approaches 80ºC."
+   }
+  ]
+ }
 }

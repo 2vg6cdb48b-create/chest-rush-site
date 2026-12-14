@@ -297,5 +297,48 @@
   "No minimum gas rate in m³/h.",
   "Spare part numbers are for ecoTEC pro 24/28 only and the catalogue's VUW 246/3-3 / 286/3-3 type numbers are not printed in the installation manual; the mapping to the app's pro 24/28 is by name and date, so treat them as a pointer to check.",
   "Review: part numbers from the pro 24/28 spares catalogue dropped (matched by name only)."
- ]
+ ],
+ "fire": {
+  "found": true,
+  "pdfPage": 48,
+  "ref": "8.4 Test programs, page 48 (PDF page 48); also 9.7 Check CO2 content, page 51",
+  "max": [
+   "Switch the appliance on at 'Power ON' while pressing the '+' key for 5 seconds",
+   "The display shows 'P.0'",
+   "Press '+' until 'P.1' is shown (full load after successful ignition)",
+   "Press 'i' to operate the appliance and start the test program"
+  ],
+  "min": [
+   "Switch the appliance on at 'Power ON' while pressing the '+' key for 5 seconds",
+   "The display shows 'P.0'",
+   "Press '+' until 'P.2' is shown (minimum gas volume, ignition gas volume)",
+   "Press 'i' to operate the appliance and start the test program"
+  ],
+  "exit": [
+   "Press 'i' and '+' together to exit the test programs",
+   "Or press no key for 15 minutes"
+  ],
+  "notes": [
+   "Section 9.7 also gives 'Full load mode': press '+' and '-' together with the front cover removed",
+   "In full load mode, wait at least 5 minutes for the appliance to reach operating temperature"
+  ],
+  "quotes": [
+   {
+    "page": 48,
+    "text": "“Power ON” is turned on and the “+” key is pressed original position and alignment are retained. for 5 s. The display shows “P.0”. • Press the “+” key to start counting the test number 9.1 Safety instructions upwards. • Press the “i” to operate the appliance now and to Danger! start the test program."
+   },
+   {
+    "page": 48,
+    "text": "Press “i” and “+” simultaneously to exit the test pro- with the safety instructions below for your own grams. You can also exit the test programs by not safety and to avoid damage to the appliance! pressing any key for 15 minutes."
+   },
+   {
+    "page": 48,
+    "text": "P.1 Test program where the appliance is operated in full only an isolating switch remove the fuse from load after successful ignition the switch). P.2 Test program where the appliance is operated with minimum gas volume (ignition gas volume)"
+   },
+   {
+    "page": 51,
+    "text": "Remove the front cover. • Press the “+” and “-” keys simultaneously. The “Full load mode” is activated. • Wait at least 5 minutes until the appliance reaches its operating temperature."
+   }
+  ]
+ }
 }

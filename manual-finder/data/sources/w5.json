@@ -625,5 +625,50 @@
   "Service section gives no CO/CO2 ratio; the 0.004 figure is the commissioning flow-chart value.",
   "CO2 tolerance '± 0.4' is printed under the CO2 figures; the ranges in notes are simple arithmetic from it.",
   "One manual covers both 8000+ (C) and 8000+ Style (CB); same figures."
- ]
+ ],
+ "fire": {
+  "found": true,
+  "pdfPage": 45,
+  "ref": "6.4 Chimney sweep mode, page 45 (PDF page 45)",
+  "max": [
+   "Run water through the domestic hot water circuit so the appliance does not overheat",
+   "Press and hold the ok key (chimney sweeper key) for 5 s",
+   "When the countdown is completed and Chimney sweep is displayed, press the ok key",
+   "Confirm the query with Yes",
+   "Set maximum rated output using the up/down navigation keys (shown as 'c' and 'd' in the text); the value is accepted after 2 seconds and marked with a tick"
+  ],
+  "min": [
+   "With the appliance in chimney sweep mode, set minimum rated output using the up/down navigation keys",
+   "The value is accepted after 2 seconds and marked with a tick",
+   "Allow the appliance to stabilise at minimum output"
+  ],
+  "exit": [
+   "Press the ok key or the d key (Fig. 69 lists the d key as Return/back)",
+   "If left, the appliance returns to normal operation after 30 minutes"
+  ],
+  "notes": [
+   "You have 30 minutes to take measurements or make settings",
+   "In chimney sweep mode the appliance operates both the central heating and the domestic hot water circuits",
+   "Check CO and combustion ratio at maximum output and at minimum output in chimney sweep mode (flue gas analysis, page 49)",
+   "For the gas rate check, run at maximum output for at least 10 minutes before measuring at the gas meter (page 47)"
+  ],
+  "quotes": [
+   {
+    "page": 44,
+    "text": "[3] d key: Return/back [4] ok key: Save settings, Chimney sweeper key: press 5 s for chimney sweeper mode"
+   },
+   {
+    "page": 45,
+    "text": "Ā Press the ok key when the countdown is completed and Chimney hot water may briefly exceed the DHW set point if the CH sweep is displayed. temperature is set higher than the DHW temperature. If the CH Ā Confirm the query with Yes. temperature is changed to above 65 °C, it is advisable to fit a Ā Set the desired rated output using the c or the d keys."
+   },
+   {
+    "page": 45,
+    "text": "Ā To exit the chimney sweep mode, press the ok key or the d key. Adjustment with casing removed in chimney sweep mode"
+   },
+   {
+    "page": 49,
+    "text": "The CO and combustion ratio are checked; • In chimney sweep mode at maximum output. • In chimney sweep mode at minimum output."
+   }
+  ]
+ }
 }

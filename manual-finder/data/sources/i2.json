@@ -188,5 +188,34 @@
  "gaps": [
   "This 2012 edition (UIN 204978 A06, hosted on heatingspareparts.com) gives no CO ppm limit and no CO2 % range; only the 0.004 ratio in servicing. A later edition with a Benchmark CO flowchart may exist but was not found",
   "Part numbers are from 2012 and may be superseded"
- ]
+ ],
+ "fire": {
+  "found": true,
+  "pdfPage": 33,
+  "ref": "36 Commissioning and Testing, page 33 (PDF page 33)",
+  "max": [
+   "Open a hot tap to maximum flow to set the boiler to maximum rate"
+  ],
+  "min": [],
+  "exit": [],
+  "notes": [
+   "The manual gives this maximum rate set-up for checking the operational (working) gas inlet pressure; it gives no service mode and no way to force minimum rate",
+   "The combustion is factory set; the manual says do not adjust the air/gas ratio valve",
+   "For the combustion check (servicing, page 39) connect the analyser to the flue gas sampling point and measure CO and CO2; if the CO/CO2 ratio is greater than 0.004 after the checks listed, contact Ideal"
+  ],
+  "quotes": [
+   {
+    "page": 33,
+    "text": "Set up the boiler to operate maximum rate by opening hot tap to maximum"
+   },
+   {
+    "page": 33,
+    "text": "data plate. No measurement of the combustion is necessary. Do not adjust the air/gas ratio valve."
+   },
+   {
+    "page": 39,
+    "text": "10. Check combustion by connecting the flue gas analyser to the flue gas sampling point as shown in the diagram and measure CO & CO2."
+   }
+  ]
+ }
 }

@@ -646,5 +646,46 @@
   "Technical data gives no minimum gas rate in m³/h; min values given are the gas flow rates at the lowest setting in the 14.5.1 gas setting tables (l/min).",
   "Note: the 24 C gas setting table shows 43.4 l/min (about 2.60 m³/h) at 100% while the technical data table states 2.47 m³/h; both are as printed.",
   "Manual gives no CO/CO2 ratio in the service section; the 0.004 figure is the commissioning flow-chart value."
- ]
+ ],
+ "fire": {
+  "found": true,
+  "pdfPage": 44,
+  "ref": "6.5 Chimney sweep mode, page 44 (PDF page 44)",
+  "max": [
+   "Open radiator valves (and a hot tap if wanted) so heat can be dissipated",
+   "Press the chimney sweep button (C) for at least 5 seconds",
+   "The boiler goes to maximum output (100% shown alternating with flow temperature); allow 30 to 35 seconds to ramp up"
+  ],
+  "min": [
+   "While in chimney sweep mode at maximum, press the decrease button shown in the manual",
+   "Allow about 30 to 35 seconds to ramp down, then let it stabilise at minimum output"
+  ],
+  "exit": [
+   "Press the button shown in the manual at 6.5.3 (the gas pressure check on page 45 says press the ok button) to return to normal operation",
+   "Otherwise it returns to normal operation after 30 minutes"
+  ],
+  "notes": [
+   "You have 30 minutes in chimney sweep mode",
+   "Chimney sweep mode runs in central heating mode",
+   "Running a hot water tap alone does not guarantee maximum output on combi appliances"
+  ],
+  "quotes": [
+   {
+    "page": 44,
+    "text": "Press C for at least 5 seconds. – The appliance enters chimney sweep mode and automatically enters maximum output."
+   },
+   {
+    "page": 44,
+    "text": "button to set the appliance to minimum output."
+   },
+   {
+    "page": 44,
+    "text": "The appliance will take approximately 30 to 35 seconds to ramp"
+   },
+   {
+    "page": 45,
+    "text": "If pressure and gas rate are satisfactory press the ok button and the appliance will return to normal operation."
+   }
+  ]
+ }
 }

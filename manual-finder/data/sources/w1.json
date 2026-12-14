@@ -571,5 +571,48 @@
   "Minimum gas rate is not stated in the manual.",
   "Manual gives no CO/CO2 ratio in the service section; the 0.004 figure is the commissioning flow-chart value.",
   "30 C NG / 25 C NG Low NOx variant shares the 30 C figures (3.14/2.63 m³/h); it has no separate GC number in the manual."
- ]
+ ],
+ "fire": {
+  "found": true,
+  "pdfPage": 43,
+  "ref": "6.4 Chimney sweep mode, page 43 (PDF page 43); 6.4.3 Exiting chimney sweep mode, page 44",
+  "max": [
+   "Open a hot water outlet so the boiler does not shut down on high temperature",
+   "Press and hold the ok key for 5 seconds until 'Chimney sweep' is displayed",
+   "Press ok to confirm the alert message",
+   "The boiler goes to maximum output (100% shown alternating with flow temperature); allow 30 to 35 seconds to ramp up"
+  ],
+  "min": [
+   "While in chimney sweep mode at maximum, press the decrease button shown in the manual (10%)",
+   "Allow about 30 to 35 seconds to ramp down, then a further 30 seconds to stabilise"
+  ],
+  "exit": [
+   "Press ok or d to return to normal operation",
+   "Otherwise the boiler returns to normal operation after 15 minutes"
+  ],
+  "notes": [
+   "You have 15 minutes in chimney sweep mode; you can re-enter it if needed",
+   "Run enough hot water through the DHW circuit to stop the boiler overheating",
+   "Running a hot water tap alone does not guarantee maximum output on combi appliances",
+   "Status code 208 shows while the pump runs on after exiting"
+  ],
+  "quotes": [
+   {
+    "page": 43,
+    "text": "A hot water outlet must be opened to prevent the appliance from"
+   },
+   {
+    "page": 43,
+    "text": "Press the ok key for 5 seconds until Chimney sweep is displayed."
+   },
+   {
+    "page": 43,
+    "text": "button to set the appliance to minimum output."
+   },
+   {
+    "page": 44,
+    "text": "Press ok or d and the appliance will return to normal operation."
+   }
+  ]
+ }
 }

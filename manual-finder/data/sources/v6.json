@@ -346,5 +346,48 @@
   "No CO2 or O2 set values and no manufacturer CO figure are printed; the boiler self-monitors combustion. Only the Benchmark flow chart limits (350 ppm, 0.004) are given.",
   "The maintenance table says to check and if necessary adjust the CO2 (air ratio) but gives no target figure.",
   "The fault table gives possible causes only (no separate 'measure' column), so 'check' lists the possible causes."
- ]
+ ],
+ "fire": {
+  "found": true,
+  "pdfPage": 22,
+  "ref": "7.14.4 Calibrating the heat generator and measuring the CO/CO₂ content and gas flow in heating mode, page 22 (PDF page 22)",
+  "max": [
+   "Open the radiator thermostats so the maximum heat volume can be transferred (radiators should be cold)",
+   "Call up the installer level (code 17), then go to Menu → Installer level → Test programs → Check programs",
+   "Start check programme P.01: the boiler starts in heating mode (status S.01/S.02)",
+   "Wait: after about two minutes it goes to S.93 (calibration); do not measure during S.93",
+   "When it switches from S.93 to S.04 after about five to six minutes, measure CO/CO₂ and gas flow at maximum load within the next few minutes"
+  ],
+  "min": [
+   "End P.01, then start check programme P.02: the boiler starts in heating mode",
+   "Wait: after about two minutes it goes to S.93 (calibration); do not measure during S.93",
+   "When it switches permanently from S.93 to S.04 after about five to six minutes, measure CO/CO₂ and gas flow at minimum load within the next few minutes"
+  ],
+  "exit": [
+   "Use the button shown in the manual to end check programme P.01 or P.02"
+  ],
+  "notes": [
+   "Front casing must be installed and closed, and the flue pipe completely installed, during calibration and CO₂ measurement",
+   "If the flow temperature rises above 80 °C in the five to six minutes, the boiler does not reach S.04 and nothing can be measured: repeat, or use the domestic hot water mode procedure (7.14.4.1, page 23)",
+   "In domestic hot water mode, set DHW temperature to maximum, open draw-off points, and use P.01/P.02 the same way (status S.14 instead of S.04)"
+  ],
+  "quotes": [
+   {
+    "page": 22,
+    "text": "Start check programme P.01. ▶ Disconnect the product from the power mains. ◁ The heat generator starts in heating mode. ▶ You must not start up the boiler. ◁ The heat generator first switches between status Conditions: Gas flow pressure in the permissible range S.01 and status S.02. ◁ The heat generator switches to status S.93 after ▶ End the check programme P.01. approximately two minutes for"
+   },
+   {
+    "page": 22,
+    "text": "▶ If the heat generator switches from status S.93 to status calibration of the gas-air mixture. S.04 after approximately five to six minutes, calibration at maximum heat input is complete."
+   },
+   {
+    "page": 23,
+    "text": "In the next few minutes, measure the CO/CO₂ content 9. In the next few minutes, measure the CO/CO₂ content and the gas flow at maximum load. and the gas flow at minimum heat input. ▶ Use to end check programme P.01. 10. Use to end check programme P.02. ▶ Start check programme P.02."
+   },
+   {
+    "page": 23,
+    "text": "status S.93 to status S.04 after approximately five to six minutes, calibration at minimum load is com- Conditions: Room-sealed operation plete. ▶ Check whether the vacuum chamber has been closed ▶ In the next few minutes, measure the CO/CO₂ content tightly. and the gas flow at minimum load. ▶ Use to end check programme P.02."
+   }
+  ]
+ }
 }

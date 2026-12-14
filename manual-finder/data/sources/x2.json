@@ -811,5 +811,48 @@
   "Gas rates are 'relative to the max. load' (the 11 kW figure 1.88 m³/h equals the 19 kW figure, as the system boiler's DHW heat input is 17.8 kW for both); no minimum gas rate given. 'Natural gas E' taken as G20.",
   "Manual has no burner pressure/gas valve adjustment figures (electronic combustion control).",
   "Fault 'check' text is shortened from the manual's Measures column (notes left out)."
- ]
+ ],
+ "fire": {
+  "found": true,
+  "pdfPage": 62,
+  "ref": "Checking the combustion quality: Regulating to the upper/lower heating output, pages 62-63 (PDF page 62)",
+  "max": [
+   "Create a heat demand and make sure heat can be transferred",
+   "Press the button shown in the manual and OK together for about 4 s, then release",
+   "Use the arrow buttons shown in the manual to select 'b.6', then press OK",
+   "Set the value to '2' (Max. heating output), then press OK"
+  ],
+  "min": [
+   "Create a heat demand and make sure heat can be transferred",
+   "Press the button shown in the manual and OK together for about 4 s, then release",
+   "Use the arrow buttons shown in the manual to select 'b.6', then press OK",
+   "Set the value to '1' (Min. heating output), then press OK"
+  ],
+  "exit": [
+   "In b.6, set the value to 'OF' (off) and press OK",
+   "Exit the service menu by pressing the button shown in the manual and 'OK' together for 4 s (page 71)"
+  ],
+  "notes": [
+   "Allow about 50 s after the burner starts before testing emissions",
+   "The service menu exits automatically after 30 min (the manual does not say whether this ends b.6)"
+  ],
+  "quotes": [
+   {
+    "page": 62,
+    "text": "During commissioning, the combustion controller car- ries out an automatic calibration. Allow approx. 50 s after the burner has started before testing the emis- sions."
+   },
+   {
+    "page": 62,
+    "text": "and OK simultaneously for approx. 4 s, then"
+   },
+   {
+    "page": 62,
+    "text": "\"OF\" - off \"1\" - Min. heating output 6167586 \"2\" - Max. heating output"
+   },
+   {
+    "page": 71,
+    "text": "\" and \"OK\" simultaneously for 4 s. after 30 min."
+   }
+  ]
+ }
 }

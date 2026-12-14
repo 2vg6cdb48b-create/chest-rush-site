@@ -210,5 +210,51 @@
   "The idealboilers.com link in the app (222378-1) fails here; this is the newer A08 edition from idealheating.com product page.",
   "No part numbers printed in this edition.",
   "Review: CO 350 ppm relabelled commissioning (flowchart); CO/CO2 ratio labelled service (servicing schedule uses 0.004)."
- ]
+ ],
+ "fire": {
+  "found": true,
+  "pdfPage": 45,
+  "ref": "Menu Operation - cont'd: Service Mode Minimum Rate / Service Mode Maximum CH Rate, page 45 (PDF page 45); Service Mode Maximum DHW Rate on page 46",
+  "max": [
+   "Make sure a CH demand is already present",
+   "Press MENU",
+   "Press the scroll button shown in the manual until SERVICE MODE is shown, then press SELECT",
+   "Choose MAXIMUM CH RATE (or MAXIMUM DHW RATE) and press SELECT",
+   "The display shows SERVICE MODE MAXIMUM CH RATE with fan target, fan actual and time left"
+  ],
+  "min": [
+   "Make sure a CH demand is already present",
+   "Press MENU",
+   "Press the scroll button shown in the manual until SERVICE MODE is shown, then press SELECT",
+   "Choose MINIMUM CH RATE and press SELECT",
+   "The display shows SERVICE MODE MINIMUM CH RATE with fan target, fan actual and time left"
+  ],
+  "exit": [
+   "Press EXIT to end manually",
+   "Otherwise operation ends automatically after 10 minutes"
+  ],
+  "notes": [
+   "Gas rate reduces as flow temperature approaches 80ºC, so run maximum rate with the system cool",
+   "MAXIMUM DHW RATE runs the boiler at maximum heat output through the central heating circuit",
+   "For maximum DHW rate you can instead open one hot tap fully"
+  ],
+  "quotes": [
+   {
+    "page": 45,
+    "text": "minimum rate. Note that a CH demand maximum CH rate. Note that a CH CH Flow Temperature knob using this has to already be present for this feature demand has to already be present for this feature."
+   },
+   {
+    "page": 45,
+    "text": "Press SELECT and the following screen SELECT EXIT will be displayed. Press SELECT and the following screen will be displayed. Press SELECT and a screen similar to following will be displayed. SERVICE MODE SERVICE MODE MINIMUM CH RATE MAXIMUM FLOW TEMPERATURE MAXIMUM CH RATE MINIMUM CH RATE MENU MAXIMUM DHW RATE MAXIMUM CH RATE"
+   },
+   {
+    "page": 45,
+    "text": "SERVICE MODE MAXIMUM CH RATE FAN TARGET 73% FAN ACTUAL 73% TIME LEFT 15 min EXIT Operation will end automatically after 10 mins or press EXIT to end manually."
+   },
+   {
+    "page": 37,
+    "text": "To set up the boiler to operate at maximum DHW rate, open one HW tap fully or refer Gas Supply to page 46, “Service Mode Maximum DHW Rate”. This mode will operate the boiler at maximum heat output but through the central heating circuit. To ensure the boiler is operating at maximum this must be carried out when the system is cool."
+   }
+  ]
+ }
 }

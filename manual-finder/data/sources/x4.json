@@ -712,5 +712,50 @@
   "B0KA gas rates as printed: 1.88 / 2.48 / 3.69 m³/h 'relative to the max. load'. The 25 and 30 figures look like heating-load values and the 35 like a DHW-load value; copied as printed. No minimum gas rate given. 'Natural gas E' taken as G20.",
   "Only one CO limit (< 1000 ppm, all gas types); no service/commissioning split, no CO/CO2 ratio.",
   "Fault 'check' text is shortened from the manual's Measures column (notes left out)."
- ]
+ ],
+ "fire": {
+  "found": true,
+  "pdfPage": 57,
+  "ref": "Checking the combustion quality (cont.): Regulating to the upper/lower heating output, page 57 (PDF page 57)",
+  "max": [
+   "Make sure there is adequate heat transfer and a heat demand",
+   "Press the button shown in the manual (≡ symbol) and OK simultaneously for approx. 4 s, then release",
+   "Use the up/down arrow buttons to select \"b.6\" (upper/lower heating output) and press OK",
+   "Use the up/down arrow buttons to set the value \"2\" (Max. heating output)",
+   "Press OK: the burner runs at the adjusted heating output"
+  ],
+  "min": [
+   "Make sure there is adequate heat transfer and a heat demand",
+   "Press the button shown in the manual (≡ symbol) and OK simultaneously for approx. 4 s, then release",
+   "Use the up/down arrow buttons to select \"b.6\" (upper/lower heating output) and press OK",
+   "Use the up/down arrow buttons to set the value \"1\" (Min. heating output)",
+   "Press OK: the burner runs at the adjusted heating output"
+  ],
+  "exit": [
+   "In \"b.6\", set the value \"OF\" (off) and press OK",
+   "Press the button shown in the manual (≡ symbol) multiple times to exit the service menu; the system also exits the service menu automatically after 30 min"
+  ],
+  "notes": [
+   "During commissioning the combustion controller carries out an automatic calibration: allow approx. 50 s after the burner starts before testing the emissions",
+   "The commissioning check (page 56) measures CO2 at the lower heating output first, then the upper heating output, at flue gas port A"
+  ],
+  "quotes": [
+   {
+    "page": 57,
+    "text": "Regulating to the upper/lower heating output Note 3. OK Ensure adequate heat transfer. 4. Use / to set the value. Tap the following buttons: \"OF\" - off \"1\" - Min. heating output 1. and OK simultaneously for approx. 4 s, then \"2\" - Max. heating output release. 5. OK 2. Use / to select \"b.6\" for the upper/lower Burner is operating with correspondingly adjusted heating output."
+   },
+   {
+    "page": 60,
+    "text": "Exiting the service menu Press the following buttons: Note The system exits the service menu automatically after \" \" multiple times. 30 min."
+   },
+   {
+    "page": 56,
+    "text": "During commissioning, the combustion controller car- ries out an automatic calibration. Allow approx. 50 s after the burner has started before testing the emis- sions."
+   },
+   {
+    "page": 56,
+    "text": "2. Open the gas shut-off valve. Start the boiler. Cre- ate a heat demand. 5. Enter the actual value into the report. 3. Adjust the lower heating output. See the following 6. Adjust the upper heating output."
+   }
+  ]
+ }
 }

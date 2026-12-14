@@ -343,5 +343,48 @@
   "GC mismatch: the app lists 41-044-71 to 41-044-75 for 12-30 kW, but this manual (VU ..6/6-5 OVZ) prints 41-694-13 to 41-694-17 for 412-430 (only 435 = 41-044-76 matches). The app's numbers may belong to an earlier open-vent model; check the data plate. Manual GCs are in addGc.",
   "The fault table gives meaning and possible cause only (no separate 'measure' column), so 'check' lists the possible causes.",
   "Two CO/CO2 figures are printed: 0.0031 or less in the check table and 0.0028 or less in the setting table."
- ]
+ ],
+ "fire": {
+  "found": true,
+  "pdfPage": 28,
+  "ref": "9.10.4 Checking the CO₂ content, page 28 (PDF page 28); check programmes in Installer level overview, page 37",
+  "max": [
+   "Go to Menu → Installer level, confirm, enter code 17 and confirm",
+   "Go to Test programs → Check programs",
+   "Start P.01 Maximum load",
+   "Turn up the room thermostat so maximum heat can be dissipated"
+  ],
+  "min": [
+   "Go to Menu → Installer level, confirm, enter code 17 and confirm",
+   "Go to Test programs → Check programs",
+   "Start P.02 Minimum load"
+  ],
+  "exit": [
+   "End the check programme (the manual does not say which button)",
+   "Let the pump overrun for at least 2 minutes to cool the boiler"
+  ],
+  "notes": [
+   "Wait about 5 minutes for a stable reading before recording CO₂",
+   "For the gas pressure check the manual uses P.01 with eBUS control or P.03 without eBUS control",
+   "P.02 is only listed in the check programmes table; no separate minimum-rate test is described"
+  ],
+  "quotes": [
+   {
+    "page": 24,
+    "text": "Navigate to Menu → Installer level and confirm by pressing . 3. Set the value 17 (code) and confirm by pressing ."
+   },
+   {
+    "page": 37,
+    "text": "Installer level → Test programs → Check programs → P.00 Purging – – – Yes, No – P.01 Maximum load – – – Yes, No – P.02 Minimum load"
+   },
+   {
+    "page": 28,
+    "text": "Start up the product with check programme (P.01). Installer level – Overview (→ Page 37) 8. With the boiler operating at full load check that the gas 2. Wait until the value that is read is stable."
+   },
+   {
+    "page": 28,
+    "text": "End the check programme P.01. ▶ Allow the boiler to cool down allowing pump overrun to operate for a minimum of two minutes."
+   }
+  ]
+ }
 }

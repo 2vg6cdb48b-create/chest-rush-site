@@ -204,5 +204,34 @@
   "This 2010 edition gives no CO2 or CO ppm limits and says no combustion measurement is needed on commissioning; only the CO/CO2 ratio 0.004 in servicing.",
   "Copy hosted on heatingspareparts.com (the app's existing source); official Ideal document UIN 205367 A03, GC numbers 47-348-68/69/70 on page 5 match the app.",
   "Gas rates are given in l/s and ft³/h only (not m³/h); copied as printed."
- ]
+ ],
+ "fire": {
+  "found": true,
+  "pdfPage": 30,
+  "ref": "33 Commissioning and Testing, page 30 (PDF page 30)",
+  "max": [
+   "Open a hot tap to maximum flow to set the boiler to maximum rate"
+  ],
+  "min": [],
+  "exit": [],
+  "notes": [
+   "The manual gives this maximum rate set-up for checking the operational (working) gas inlet pressure; it gives no service mode and no way to force minimum rate",
+   "The combustion is factory set; the manual says do not adjust the air/gas ratio valve",
+   "For the combustion check (servicing, page 34) connect the analyser to the flue gas sampling point and measure CO and CO2; if the CO/CO2 ratio is greater than 0.004 after the checks listed, contact Ideal"
+  ],
+  "quotes": [
+   {
+    "page": 30,
+    "text": "Set up the boiler to operate maximum rate by\n                    opening hot tap to maximum"
+   },
+   {
+    "page": 30,
+    "text": "data plate. No measurement of the combustion is\n                    necessary. Do not adjust the air/gas ratio valve."
+   },
+   {
+    "page": 34,
+    "text": "10. Check combustion by connecting the flue gas analyser to the flue"
+   }
+  ]
+ }
 }

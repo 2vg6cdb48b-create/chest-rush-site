@@ -585,5 +585,49 @@
   "This manual's steps list has no back draught safety device, flow limiter, expansion vessel or safety valve steps, so they are left out of the checklist.",
   "Electrode gaps differ: 11/16/19/25 kW burners vs 32 kW burner (Figs. 28/29); figures not transcribed.",
   "Fault 'check' text is shortened from the manual's Measures column (notes left out)."
- ]
+ ],
+ "fire": {
+  "found": true,
+  "pdfPage": 45,
+  "ref": "Checking the combustion quality (cont.), Regulating to the upper/lower heating output, page 45 (PDF page 45)",
+  "max": [
+   "Make sure there is a heat demand and adequate heat transfer",
+   "Tap the button shown in the manual and OK simultaneously for about 4 seconds, then release (service menu)",
+   "Use the arrow buttons shown in the manual to select \"b.6\" (upper/lower heating output) and press OK",
+   "Use the arrow buttons to set the value \"2\" (Max. heating output)",
+   "Press OK; the burner operates at the adjusted heating output"
+  ],
+  "min": [
+   "Make sure there is a heat demand and adequate heat transfer",
+   "Tap the button shown in the manual and OK simultaneously for about 4 seconds, then release (service menu)",
+   "Use the arrow buttons shown in the manual to select \"b.6\" (upper/lower heating output) and press OK",
+   "Use the arrow buttons to set the value \"1\" (Min. heating output)",
+   "Press OK; the burner operates at the adjusted heating output"
+  ],
+  "exit": [
+   "Set the b.6 value to \"OF\" (off) and press OK",
+   "Tap the button shown in the manual several times to leave the service menu; the system exits the service menu automatically after 30 minutes"
+  ],
+  "notes": [
+   "During commissioning the combustion controller carries out an automatic calibration; allow about 50 seconds after the burner starts before testing emissions"
+  ],
+  "quotes": [
+   {
+    "page": 45,
+    "text": "Regulating to the upper/lower heating output Note 3. OK Ensure adequate heat transfer. 4. Use / to set the value. Tap the following buttons: \"OF\" - off \"1\" - Min. heating output 1. and OK simultaneously for approx. 4 s, then \"2\" - Max. heating output release. 5. OK 2. Use / to select \"b.6\" for the upper/lower Burner is operating with correspondingly adjusted heating output. heating output."
+   },
+   {
+    "page": 44,
+    "text": "During commissioning, the combustion controller car- ries out an automatic calibration. Allow approx. 50 s after the burner has started before testing the emis- sions."
+   },
+   {
+    "page": 49,
+    "text": "Exiting the service menu Tap the following buttons: Note The system exits the service menu automatically \" \" several times. after 30 min."
+   },
+   {
+    "page": 44,
+    "text": "2. Open the gas shut-off valve. Start the boiler. Cre- 7. Check the CO2 content. If the actual value deviates ate a heat demand."
+   }
+  ]
+ }
 }

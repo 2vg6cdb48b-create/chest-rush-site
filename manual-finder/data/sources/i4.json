@@ -198,5 +198,46 @@
   "No numeric fault codes in this manual (text display); 'Too Many Restarts' has no check procedure",
   "Manual gives no burner gasket replacement instruction in the servicing text",
   "No service-section CO ppm limit; CO2 limits come from the General Data table (±0.7 tolerance as printed)"
- ]
+ ],
+ "fire": {
+  "found": true,
+  "pdfPage": 36,
+  "ref": "2.32 Setting Maximum and Minimum Rates, page 36 (PDF page 36)",
+  "max": [
+   "Press 'Menu'",
+   "Scroll down the menu to 'Maximum DHW Rate'",
+   "Press 'Enter' to select it"
+  ],
+  "min": [
+   "Press 'Menu'",
+   "Scroll down the menu to 'Minimum Rate'",
+   "Press 'Enter' to select it"
+  ],
+  "exit": [
+   "Press 'Exit'",
+   "Otherwise the boiler runs at the selected rate for 10 minutes ('Time remaining' is shown)"
+  ],
+  "notes": [
+   "Maximum DHW Rate only holds as long as there is sufficient cooling load; commissioning sets maximum rate by opening a hot tap to maximum flow (page 31)",
+   "At minimum, if the return temperature is under 40°C the fan runs for 30s at maximum before ramping down over 60s"
+  ],
+  "quotes": [
+   {
+    "page": 36,
+    "text": "The installer should scroll down the menu and press enter to select the desired option."
+   },
+   {
+    "page": 36,
+    "text": "Maximum DHW and Minimum Rate can be accessed through the menu option."
+   },
+   {
+    "page": 36,
+    "text": "The boiler will run at Maximum DHW Rate for The boiler will run at Minimum Rate for 10mins 10mins as long as there is sufficient cooling load"
+   },
+   {
+    "page": 31,
+    "text": "Set up the boiler to operate at maximum rate by opening hot tap to maximum flow."
+   }
+  ]
+ }
 }

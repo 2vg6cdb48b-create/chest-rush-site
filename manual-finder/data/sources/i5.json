@@ -248,5 +248,53 @@
   "Used current official edition UIN 237664 A08 (08/2026) from idealheating.com; the app's old idealboilers.com link (UIN 236183) could not be fetched to compare",
   "No service-section CO ppm limit; CO2 limits come from the General Data table (±0.7 tolerance as printed)",
   "L 16 is listed separately from F 16 in the main menu; L 16 points to 4.16 Gas valve fault, which I used for its meaning"
- ]
+ ],
+ "fire": {
+  "found": true,
+  "pdfPage": 69,
+  "ref": "Section 6 - Benchmark to Commissioning, Setting to Maximum / Minimum Rate, page 69 (PDF page 69); also 2.30 Accessing the Installer Mode, page 36 (PDF page 36)",
+  "max": [
+   "Make sure the boiler is in normal operation with a heat demand",
+   "Hold the \"MODE\" and \"RESTART\" buttons together for more than 5 seconds",
+   "The last 3 faults are shown",
+   "When \"SH\" is shown, press \"RESTART\"",
+   "The burner runs at maximum rate for 10 minutes"
+  ],
+  "min": [
+   "Make sure the boiler is in normal operation with a heat demand",
+   "Hold the \"MODE\" and \"RESTART\" buttons together for more than 5 seconds",
+   "The last 3 faults are shown",
+   "When \"SH\" is shown, press \"MODE\"",
+   "When \"SL\" is shown, press \"RESTART\"",
+   "The burner runs at minimum rate for 10 minutes"
+  ],
+  "exit": [
+   "Press \"RESTART\" to exit Maximum Rate or Minimum Rate mode",
+   "Otherwise the burner runs at the set rate for 10 minutes"
+  ],
+  "notes": [
+   "The boiler must be in normal operation with a heat demand before setting maximum or minimum rate",
+   "At minimum rate, if the return temperature is under 40°C the fan runs for 30 s at maximum rate before ramping down over 60 s to minimum",
+   "Do not disconnect the boiler's mains power while it is in service mode (maximum/minimum rate)",
+   "In the Installer Mode section, \"PH\" (preheat) is shown before \"SH\"; press \"MODE\" to move past it without changing the setting"
+  ],
+  "quotes": [
+   {
+    "page": 69,
+    "text": "IMPORTANT: Ensure boiler is in normal operation with a heat demand before setting Maximum / Minimum rate function."
+   },
+   {
+    "page": 69,
+    "text": "1. Hold “MODE” & “RESTART” buttons together for more than 5s for more than 5s 2. Last 3 faults will be shown 2. Last 3 faults will be shown 3. SH shown, press “MODE” button 3. SH shown, press “RESTART” button 4. SL shown, press “RESTART” 4. Burner will run for 10 minutes at maximum rate"
+   },
+   {
+    "page": 69,
+    "text": "5. If the return temperature is under 40°C then the fan will run for 30s 5. Press “RESTART” to exit Maximum Rate mode at maximum rate before ramping down over 60s to minimum rate. 6. Burner will run for 10 minutes at minimum rate 7. Press “RESTART” to exit Minimum Rate mode IMPORTANT: Do not disconnect the boiler’s mains power while it is in service mode (maximum/minimum rate)."
+   },
+   {
+    "page": 36,
+    "text": "To change the preheat setting press Restart, press Mode, then press Restart again, otherwise press Mode."
+   }
+  ]
+ }
 }

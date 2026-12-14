@@ -643,5 +643,47 @@
   "CO2 tolerance '± 0.4' is printed under the CO2 figures; the ranges in notes are simple arithmetic from it.",
   "LPG GC numbers not included (NG only).",
   "Older range (superseded by 8000+); manual edition as served by worcester-bosch.co.uk."
- ]
+ ],
+ "fire": {
+  "found": true,
+  "pdfPage": 47,
+  "ref": "6.4 Chimney sweep mode, page 47 (PDF page 47)",
+  "max": [
+   "Press the ok key (about 5 seconds) until the countdown finishes and the chimney sweep symbol appears",
+   "Set maximum rated output with the increase/decrease keys shown in the manual",
+   "Wait 2 seconds for the value to be accepted"
+  ],
+  "min": [
+   "In chimney sweep mode, set minimum rated output with the increase/decrease keys shown in the manual",
+   "Wait 2 seconds for the value to be accepted",
+   "Allow the appliance to stabilise at minimum output"
+  ],
+  "exit": [
+   "Press the d key",
+   "Otherwise the appliance returns to normal operation after 15 minutes"
+  ],
+  "notes": [
+   "You have 15 minutes in chimney sweep mode",
+   "Run water through the DHW circuit so the appliance does not overheat",
+   "Status code 208 means chimney sweep demand (not a fault)"
+  ],
+  "quotes": [
+   {
+    "page": 47,
+    "text": "You have 15 minutes to take your measurements or to make your"
+   },
+   {
+    "page": 47,
+    "text": "Press the ok key until the countdown is completed and the symbol"
+   },
+   {
+    "page": 47,
+    "text": "Set the desired rated output min and max using the"
+   },
+   {
+    "page": 47,
+    "text": "The value is accepted after 2 seconds. ▶ To exit the chimney sweep mode, press the d key."
+   }
+  ]
+ }
 }

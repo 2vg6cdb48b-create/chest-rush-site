@@ -649,5 +649,50 @@
   "CO2 tolerance '± 0.4' is printed under the CO2 figures; the ranges in notes are simple arithmetic from it.",
   "LPG GC numbers not included (NG only).",
   "Older range (superseded by 8000+); manual edition as served by worcester-bosch.co.uk."
- ]
+ ],
+ "fire": {
+  "found": true,
+  "pdfPage": 46,
+  "ref": "6.4 Chimney sweep mode, page 46 (PDF page 46)",
+  "max": [
+   "Run water through the domestic hot water circuit and make sure there is heat transfer so the appliance does not overheat",
+   "Press and hold the ok key (chimney sweeper key) for 5 s",
+   "When the countdown is completed and Chimney sweep is displayed, press the ok key",
+   "Confirm the query with Yes",
+   "Set maximum rated output using the up and down arrow keys; the value is accepted after 2 seconds and marked with a tick"
+  ],
+  "min": [
+   "With the appliance in chimney sweep mode, set minimum rated output using the up and down arrow keys",
+   "The value is accepted after 2 seconds and marked with a tick",
+   "Allow the appliance to stabilise at minimum output"
+  ],
+  "exit": [
+   "Press the ok key or the d (return/back) key",
+   "If left, the appliance returns to normal operation after 30 minutes"
+  ],
+  "notes": [
+   "You have 30 minutes to take measurements or make settings",
+   "In chimney sweep mode the appliance operates both the central heating and the domestic hot water circuits",
+   "Check CO and combustion ratio at maximum output and at minimum output in chimney sweep mode (6.12 Flue gas analysis, page 51)",
+   "For the gas rate check, run at maximum output for at least 10 minutes before measuring at the gas meter (6.8, page 49)"
+  ],
+  "quotes": [
+   {
+    "page": 46,
+    "text": "You have 30 minutes to take your measurements or to make your settings. After this time the appliance returns to normal operation. When 6 running in the chimney sweep mode, the appliance will operate both the central heating and the domestic hot water circuits."
+   },
+   {
+    "page": 46,
+    "text": "▶ Press the ok key when the countdown is completed and Chimney settings sweep is displayed. [3] d key: Return/back ▶ Confirm the query with Yes. [4] ok key: Save settings, Chimney sweeper key: press 5 s for ▶ Set the desired rated output using the  or the  keys. chimney sweeper mode The value is accepted after 2 seconds and marked with a tick."
+   },
+   {
+    "page": 46,
+    "text": "▶ To exit the chimney sweep mode, press the ok key or the d key."
+   },
+   {
+    "page": 46,
+    "text": "1. Set the chimney sweep mode and start up the appliance at maximum temperature rated output. [8] Burner display: Illuminates when the burner is alight. 2. Set the chimney sweep mode and set the appliance at minimum rated output."
+   }
+  ]
+ }
 }

@@ -164,5 +164,29 @@
   "Manual inconsistency: the fault main menu (Frame 71) omits F4 and lists F5 as Frame 78, but Frame 78 is 'F4 Thermistor Fault' and Frame 79 is 'F5 Return Thermistor Fault'; F4 included from the frame itself",
   "c0 meaning inferred from Frame 80 wording ('after switching power on and c0 being shown, press reset'); chart only says 'RESET BOILER'",
   "Manual has no spare parts list with part numbers"
- ]
+ ],
+ "fire": {
+  "found": true,
+  "pdfPage": 30,
+  "ref": "31 Commissioning and Testing, page 30 (PDF page 30)",
+  "max": [
+   "Open a hot tap to maximum flow so the boiler runs at maximum rate"
+  ],
+  "min": [],
+  "exit": [],
+  "notes": [
+   "The manual gives no procedure for setting the boiler to minimum rate",
+   "General checks: with only the tap furthest from the boiler open, check the boiler is firing at maximum rate"
+  ],
+  "quotes": [
+   {
+    "page": 30,
+    "text": "Set up the boiler to operate maximum rate by opening hot tap to maximum flow."
+   },
+   {
+    "page": 32,
+    "text": "2. Close all taps except the furthest one from the boiler and check 3. With the system still hot, turn off the gas, water and that the boiler is firing at maximum rate."
+   }
+  ]
+ }
 }

@@ -167,5 +167,45 @@
   "Copy hosted on geniushub.co.uk (the app's existing source); it is the official Ideal document UIN 207607 A04. GC numbers 47-348-85/86/87 on page 5 match the app.",
   "No part numbers printed in this manual.",
   "Review: CO 350 ppm relabelled commissioning (flowchart); CO/CO2 ratio labelled service (servicing schedule uses 0.004)."
- ]
+ ],
+ "fire": {
+  "found": true,
+  "pdfPage": 62,
+  "ref": "Flowchart for CO level and combustion ratio check on commissioning a condensing boiler, no printed page number (PDF pages 62-63); max rate set-up in 28 Commissioning and Testing, page 29 (PDF page 29)",
+  "max": [
+   "Open a hot tap to maximum DHW flow to set the boiler to maximum rate",
+   "Allow sufficient time for combustion to stabilise before inserting the analyser probe"
+  ],
+  "min": [
+   "Turn the CH temperature control knob to the 10 o'clock position",
+   "Create a CH demand: make sure the system controls are requesting heat and the Mode knob is in the Winter position",
+   "Within 3 seconds overall, turn the CH temperature control knob fully clockwise, back to 10 o'clock, then fully clockwise again",
+   "Check \"S\" is shown on the display; the boiler output is reduced to minimum"
+  ],
+  "exit": [
+   "The boiler stays at minimum rate for 5 minutes, then reverts to normal operation by itself"
+  ],
+  "notes": [
+   "Allow sufficient time for combustion to stabilise at each rate before recording readings",
+   "Minimum rate lasts only 5 minutes before the boiler reverts to normal operation"
+  ],
+  "quotes": [
+   {
+    "page": 29,
+    "text": "Set up the boiler to operate at maximum rate by opening hot tap to maximum"
+   },
+   {
+    "page": 62,
+    "text": "1. Turn the CH temperature control knob into the 10 O’clock position. 2. Create a CH demand by ensuring that the system controls are requesting heat and the boiler Mode Knob is in the Winter Position."
+   },
+   {
+    "page": 62,
+    "text": "3. Within an overall time of 3 seconds, turn the CH temperature control knob fully clockwise, back to 10 O’clock and then fully clockwise again. 4. “S” will be shown on the display and the boiler output will be reduced to minimum 5. The boiler will remain at minimum rate for 5 minutes before reverting to normal operation"
+   },
+   {
+    "page": 63,
+    "text": "Allow sufficient time for combustion to stabilise."
+   }
+  ]
+ }
 }

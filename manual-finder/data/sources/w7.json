@@ -615,5 +615,50 @@
   "Service section gives no CO/CO2 ratio; the 0.004 figure is the commissioning flow-chart value.",
   "CO2 tolerance '± 0.4' is printed under the CO2 figures; the ranges in notes are simple arithmetic from it.",
   "Commissioning flow chart prints the ratio as 'CO2 ratio< 0.004' (taken as the CO/CO2 ratio)."
- ]
+ ],
+ "fire": {
+  "found": true,
+  "pdfPage": 44,
+  "ref": "6.5 Chimney sweep mode, page 44 (PDF page 44)",
+  "max": [
+   "Press and hold the ok (chimney sweeper) key for 5 seconds",
+   "When the countdown is completed and 'Chimney sweep' is displayed, press the ok key",
+   "Confirm the query with 'Yes'",
+   "Set maximum rated output with the increase/decrease (navigation) keys",
+   "The value is accepted after 2 seconds and marked with a tick"
+  ],
+  "min": [
+   "Press and hold the ok (chimney sweeper) key for 5 seconds",
+   "When the countdown is completed and 'Chimney sweep' is displayed, press the ok key",
+   "Confirm the query with 'Yes'",
+   "Set minimum rated output with the increase/decrease (navigation) keys",
+   "The value is accepted after 2 seconds and marked with a tick"
+  ],
+  "exit": [
+   "Press the ok key or the return/back key",
+   "Otherwise the appliance returns to normal operation after 15 minutes"
+  ],
+  "notes": [
+   "You have 15 minutes to take measurements",
+   "Set external controls so the appliance does not overheat: turn on external controls, set TRVs to maximum, programmer continuously ON and room thermostat to maximum"
+  ],
+  "quotes": [
+   {
+    "page": 43,
+    "text": "[4] ok key: Save settings, Chimney sweeper key (Service Engineer function): press 5 s for chimney sweeper mode"
+   },
+   {
+    "page": 44,
+    "text": "Press the ok key when the countdown is completed and Chimney Fig. 66 Removing the combustion cover sweep is displayed. Ā Confirm the query with Yes. Ā Set the desired rated output using the c or the d keys. The value is accepted after 2 seconds and marked with a tick. Ā To exit the chimney sweep mode, press the ok key or the d key."
+   },
+   {
+    "page": 44,
+    "text": "You have 15 minutes to take your measurements or to make your settings. After this time the appliance returns to normal operation."
+   },
+   {
+    "page": 44,
+    "text": "Turn on any external controls. Ā Set the thermostatic radiator controls to maximum temperature. 1. Ā Set the clock/programmer to continuously ON and the room thermostat to maximum temperature."
+   }
+  ]
+ }
 }

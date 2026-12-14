@@ -204,5 +204,44 @@
   "App's i21 manual link (mail.idealboilers.com, 222364-2) fails here; used current official edition UIN 222364 A06 from idealheating.com",
   "No service-section CO ppm limit; CO2 limits come from the General Data table (±0.7 tolerance as printed); manual gives separate Max DHW and Max CH CO2 figures",
   "Gas rates printed to 2 decimal places in this manual (e.g. 2.51, 0.62)"
- ]
+ ],
+ "fire": {
+  "found": true,
+  "pdfPage": 68,
+  "ref": "Setting to Maximum Rate / Setting to Minimum Rate (combustion check flowchart), page 68 (PDF page 68); see also 2.25 Accessing the Installer Mode, page 38",
+  "max": [
+   "Make sure the boiler is in normal operation with a heat demand",
+   "Hold 'RESTART' and the Function button together for more than 5 seconds",
+   "The last 3 faults are shown",
+   "When 'SL' is shown, press the Function button",
+   "When 'SH' is shown, press 'RESTART': the burner runs at maximum rate for 10 minutes"
+  ],
+  "min": [
+   "Make sure the boiler is in normal operation with a heat demand",
+   "Hold 'RESTART' and the Function button together for more than 5 seconds",
+   "The last 3 faults are shown",
+   "When 'SL' is shown, press 'RESTART': the boiler reduces to minimum rate for 10 minutes"
+  ],
+  "exit": [
+   "Press 'RESTART' to exit Maximum or Minimum rate mode",
+   "Otherwise it ends after 10 minutes"
+  ],
+  "notes": [
+   "If the return temperature is under 40 °C the fan runs for 90 seconds starting at maximum before going to minimum"
+  ],
+  "quotes": [
+   {
+    "page": 68,
+    "text": "IMPORTANT: Ensure boiler is in normal operation with a heat demand before setting Maximum / Minimum rate function."
+   },
+   {
+    "page": 68,
+    "text": "Hold “RESTART” & Function buttons together for more than 5s 2. Last 3 faults will be shown 3. SL shown, press the Function button 4. SH shown, press “RESTART” 5. Burner will run for 10 minutes at maximum rate. 6. Press “RESTART” to exit Maximum rate mode."
+   },
+   {
+    "page": 68,
+    "text": "SL shown, press “RESTART” 4. If the return temperature is under 40 °C the fan will run for 90 seconds starting at maximum. 5. The boiler will reduce to minimum rate for 10 minutes unless manually overridden. 6. Press “RESTART” to exit Minimum Rate mode."
+   }
+  ]
+ }
 }

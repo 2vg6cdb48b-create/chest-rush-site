@@ -575,5 +575,48 @@
   "Minimum gas rate is not stated in the manual.",
   "Manual gives no CO/CO2 ratio in the service section; the 0.004 figure is the commissioning flow-chart value.",
   "Latest edition served by worcester-bosch.co.uk is 2020/09."
- ]
+ ],
+ "fire": {
+  "found": true,
+  "pdfPage": 44,
+  "ref": "6.4 Chimney sweep mode (6.4.1 to 6.4.3), pages 44-45 (PDF pages 44-45)",
+  "max": [
+   "Open a hot water outlet so the appliance does not shut down on high temperature during testing",
+   "Press and hold the ok key for 5 seconds until Chimney sweep is displayed",
+   "Read the alert message and press ok to confirm",
+   "The appliance enters chimney sweep mode at maximum output; the display shows 100% alternating with the flow temperature",
+   "Allow about 30 to 35 seconds for it to ramp up to maximum output"
+  ],
+  "min": [
+   "With the appliance already in chimney sweep mode at maximum output, press the decrease arrow button (the one the manual uses for 10%)",
+   "Let it ramp down, then wait a further 30 seconds for it to stabilise at minimum output"
+  ],
+  "exit": [
+   "Press ok or d to return to normal operation",
+   "If left in chimney sweep mode the boiler returns to normal operation after 15 minutes"
+  ],
+  "notes": [
+   "Chimney sweep mode lasts 15 minutes, then the boiler returns to normal operation",
+   "Wait a further 30 seconds after the ramp-down for the appliance to stabilise at minimum output",
+   "Keep a hot water outlet open so the appliance does not shut down on high temperature during testing"
+  ],
+  "quotes": [
+   {
+    "page": 45,
+    "text": "▶ A hot water outlet must be opened to prevent the appliance from connect a pressure gauge. shutting down due to high temperature during testing. ▶ Press the ok key for 5 seconds until Chimney sweep is displayed. ▶ Confirm you have read and understood the alert message, press ok. – The appliance enters chimney sweep mode and automatically enters maximum output."
+   },
+   {
+    "page": 45,
+    "text": "– The display shows the maximum percentage power (100%) alternating with the flow temperature. – The appliance will ramp up to maximum output in approximately 30 to 35 seconds. 6.4.2 Setting the appliance to minimum Whilst the appliance is already in chimney sweep mode - maximum output. 1 2 ▶ Press the  button to set the appliance to minimum output."
+   },
+   {
+    "page": 45,
+    "text": "Wait a further 30 seconds to allow the appliance to stabilise at minimum output. T10 6.4.3 Exiting chimney sweep mode To exit the chimney sweep mode: ▶ Press ok or d and the appliance will return to normal operation. – If left in the chimney sweep mode the boiler will return to normal 0010035320-001 operation after 15 minutes."
+   },
+   {
+    "page": 44,
+    "text": "[3]  and  buttons: To navigate through menus and increase/ ▶ Set the desired rated output using  or  for 100% and 10% decrease settings. respectively."
+   }
+  ]
+ }
 }
