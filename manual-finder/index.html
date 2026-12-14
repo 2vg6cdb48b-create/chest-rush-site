@@ -326,7 +326,7 @@ function fireHtml(b, f) {
   const open = url ? `<a class="doc main" href="${esc(url)}" target="_blank" rel="noopener"><span class="pdf">PDF</span><span class="grow"><b>Open the manual at this page</b><br><span style="font-size:13px">${esc(H.ref || 'page ' + H.page)}</span></span></a>` : '';
   let h = `<div class="sec" id="fire"><div class="sech"><h2>High / low fire</h2><span class="note">For combustion checks</span></div><div class="card">`;
   if (H.none) return h + `<div class="missing">${esc(H.none)}</div>` + open + srcLine(f, H.ref) + `</div></div>`;
-  const steps = (title, cls, list) => list.length ? `<div class="fire ${cls}"><div class="fireh">${title}</div><ol>${list.map(s => `<li>${esc(s)}</li>`).join('')}</ol></div>` : '';
+  const steps = (title, cls, list) => `<div class="fire ${cls}"><div class="fireh">${title}</div>${list.length ? `<ol>${list.map(s => `<li>${esc(s)}</li>`).join('')}</ol>` : '<div class="missing" style="padding:4px 0 0">The manual doesn’t say how. See its commissioning section.</div>'}</div>`;
   h += `<div class="fires">${steps('High fire <span>max rate</span>', 'hi', H.max)}${steps('Low fire <span>min rate</span>', 'lo', H.min)}</div>`;
   if (H.exit.length) h += `<div class="subh">To finish</div><ol class="plain">${H.exit.map(s => `<li>${esc(s)}</li>`).join('')}</ol>`;
   if (H.notes.length) h += `<div class="subh">From the manual</div><ul class="plain">${H.notes.map(s => `<li>${esc(s)}</li>`).join('')}</ul>`;

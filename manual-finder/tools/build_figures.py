@@ -75,8 +75,8 @@ def build_one(d, errors):
             errors.append(f'{i}: fire.pdfPage must be a positive whole number, got {p!r}')
             p = None
         if H.get('found'):
-            if not H.get('max') or not H.get('min'):
-                errors.append(f'{i}: fire found but max or min steps are missing')
+            if not H.get('max') and not H.get('min'):
+                errors.append(f'{i}: fire found but no max or min steps')
             if not H.get('quotes'):
                 errors.append(f'{i}: fire found but no quotes from the manual')
             out['H'] = {'page': p, 'ref': H.get('ref', ''), 'max': H.get('max') or [], 'min': H.get('min') or [],
