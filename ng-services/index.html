@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>NG Services</title>
+<meta name="description" content="Your own service checklists, and a list of every service you've done.">
+<meta name="theme-color" content="#13294B">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="NG Services">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/logo.svg" type="image/svg+xml">
+<style>
+/* NG navy and orange, like NG Gas Records. A van tool: big tap targets, works with no signal. */
+:root{color-scheme:light dark;
+  --bg:light-dark(#F2F4F8,#0B1730);--card:light-dark(#FFFFFF,#13254A);--ink:light-dark(#13213A,#F3F6FB);--sub:light-dark(#5B6472,#93A3C0);
+  --line:light-dark(#E3E7EE,#22365E);--field:light-dark(#F2F4F8,#1A2E57);--band:light-dark(#13294B,#132A52);--bandSub:#B9C6DB;
+  --pri:light-dark(#C2410C,#FF7A2E);--priText:light-dark(#FFFFFF,#0B1730);--priSoft:light-dark(#FDEBDD,#3A2A2C);--brand:light-dark(#E4501A,#FF7A2E);
+  --ok:light-dark(#1E7D45,#3DD68C);--okSoft:light-dark(#DFF3E7,#163E42);--low:light-dark(#8A5A00,#F2C94C);--lowSoft:light-dark(#FDF3C8,#3A3622);--bad:light-dark(#C62828,#FF6B5E);--badSoft:light-dark(#FBE4E4,#3D2232)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,sans-serif;overflow-x:clip;-webkit-tap-highlight-color:transparent}
+h1,h2,h3{margin:0;line-height:1.2}
+a{color:inherit}
+button,input,textarea,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px}
+.wrap{max-width:720px;margin:0 auto}
+header.band{background:var(--band);color:#fff;padding:max(14px,calc(env(safe-area-inset-top) + 8px)) 16px 22px;border-radius:0 0 24px 24px}
+.brandrow{display:flex;align-items:center;gap:12px}
+.brandrow img{width:42px;height:42px;border-radius:10px}
+.brandrow b{display:block;font-size:19px}.brandrow small{color:var(--bandSub);font-size:13px}
+.hello{font-size:26px;font-weight:800;margin-top:14px;letter-spacing:-.3px}
+.hellosub{color:var(--bandSub);font-size:15px}
+.back{display:inline-flex;align-items:center;gap:4px;color:#fff;text-decoration:none;font-weight:600;font-size:15px;background:none;border:0;padding:0;cursor:pointer}
+main{padding:16px 16px 110px}
+.sec{margin-bottom:18px}
+.sech{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin:0 2px 8px}
+.sech h2{font-size:13px;letter-spacing:.07em;text-transform:uppercase;color:var(--sub)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.pad{padding:14px 16px}
+.row{display:flex;align-items:center;gap:12px;padding:13px 16px;border-top:1px solid var(--line);text-decoration:none;background:none;border-left:0;border-right:0;border-bottom:0;width:100%;text-align:left;cursor:pointer}
+.card>.row:first-child{border-top:0}
+.row .grow{flex:1}
+.row b{display:block;font-size:16.5px}
+.rs{color:var(--sub);font-size:14px}
+.chev{color:var(--sub);flex:none}
+.strip{align-self:stretch;width:5px;border-radius:3px;flex:none}
+.pill{font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;white-space:nowrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 18px;border-radius:14px;border:0;background:var(--priSoft);color:var(--pri);font-weight:700;font-size:16px;cursor:pointer;text-decoration:none}
+.btn.pri{background:var(--pri);color:var(--priText)}
+.btn.warn{background:var(--badSoft);color:var(--bad)}
+.btn.sm{min-height:36px;padding:0 12px;font-size:14.5px;border-radius:10px}
+.btn.block{width:100%}
+.btns{display:flex;gap:10px;flex-wrap:wrap}
+.cta{position:fixed;left:0;right:0;bottom:calc(64px + env(safe-area-inset-bottom));padding:8px 16px;z-index:6;pointer-events:none}
+.cta .btn{pointer-events:auto;width:100%;max-width:688px;margin:0 auto;display:flex;min-height:54px;font-size:17px;box-shadow:0 8px 20px rgba(0,0,0,.2)}
+label.f{display:block;margin-bottom:12px}
+label.f>span{display:block;font-weight:600;font-size:14.5px;margin-bottom:5px}
+input.t,textarea.t,select.t{width:100%;border:1px solid transparent;background:var(--field);border-radius:10px;padding:11px 12px;font-size:16.5px;min-height:46px}
+textarea.t{min-height:80px;resize:vertical}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.search{display:flex;gap:10px;margin:-2px 0 14px}
+.search input{flex:1}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+.chip{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:6px 13px;font-weight:600;font-size:14.5px;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--pri);border-color:var(--pri);color:var(--priText)}
+.empty{padding:26px 16px;text-align:center;color:var(--sub)}
+.progress{height:8px;border-radius:4px;background:rgba(255,255,255,.18);margin-top:12px;overflow:hidden}
+.progress i{display:block;height:100%;background:var(--brand)}
+/* checklist */
+.item{display:flex;gap:12px;align-items:flex-start;padding:12px 16px;border-top:1px solid var(--line)}
+.item:first-child{border-top:0}
+.item .txt{flex:1}
+.item .hint{display:block;color:var(--sub);font-size:13.5px}
+.tickb{flex:none;width:34px;height:34px;border-radius:10px;border:2px solid var(--line);background:var(--card);display:flex;align-items:center;justify-content:center;cursor:pointer;padding:0}
+.tickb[aria-pressed=true]{background:var(--ok);border-color:var(--ok);color:#fff}
+.na{flex:none;border:1px solid var(--line);background:none;border-radius:8px;font-size:12.5px;font-weight:700;padding:5px 8px;color:var(--sub);cursor:pointer}
+.na[aria-pressed=true]{background:var(--sub);color:var(--card);border-color:var(--sub)}
+.item.done .txt{color:var(--sub)}
+.item.isna .txt{color:var(--sub);text-decoration:line-through}
+.reading{display:flex;align-items:center;gap:6px;background:var(--field);border-radius:10px;padding:0 10px;min-height:42px;width:128px;flex:none}
+.reading input{border:0;background:none;width:100%;font-size:17px;font-weight:600;padding:8px 0}
+.reading span{color:var(--sub);font-size:14px}
+.ghead{padding:14px 16px 6px;font-size:13px;letter-spacing:.07em;text-transform:uppercase;color:var(--sub);font-weight:700;border-top:1px solid var(--line)}
+.card>.ghead:first-child{border-top:0}
+.lockbar{display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:14px;border:1.5px solid var(--line);background:var(--card);margin-bottom:14px}
+.lockbar.editing{background:var(--lowSoft);border-color:var(--low)}
+.lockbar p{margin:0;flex:1;font-size:14.5px}
+fieldset{border:0;margin:0;padding:0;min-width:0}
+fieldset:disabled .tickb,fieldset:disabled .na{cursor:default}
+fieldset:disabled input.t,fieldset:disabled textarea.t,fieldset:disabled .reading{opacity:.75}
+/* template editor */
+.erow{display:flex;align-items:center;gap:8px;padding:10px 12px 10px 16px;border-top:1px solid var(--line)}
+.card>.erow:first-child{border-top:0}
+.kind{font-size:11.5px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;padding:2px 7px;border-radius:6px;background:var(--field);color:var(--sub);flex:none}
+.kind.k-reading{background:var(--priSoft);color:var(--pri)}.kind.k-heading{background:var(--band);color:#fff}
+[hidden]{display:none!important}
+.erow .lbl{flex:1;font-size:15.5px;overflow-wrap:anywhere}
+.ebtns{display:flex;gap:6px;flex:none}
+.erow.h .lbl{font-weight:800}
+.ib{flex:none;width:34px;height:34px;border-radius:9px;border:0;background:var(--field);color:var(--sub);cursor:pointer;display:flex;align-items:center;justify-content:center;font-size:16px}
+.ib.del{color:var(--bad)}
+.ib:disabled{opacity:.35;cursor:default}
+nav.tabs{position:fixed;left:0;right:0;bottom:0;display:flex;background:var(--card);border-top:1px solid var(--line);padding:6px 0 calc(6px + env(safe-area-inset-bottom));z-index:7}
+nav.tabs a{flex:1;display:flex;flex-direction:column;align-items:center;gap:2px;text-decoration:none;font-size:11.5px;font-weight:600;color:var(--sub);padding:4px 0}
+nav.tabs a[aria-current=page]{color:var(--pri)}
+.toast{position:fixed;left:50%;bottom:calc(140px + env(safe-area-inset-bottom));transform:translateX(-50%);background:var(--band);color:#fff;padding:10px 16px;border-radius:12px;font-weight:600;z-index:9;box-shadow:0 8px 20px rgba(0,0,0,.25)}
+.note{color:var(--sub);font-size:14px}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<nav class="tabs" aria-label="Sections">
+  <a href="#jobs" data-tab="jobs"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4h6l1 2h3v15H5V6h3z"/><path d="M9 12l2 2 4-4"/></svg>Jobs</a>
+  <a href="#services" data-tab="services"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M9 6h11M9 12h11M9 18h11"/><path d="M4 6l1 1 2-2M4 12l1 1 2-2M4 18l1 1 2-2"/></svg>My services</a>
+  <a href="#backup" data-tab="backup"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5"/><path d="M5 19h14"/></svg>Backup</a>
+</nav>
+<input type="file" id="filein" accept="application/json,.json" hidden>
+
+<script id="starter" type="application/json">[{"kind": "heading", "label": "Before you start"}, {"kind": "tick", "label": "Ask the customer about faults, noises, leaks, lockouts or pressure loss since the last service"}, {"kind": "tick", "label": "Look at the service history and the Benchmark record"}, {"kind": "tick", "label": "Note any fault codes or fault history on the display"}, {"kind": "tick", "label": "Check the boiler location, clearances and access are safe to work on"}, {"kind": "tick", "label": "Look for signs of distress: scorching, sooting, discolouration, water marks or corrosion"}, {"kind": "tick", "label": "Check the case is fitted and its seal is intact", "hint": "Room-sealed boilers"}, {"kind": "heading", "label": "Flue and air supply"}, {"kind": "tick", "label": "Check the flue route, joints, supports and fall back to the boiler along its whole length"}, {"kind": "tick", "label": "Flue in a void: check there are inspection hatches so the whole run can be seen", "hint": "Concealed flues"}, {"kind": "tick", "label": "Check the terminal position, clearances and guard (where needed), and that it's clear"}, {"kind": "tick", "label": "Check any plume kit is secure, sealed and clear"}, {"kind": "tick", "label": "Check ventilation is correct and not blocked", "hint": "Open-flued boilers or boilers in a compartment"}, {"kind": "heading", "label": "Gas supply"}, {"kind": "tick", "label": "Tightness test the installation"}, {"kind": "tick", "label": "Check the working pressure at the meter with the boiler at full rate"}, {"kind": "tick", "label": "Check the working pressure at the boiler inlet", "hint": "Pressure drop from the meter should be no more than 1 mbar"}, {"kind": "reading", "label": "Working pressure at the boiler inlet", "unit": "mbar"}, {"kind": "tick", "label": "Check the gas pipework and isolation valve are sound and supported"}, {"kind": "heading", "label": "Combustion check (before cleaning)"}, {"kind": "tick", "label": "Analyser in calibration and zeroed in fresh air"}, {"kind": "tick", "label": "Flue integrity check at the air inlet test point", "hint": "Concentric flues: O2 20.6% or more, or CO2 under 0.2%"}, {"kind": "tick", "label": "Record CO, CO2 and ratio at maximum rate"}, {"kind": "reading", "label": "CO at maximum rate (before cleaning)", "unit": "ppm"}, {"kind": "reading", "label": "CO2 at maximum rate (before cleaning)", "unit": "%"}, {"kind": "tick", "label": "Record CO, CO2 and ratio at minimum rate"}, {"kind": "reading", "label": "CO at minimum rate (before cleaning)", "unit": "ppm"}, {"kind": "reading", "label": "CO2 at minimum rate (before cleaning)", "unit": "%"}, {"kind": "tick", "label": "Compare with the manufacturer's limits", "hint": "Figures for each model are in Manual finder. If over, strip, clean and investigate"}, {"kind": "heading", "label": "Strip down and clean"}, {"kind": "tick", "label": "Isolate the electrics and the gas, and prove them off"}, {"kind": "tick", "label": "Remove the case and check the case seal"}, {"kind": "tick", "label": "Inspect and clean the fan and the air/gas path"}, {"kind": "tick", "label": "Remove the burner; inspect and clean the burner and heat exchanger"}, {"kind": "tick", "label": "Check the ignition and flame sensing electrodes: condition and gap"}, {"kind": "tick", "label": "Renew the gaskets and seals the manual says to", "hint": "Usually the burner door and electrode gaskets once disturbed"}, {"kind": "tick", "label": "Clean the condensate trap and siphon, and refill it if the manual says"}, {"kind": "tick", "label": "Check the condensate pipe: fall, no leaks, protected from freezing outside"}, {"kind": "tick", "label": "Reassemble and check every seal and gasket is seated"}, {"kind": "heading", "label": "Water side"}, {"kind": "tick", "label": "Check the system pressure, top up and look for leaks or pressure loss"}, {"kind": "reading", "label": "System pressure", "unit": "bar"}, {"kind": "tick", "label": "Clean the magnetic filter", "hint": "If fitted"}, {"kind": "tick", "label": "Check the pressure relief valve discharge pipe is safe and ends in a safe place"}, {"kind": "tick", "label": "Check for leaks and weeps on the boiler and pipework"}, {"kind": "tick", "label": "Check the pump and diverter valve work"}, {"kind": "heading", "label": "After servicing"}, {"kind": "tick", "label": "Check any gas joints you disturbed for tightness"}, {"kind": "tick", "label": "Re-check combustion at maximum and minimum rate and record it"}, {"kind": "reading", "label": "CO at maximum rate (after)", "unit": "ppm"}, {"kind": "reading", "label": "CO2 at maximum rate (after)", "unit": "%"}, {"kind": "reading", "label": "CO at minimum rate (after)", "unit": "ppm"}, {"kind": "reading", "label": "CO2 at minimum rate (after)", "unit": "%"}, {"kind": "tick", "label": "Check the gas rate at the meter", "hint": "Where the manufacturer asks for it"}, {"kind": "tick", "label": "Check heating and hot water work, including controls and thermostats"}, {"kind": "tick", "label": "Check hot water temperature and flow rate", "hint": "Combis"}, {"kind": "tick", "label": "Check the safety devices the manual lists"}, {"kind": "tick", "label": "Check a CO alarm is fitted and working; advise if not"}, {"kind": "tick", "label": "Fill in the Benchmark service record and your own records"}, {"kind": "tick", "label": "Deal with any unsafe situation under the Gas Industry Unsafe Situations Procedure", "hint": "Label it, and tell the customer or responsible person"}]</script>
+<script>
+'use strict';
+const KEY = 'ngs_data_v1';
+const app = document.getElementById('app');
+const esc = v => String(v ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+const uid = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 7);
+const pad = n => String(n).padStart(2, '0');
+const isoDay = d => `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
+const today = () => isoDay(new Date());
+const addMonths = (iso, m) => { const [y, mo, d] = iso.split('-').map(Number); const t = new Date(y, mo - 1 + m, 1); const last = new Date(t.getFullYear(), t.getMonth() + 1, 0).getDate(); return isoDay(new Date(t.getFullYear(), t.getMonth(), Math.min(d, last))); };
+const longDate = iso => { if (!/^\d{4}-\d{2}-\d{2}$/.test(iso || '')) return ''; const [y, m, d] = iso.split('-').map(Number); return new Date(y, m - 1, d).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' }); };
+const daysTo = iso => { if (!/^\d{4}-\d{2}-\d{2}$/.test(iso || '')) return null; const [y, m, d] = iso.split('-').map(Number); const t = new Date(); return Math.round((Date.UTC(y, m - 1, d) - Date.UTC(t.getFullYear(), t.getMonth(), t.getDate())) / 86400000); };
+const ICON = {
+  chev: '<svg class="chev" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M9 6l6 6-6 6"/></svg>',
+  back: '<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M15 6l-6 6 6 6"/></svg>',
+  tick: '<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>',
+  lock: '<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>',
+};
+
+// ---------- data ----------
+function starterServices() {
+  const items = JSON.parse(document.getElementById('starter').textContent).map(i => ({ id: uid(), ...i }));
+  return [{ id: uid(), name: 'Boiler service', items }];
+}
+let data = load();
+function load() {
+  try {
+    const d = JSON.parse(localStorage.getItem(KEY));
+    if (d && Array.isArray(d.services) && Array.isArray(d.jobs)) return d;
+  } catch (e) {}
+  return { v: 1, services: starterServices(), jobs: [] };
+}
+function save() {
+  try { localStorage.setItem(KEY, JSON.stringify(data)); return true; }
+  catch (e) { toast('Couldn’t save on this phone. Is storage full or private browsing on?'); return false; }
+}
+try { navigator.storage && navigator.storage.persist && navigator.storage.persist(); } catch (e) {}
+const svc = id => data.services.find(s => s.id === id);
+const job = id => data.jobs.find(j => j.id === id);
+
+function toast(msg) {
+  const t = document.createElement('div'); t.className = 'toast'; t.textContent = msg; document.body.appendChild(t);
+  setTimeout(() => t.remove(), 2200);
+}
+
+// ---------- job helpers ----------
+const checkItems = j => j.items.filter(i => i.kind !== 'heading');
+function jobProgress(j) {
+  const its = checkItems(j); let done = 0;
+  for (const i of its) { const a = j.answers[i.id]; if (a && String(a).trim()) done++; }
+  return { done, total: its.length };
+}
+function jobTitle(j) { return j.customer.address.trim() || j.customer.name.trim() || 'New job'; }
+function dueState(j) {
+  if (!j.done || !j.nextDue) return null;
+  const n = daysTo(j.nextDue);
+  if (n === null) return null;
+  return n < 0 ? 'overdue' : n <= 30 ? 'soon' : 'later';
+}
+// The latest finished job for each address, so older visits don't show as due.
+function latestByAddress() {
+  const m = new Map();
+  for (const j of data.jobs) {
+    if (!j.done) continue;
+    const k = (j.customer.address || j.customer.name).trim().toLowerCase(); if (!k) continue;
+    const cur = m.get(k); if (!cur || cur.date < j.date) m.set(k, j);
+  }
+  return new Set([...m.values()].map(j => j.id));
+}
+
+function jobText(j) {
+  const L = [];
+  L.push(`${j.serviceName} · ${longDate(j.date)}`);
+  const c = j.customer, a = j.appliance;
+  if (c.name || c.address) L.push([c.name, c.address].filter(Boolean).join(', '));
+  if (c.phone || c.email) L.push([c.phone, c.email].filter(Boolean).join(' · '));
+  const ap = [a.make, a.model].filter(Boolean).join(' ') + (a.gc ? ` (GC ${a.gc})` : '') + (a.location ? `, ${a.location}` : '');
+  if (ap.trim()) L.push('Appliance: ' + ap.trim());
+  L.push('');
+  for (const i of j.items) {
+    const v = j.answers[i.id];
+    if (i.kind === 'heading') { L.push('', i.label.toUpperCase()); continue; }
+    if (i.kind === 'tick') L.push(`${v === 'yes' ? '[x]' : v === 'na' ? '[N/A]' : '[ ]'} ${i.label}`);
+    else if (i.kind === 'reading') L.push(`${i.label}: ${v ? v + (i.unit ? ' ' + i.unit : '') : '—'}`);
+    else L.push(`${i.label}: ${v || '—'}`);
+  }
+  if (j.parts.trim()) L.push('', 'Parts used: ' + j.parts.trim());
+  if (j.notes.trim()) L.push('', 'Notes: ' + j.notes.trim());
+  if (j.nextDue) L.push('', 'Next service due: ' + longDate(j.nextDue));
+  return L.join('\n').replace(/\n{3,}/g, '\n\n');
+}
+async function shareJob(j) {
+  const text = jobText(j);
+  try {
+    if (navigator.share) { await navigator.share({ title: `${j.serviceName} – ${jobTitle(j)}`, text }); return; }
+  } catch (e) { if (e && e.name === 'AbortError') return; }
+  try { await navigator.clipboard.writeText(text); toast('Copied. Paste it into a message or email.'); }
+  catch (e) { alert(text); }
+}
+
+// ---------- views ----------
+let jobFilter = 'all', jobQuery = '', editing = null; // editing = { id, before } while a finished job is unlocked
+function band(title, sub, extra = '') {
+  return `<header class="band"><div class="wrap"><div class="brandrow"><img src="icons/icon-192.png" alt=""><span><b>NG Services</b><small>Your services and checklists</small></span></div>
+  <div class="hello">${esc(title)}</div>${sub ? `<div class="hellosub">${esc(sub)}</div>` : ''}${extra}</div></header>`;
+}
+function setTab(t) { document.querySelectorAll('nav.tabs a').forEach(a => { if (a.dataset.tab === t) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); }); }
+
+function jobsView() {
+  setTab('jobs');
+  const latest = latestByAddress();
+  const due = data.jobs.filter(j => latest.has(j.id) && (dueState(j) === 'soon' || dueState(j) === 'overdue'));
+  const drafts = data.jobs.filter(j => !j.done).length;
+  const q = jobQuery.trim().toLowerCase();
+  let list = [...data.jobs].sort((a, b) => (b.date || '').localeCompare(a.date || '') || b.updatedAt - a.updatedAt);
+  if (jobFilter === 'due') list = list.filter(j => due.includes(j));
+  if (jobFilter === 'open') list = list.filter(j => !j.done);
+  if (q) list = list.filter(j => [j.serviceName, j.customer.name, j.customer.address, j.appliance.make, j.appliance.model, j.appliance.gc, j.notes].join(' ').toLowerCase().includes(q));
+  const sub = !data.jobs.length ? 'Pick one of your services and tick through it' : due.length ? `${due.length} service${due.length === 1 ? '' : 's'} due within 30 days` : drafts ? `${drafts} job${drafts === 1 ? '' : 's'} not finished` : 'Nothing due in the next 30 days';
+  let h = band('Jobs', sub);
+  h += `<main class="wrap">`;
+  if (data.jobs.length) {
+    h += `<div class="search"><input class="t" type="search" id="q" placeholder="Search address, customer, boiler…" value="${esc(jobQuery)}" aria-label="Search jobs"></div>
+    <div class="chips">${[['all', 'All'], ['due', `Due soon${due.length ? ' (' + due.length + ')' : ''}`], ['open', `Not finished${drafts ? ' (' + drafts + ')' : ''}`]].map(([k, l]) => `<button class="chip" data-filter="${k}" aria-pressed="${jobFilter === k}">${l}</button>`).join('')}</div>`;
+  }
+  h += `<div class="sec"><div class="card">`;
+  if (!list.length) h += `<div class="empty">${data.jobs.length ? 'No jobs match.' : 'No jobs yet. Tap <b>New job</b> to start one.'}</div>`;
+  for (const j of list) {
+    const p = jobProgress(j), ds = latest.has(j.id) ? dueState(j) : null;
+    const [label, col] = !j.done ? ['In progress', 'var(--brand)'] : ds === 'overdue' ? ['Service overdue', 'var(--bad)'] : ds === 'soon' ? ['Due soon', 'var(--low)'] : ['Done', 'var(--ok)'];
+    const ap = [j.appliance.make, j.appliance.model].filter(Boolean).join(' ');
+    h += `<a class="row" href="#job-${esc(j.id)}"><span class="strip" style="background:${col}"></span><span class="grow"><b>${esc(jobTitle(j))}</b>
+      <span class="rs">${esc([j.customer.name && j.customer.address ? j.customer.name : '', j.serviceName, ap].filter(Boolean).join(' · '))}</span><br>
+      <span class="rs">${esc(longDate(j.date))}${!j.done ? ` · ${p.done}/${p.total} done` : j.nextDue ? ` · next due ${esc(longDate(j.nextDue))}` : ''}</span></span>
+      <span class="pill" style="color:${col};background:var(--bg)">${label}</span></a>`;
+  }
+  h += `</div></div></main><div class="cta"><button class="btn pri" id="newjob">+ New job</button></div>`;
+  app.innerHTML = h;
+}
+
+function pickView() {
+  setTab('jobs');
+  let h = band('New job', 'Which service are you doing?', `<div style="margin-top:10px"><a class="back" href="#jobs">${ICON.back}Jobs</a></div>`);
+  h += `<main class="wrap"><div class="sec"><div class="card">`;
+  if (!data.services.length) h += `<div class="empty">You have no services yet. Add one in <a href="#services">My services</a>.</div>`;
+  for (const s of data.services) {
+    const n = s.items.filter(i => i.kind !== 'heading').length;
+    h += `<button class="row" data-start="${esc(s.id)}"><span class="grow"><b>${esc(s.name)}</b><span class="rs">${n} item${n === 1 ? '' : 's'}</span></span>${ICON.chev}</button>`;
+  }
+  h += `</div></div><p class="note">To change what's on a list, go to <a href="#services">My services</a>. Jobs keep the list as it was when they were started.</p></main>`;
+  app.innerHTML = h;
+}
+
+function itemRow(j, i) {
+  const v = j.answers[i.id] || '';
+  if (i.kind === 'heading') return `<div class="ghead">${esc(i.label)}</div>`;
+  const hint = i.hint ? `<span class="hint">${esc(i.hint)}</span>` : '';
+  if (i.kind === 'tick') return `<div class="item${v === 'yes' ? ' done' : ''}${v === 'na' ? ' isna' : ''}"><button class="tickb" data-tick="${esc(i.id)}" aria-pressed="${v === 'yes'}" aria-label="${esc(i.label)}">${v === 'yes' ? ICON.tick : ''}</button><span class="txt">${esc(i.label)}${hint}</span><button class="na" data-na="${esc(i.id)}" aria-pressed="${v === 'na'}" aria-label="Not applicable: ${esc(i.label)}">N/A</button></div>`;
+  if (i.kind === 'reading') return `<div class="item"><span class="txt">${esc(i.label)}${hint}</span><label class="reading"><input inputmode="decimal" data-ans="${esc(i.id)}" value="${esc(v)}" aria-label="${esc(i.label)}" placeholder="–">${i.unit ? `<span>${esc(i.unit)}</span>` : ''}</label></div>`;
+  return `<div class="item" style="display:block"><span class="txt">${esc(i.label)}${hint}</span><textarea class="t" data-ans="${esc(i.id)}" rows="2" style="margin-top:6px;min-height:60px" aria-label="${esc(i.label)}">${esc(v)}</textarea></div>`;
+}
+
+function jobView(id) {
+  setTab('jobs');
+  const j = job(id);
+  if (!j) { app.innerHTML = band('Not found', '') + `<main class="wrap"><div class="empty">This job has been deleted. <a href="#jobs">Back to jobs</a></div></main>`; return; }
+  const locked = j.done && !(editing && editing.id === j.id);
+  const p = jobProgress(j), c = j.customer, a = j.appliance;
+  const extra = `<div style="margin-top:10px"><a class="back" href="#jobs">${ICON.back}Jobs</a></div>` +
+    (!j.done ? `<div class="progress" aria-label="${p.done} of ${p.total} done"><i style="width:${p.total ? (p.done / p.total) * 100 : 0}%"></i></div><div class="hellosub" style="margin-top:4px">${p.done} of ${p.total} done</div>` : '');
+  let h = band(jobTitle(j), `${j.serviceName} · ${longDate(j.date)}${j.done ? ' · Done' : ''}`, extra);
+  h += `<main class="wrap">`;
+  if (j.done) {
+    h += locked
+      ? `<div class="lockbar">${ICON.lock}<p>Finished and locked, so it can't be changed by accident.</p><button class="btn sm" id="unlock">Edit</button></div>`
+      : `<div class="lockbar editing"><p>Editing. Tap Save to keep your changes, or Cancel to undo them.</p><div class="btns"><button class="btn sm" id="cancelEdit" style="background:var(--card);color:var(--ink)">Cancel</button><button class="btn sm pri" id="saveEdit">Save</button></div></div>`;
+  }
+  h += `<fieldset ${locked ? 'disabled' : ''}>`;
+  h += `<div class="sec"><div class="sech"><h2>Customer</h2></div><div class="card pad">
+    <label class="f"><span>Name</span><input class="t" data-f="customer.name" value="${esc(c.name)}" autocapitalize="words"></label>
+    <label class="f"><span>Address</span><input class="t" data-f="customer.address" value="${esc(c.address)}" autocapitalize="words" placeholder="e.g. 12 Station Road, LS6 2AB"></label>
+    <div class="two"><label class="f"><span>Phone</span><input class="t" data-f="customer.phone" value="${esc(c.phone)}" inputmode="tel"></label>
+    <label class="f"><span>Email</span><input class="t" data-f="customer.email" value="${esc(c.email)}" inputmode="email" autocapitalize="off"></label></div></div></div>`;
+  h += `<div class="sec"><div class="sech"><h2>Appliance</h2></div><div class="card pad">
+    <div class="two"><label class="f"><span>Make</span><input class="t" data-f="appliance.make" value="${esc(a.make)}" autocapitalize="words" placeholder="e.g. Worcester Bosch"></label>
+    <label class="f"><span>Model</span><input class="t" data-f="appliance.model" value="${esc(a.model)}" placeholder="e.g. Greenstar 4000 30kW"></label></div>
+    <div class="two"><label class="f"><span>GC number</span><input class="t" data-f="appliance.gc" value="${esc(a.gc)}" placeholder="e.g. 47-800-32"></label>
+    <label class="f"><span>Location</span><input class="t" data-f="appliance.location" value="${esc(a.location)}" placeholder="e.g. Kitchen"></label></div></div></div>`;
+  h += `<div class="sec"><div class="sech"><h2>${esc(j.serviceName)}</h2><span class="note">${p.done}/${p.total}</span></div><div class="card">${j.items.map(i => itemRow(j, i)).join('')}</div></div>`;
+  h += `<div class="sec"><div class="sech"><h2>Finishing</h2></div><div class="card pad">
+    <label class="f"><span>Parts used</span><textarea class="t" data-f="parts" rows="2" placeholder="e.g. Burner door seal, electrode gasket">${esc(j.parts)}</textarea></label>
+    <label class="f"><span>Notes and advice</span><textarea class="t" data-f="notes" rows="3" placeholder="Anything found, advice given">${esc(j.notes)}</textarea></label>
+    <div class="two"><label class="f"><span>Date of service</span><input class="t" type="date" data-f="date" value="${esc(j.date)}"></label>
+    <label class="f"><span>Next service due</span><input class="t" type="date" data-f="nextDue" value="${esc(j.nextDue)}"></label></div>
+    <div class="note">The next service date is 12 months after the service unless you change it.</div></div></div>`;
+  h += `</fieldset>`;
+  h += `<div class="sec btns"><button class="btn" id="share">Share as text</button><button class="btn warn" id="deljob">Delete job</button></div>`;
+  h += `</main>`;
+  if (!j.done) h += `<div class="cta"><button class="btn pri" id="finish">${p.done < p.total ? `Finish job (${p.total - p.done} left)` : 'Finish job'}</button></div>`;
+  app.innerHTML = h;
+}
+
+function servicesView() {
+  setTab('services');
+  let h = band('My services', 'Your own list for each service you do');
+  h += `<main class="wrap"><div class="sec"><div class="card">`;
+  if (!data.services.length) h += `<div class="empty">No services yet.</div>`;
+  for (const s of data.services) {
+    const n = s.items.filter(i => i.kind !== 'heading').length, r = s.items.filter(i => i.kind === 'reading').length;
+    h += `<a class="row" href="#svc-${esc(s.id)}"><span class="grow"><b>${esc(s.name)}</b><span class="rs">${n} item${n === 1 ? '' : 's'}${r ? ` · ${r} reading${r === 1 ? '' : 's'}` : ''}</span></span>${ICON.chev}</a>`;
+  }
+  h += `</div></div><form class="sec card pad" id="addsvc"><label class="f"><span>Add a service</span><input class="t" id="svcname" placeholder="e.g. Gas fire service, Cooker safety check" required autocapitalize="sentences"></label><button class="btn pri block">Add service</button></form>
+  <p class="note">Each job keeps a copy of the list it was started with, so changing a list here never changes jobs you've already done.</p></main>`;
+  app.innerHTML = h;
+}
+
+function serviceView(id) {
+  setTab('services');
+  const s = svc(id);
+  if (!s) { location.hash = 'services'; return; }
+  let h = band(s.name, 'Edit the list for this service', `<div style="margin-top:10px"><a class="back" href="#services">${ICON.back}My services</a></div>`);
+  h += `<main class="wrap"><div class="sec card pad"><label class="f" style="margin:0"><span>Service name</span><input class="t" id="rename" value="${esc(s.name)}"></label></div>`;
+  h += `<div class="sec"><div class="sech"><h2>The list</h2><span class="note">${s.items.length} line${s.items.length === 1 ? '' : 's'}</span></div><div class="card">`;
+  if (!s.items.length) h += `<div class="empty">Nothing on this list yet. Add items below.</div>`;
+  s.items.forEach((i, n) => {
+    const k = { tick: 'Tick', reading: 'Reading', text: 'Note', heading: 'Heading' }[i.kind] || i.kind;
+    h += `<div class="erow${i.kind === 'heading' ? ' h' : ''}"><span class="kind k-${esc(i.kind)}">${k}</span><span class="lbl">${esc(i.label)}${i.unit ? ` <span class="rs">(${esc(i.unit)})</span>` : ''}${i.hint ? `<br><span class="rs">${esc(i.hint)}</span>` : ''}</span>
+      <span class="ebtns"><button class="ib" data-up="${n}" aria-label="Move up" ${n === 0 ? 'disabled' : ''}>↑</button><button class="ib" data-down="${n}" aria-label="Move down" ${n === s.items.length - 1 ? 'disabled' : ''}>↓</button><button class="ib" data-edit="${n}" aria-label="Edit">✎</button><button class="ib del" data-delitem="${n}" aria-label="Delete">✕</button></span></div>`;
+  });
+  h += `</div></div>`;
+  h += `<form class="sec card pad" id="additem"><div class="sech" style="margin:0 0 10px"><h2 id="addh">Add to the list</h2></div>
+    <label class="f"><span>What it says</span><input class="t" id="ilabel" required placeholder="e.g. Clean the condensate trap"></label>
+    <label class="f"><span>Type</span><select class="t" id="ikind"><option value="tick">Tick (done or N/A)</option><option value="reading">Reading (a number)</option><option value="text">Note (some text)</option><option value="heading">Heading (groups the list)</option></select></label>
+    <label class="f" id="unitf" hidden><span>Unit</span><input class="t" id="iunit" placeholder="e.g. mbar, ppm, %, bar"></label>
+    <label class="f"><span>Extra detail (optional)</span><input class="t" id="ihint" placeholder="Shown smaller under the item"></label>
+    <input type="hidden" id="iedit" value="">
+    <div class="btns"><button class="btn pri" id="isubmit" style="flex:1">Add to the list</button><button type="button" class="btn" id="icancel" hidden>Cancel</button></div></form>`;
+  h += `<div class="sec btns"><button class="btn" id="dupsvc">Copy this service</button><button class="btn warn" id="delsvc">Delete service</button></div></main>`;
+  app.innerHTML = h;
+}
+
+function backupView() {
+  setTab('backup');
+  const done = data.jobs.filter(j => j.done).length;
+  let h = band('Backup', `${data.services.length} service${data.services.length === 1 ? '' : 's'} · ${data.jobs.length} job${data.jobs.length === 1 ? '' : 's'} (${done} finished)`);
+  h += `<main class="wrap"><div class="sec card pad"><p style="margin-top:0">Your services and jobs are saved on this phone only. If you open the app from a Home Screen icon, deleting the icon deletes them too. Save a backup now and then, to Files, iCloud Drive or email.</p>
+  <div class="btns"><button class="btn pri" id="export">Save a backup</button><button class="btn" id="import">Restore a backup</button></div></div>
+  <p class="note">Restoring replaces everything in the app with what's in the backup file.</p></main>`;
+  app.innerHTML = h;
+}
+
+function route() {
+  const hsh = location.hash.slice(1) || 'jobs';
+  const m = hsh.match(/^(job|svc)-(.+)$/);
+  if (editing && !(m && m[1] === 'job' && m[2] === editing.id)) leaveEditing();
+  if (m && m[1] === 'job') jobView(m[2]);
+  else if (m && m[1] === 'svc') serviceView(m[2]);
+  else if (hsh === 'new') pickView();
+  else if (hsh === 'services') servicesView();
+  else if (hsh === 'backup') backupView();
+  else jobsView();
+}
+function rerender() { const y = window.scrollY; route(); window.scrollTo(0, y); }
+window.addEventListener('hashchange', () => { route(); window.scrollTo(0, 0); });
+
+// Leaving a job you were editing: ask whether to keep the changes.
+function leaveEditing() {
+  const e = editing; editing = null;
+  const j = job(e.id); if (!j) return;
+  if (JSON.stringify(j) !== e.before && !confirm('Save your changes to this job?\n\nOK keeps them. Cancel puts it back as it was.')) {
+    Object.assign(j, JSON.parse(e.before)); save();
+  }
+}
+
+// ---------- events ----------
+function setPath(obj, path, v) { const k = path.split('.'); let o = obj; while (k.length > 1) o = o[k.shift()]; o[k[0]] = v; }
+app.addEventListener('input', e => {
+  const t = e.target, id = (location.hash.match(/^#job-(.+)$/) || [])[1];
+  if (t.id === 'q') { jobQuery = t.value; const pos = t.selectionStart; jobsView(); const q = document.getElementById('q'); q.focus(); q.setSelectionRange(pos, pos); return; }
+  if (t.id === 'rename') { const s = svc((location.hash.match(/^#svc-(.+)$/) || [])[1]); if (s) { s.name = t.value; save(); } return; }
+  if (!id) return;
+  const j = job(id); if (!j) return;
+  if (t.dataset.f) {
+    setPath(j, t.dataset.f, t.value);
+    // Moving the service date moves the next service date with it, unless it was changed by hand.
+    if (t.dataset.f === 'date' && t.value && (!j.nextDue || j.nextDueAuto)) { j.nextDue = addMonths(t.value, 12); j.nextDueAuto = true; const n = app.querySelector('[data-f="nextDue"]'); if (n) n.value = j.nextDue; }
+    if (t.dataset.f === 'nextDue') j.nextDueAuto = false;
+  }
+  if (t.dataset.ans) j.answers[t.dataset.ans] = t.value.replace(',', '.');
+  j.updatedAt = Date.now(); save();
+});
+app.addEventListener('change', e => {
+  const t = e.target;
+  if (t.id === 'ikind') { document.getElementById('unitf').hidden = t.value !== 'reading'; }
+  if (t.dataset && t.dataset.ans) rerender(); // refresh the progress count
+});
+app.addEventListener('click', e => {
+  const t = e.target.closest('button'); if (!t) return;
+  const jid = (location.hash.match(/^#job-(.+)$/) || [])[1], sid = (location.hash.match(/^#svc-(.+)$/) || [])[1];
+  if (t.dataset.filter) { jobFilter = t.dataset.filter; jobsView(); return; }
+  if (t.id === 'newjob') { location.hash = 'new'; return; }
+  if (t.dataset.start) {
+    const s = svc(t.dataset.start); if (!s) return;
+    const d = today();
+    const j = { id: uid(), serviceId: s.id, serviceName: s.name, items: JSON.parse(JSON.stringify(s.items)), answers: {},
+      customer: { name: '', address: '', phone: '', email: '' }, appliance: { make: '', model: '', gc: '', location: '' },
+      date: d, nextDue: addMonths(d, 12), nextDueAuto: true, parts: '', notes: '', done: false, createdAt: Date.now(), updatedAt: Date.now() };
+    data.jobs.unshift(j); save(); location.hash = 'job-' + j.id; return;
+  }
+  if (jid) {
+    const j = job(jid); if (!j) return;
+    if (t.dataset.tick) { j.answers[t.dataset.tick] = j.answers[t.dataset.tick] === 'yes' ? '' : 'yes'; j.updatedAt = Date.now(); save(); rerender(); return; }
+    if (t.dataset.na) { j.answers[t.dataset.na] = j.answers[t.dataset.na] === 'na' ? '' : 'na'; j.updatedAt = Date.now(); save(); rerender(); return; }
+    if (t.id === 'finish') {
+      const p = jobProgress(j);
+      if (!j.customer.address.trim() && !j.customer.name.trim()) { alert('Add the customer’s name or address first.'); return; }
+      if (p.done < p.total && !confirm(`${p.total - p.done} item${p.total - p.done === 1 ? ' isn’t' : 's aren’t'} filled in. Finish the job anyway?`)) return;
+      j.done = true; j.updatedAt = Date.now(); save(); toast('Job finished and saved'); rerender(); return;
+    }
+    if (t.id === 'unlock') { if (confirm('Edit this finished job?\n\nMake your changes, then tap Save.')) { editing = { id: j.id, before: JSON.stringify(j) }; rerender(); } return; }
+    if (t.id === 'saveEdit') { editing = null; toast('Changes saved'); rerender(); return; }
+    if (t.id === 'cancelEdit') {
+      if (JSON.stringify(j) !== editing.before && !confirm('Discard your changes?')) return;
+      Object.assign(j, JSON.parse(editing.before)); editing = null; save(); rerender(); return;
+    }
+    if (t.id === 'share') { shareJob(j); return; }
+    if (t.id === 'deljob') { if (confirm('Delete this job? This can’t be undone.')) { editing = null; data.jobs = data.jobs.filter(x => x.id !== j.id); save(); location.hash = 'jobs'; } return; }
+  }
+  if (sid) {
+    const s = svc(sid); if (!s) return;
+    const n = +(t.dataset.up ?? t.dataset.down ?? t.dataset.delitem ?? t.dataset.edit ?? -1);
+    if (t.dataset.up !== undefined && n > 0) { [s.items[n - 1], s.items[n]] = [s.items[n], s.items[n - 1]]; save(); rerender(); return; }
+    if (t.dataset.down !== undefined && n < s.items.length - 1) { [s.items[n + 1], s.items[n]] = [s.items[n], s.items[n + 1]]; save(); rerender(); return; }
+    if (t.dataset.delitem !== undefined) { if (confirm(`Remove “${s.items[n].label}” from this list?`)) { s.items.splice(n, 1); save(); rerender(); } return; }
+    if (t.dataset.edit !== undefined) {
+      const i = s.items[n];
+      document.getElementById('ilabel').value = i.label; document.getElementById('ikind').value = i.kind;
+      document.getElementById('iunit').value = i.unit || ''; document.getElementById('ihint').value = i.hint || '';
+      document.getElementById('iedit').value = String(n); document.getElementById('addh').textContent = 'Change this item';
+      document.getElementById('isubmit').textContent = 'Save item'; document.getElementById('icancel').hidden = false;
+      document.getElementById('unitf').hidden = i.kind !== 'reading';
+      document.getElementById('additem').scrollIntoView({ behavior: 'smooth' }); document.getElementById('ilabel').focus(); return;
+    }
+    if (t.id === 'icancel') { rerender(); return; }
+    if (t.id === 'dupsvc') { const c = { id: uid(), name: s.name + ' (copy)', items: s.items.map(i => ({ ...i, id: uid() })) }; data.services.push(c); save(); location.hash = 'svc-' + c.id; toast('Copied. Rename it and change the list.'); return; }
+    if (t.id === 'delsvc') { if (confirm(`Delete “${s.name}”?\n\nJobs you've already done with it are kept.`)) { data.services = data.services.filter(x => x.id !== s.id); save(); location.hash = 'services'; } return; }
+  }
+  if (t.id === 'export') {
+    const name = `ng-services-backup-${today()}.json`;
+    const blob = new Blob([JSON.stringify({ ...data, exportedAt: new Date().toISOString() })], { type: 'application/json' });
+    const file = new File([blob], name, { type: 'application/json' });
+    if (navigator.canShare && navigator.canShare({ files: [file] })) { navigator.share({ files: [file], title: name }).catch(() => {}); return; }
+    const url = URL.createObjectURL(blob), a = document.createElement('a'); a.href = url; a.download = name; document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(url), 2000); return;
+  }
+  if (t.id === 'import') { const f = document.getElementById('filein'); f.value = ''; f.click(); return; }
+});
+app.addEventListener('submit', e => {
+  e.preventDefault();
+  if (e.target.id === 'addsvc') {
+    const name = document.getElementById('svcname').value.trim(); if (!name) return;
+    const s = { id: uid(), name, items: [] }; data.services.push(s); save(); location.hash = 'svc-' + s.id; return;
+  }
+  if (e.target.id === 'additem') {
+    const s = svc((location.hash.match(/^#svc-(.+)$/) || [])[1]); if (!s) return;
+    const label = document.getElementById('ilabel').value.trim(); if (!label) return;
+    const kind = document.getElementById('ikind').value, unit = document.getElementById('iunit').value.trim(), hint = document.getElementById('ihint').value.trim();
+    const it = { kind, label }; if (kind === 'reading' && unit) it.unit = unit; if (hint) it.hint = hint;
+    const ed = document.getElementById('iedit').value;
+    if (ed !== '') s.items[+ed] = { id: s.items[+ed].id, ...it }; else s.items.push({ id: uid(), ...it });
+    save(); rerender(); toast(ed !== '' ? 'Item changed' : 'Added to the list');
+    if (ed === '') { const l = document.getElementById('ilabel'); l && l.focus(); document.getElementById('ikind').value = kind; document.getElementById('unitf').hidden = kind !== 'reading'; }
+  }
+});
+document.getElementById('filein').addEventListener('change', async e => {
+  const f = e.target.files && e.target.files[0]; if (!f) return;
+  try {
+    const d = JSON.parse(await f.text());
+    if (!d || !Array.isArray(d.services) || !Array.isArray(d.jobs)) throw new Error('not ours');
+    if (!confirm(`Restore this backup?\n\nIt has ${d.services.length} services and ${d.jobs.length} jobs, and replaces everything in the app now.`)) return;
+    data = { v: 1, services: d.services, jobs: d.jobs }; save(); toast('Backup restored'); location.hash = 'jobs'; route();
+  } catch (err) { alert('That file isn’t an NG Services backup.'); }
+});
+
+route();
+if (!localStorage.getItem(KEY)) save();
+if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});
+</script>
+</body>
+</html>
