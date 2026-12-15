@@ -107,6 +107,7 @@ td.na{font:italic 400 13px Inter,sans-serif;color:var(--sub)}
 ul.plain{margin:0;padding:4px 16px 12px 34px;font-size:15px}
 ul.plain li{margin:4px 0}
 ol.plain{margin:0;padding:4px 16px 12px 34px;font-size:15px}ol.plain li{margin:4px 0}
+.fanbad{color:var(--flameText);font-weight:700}.fanok{font-weight:600}
 .fires{display:grid;grid-template-columns:1fr;gap:10px;padding:14px 16px}
 @media(min-width:560px){.fires{grid-template-columns:1fr 1fr}}
 .fire{border-radius:12px;padding:12px 14px;background:var(--tint)}
@@ -331,6 +332,17 @@ function fireHtml(b, f) {
   if (H.exit.length) h += `<div class="subh">To finish</div><ol class="plain">${H.exit.map(s => `<li>${esc(s)}</li>`).join('')}</ol>`;
   if (H.notes.length) h += `<div class="subh">From the manual</div><ul class="plain">${H.notes.map(s => `<li>${esc(s)}</li>`).join('')}</ul>`;
   h += open + srcLine(f, H.ref, 'Follow the manual and the boiler’s own display. Buttons can differ between versions.' + (url ? ' If the PDF opens at page 1, scroll to page ' + esc(String(H.page)) + '.' : ''));
+  return h + `</div></div>`;
+}
+function fanHtml(b, f) {
+  const P = f && f.FP; if (!P) return '';
+  const url = manualAt(f, P.page);
+  let h = `<div class="sec" id="fanp"><div class="sech"><h2>Fan pressure test</h2><span class="note">Does the heat exchanger need cleaning?</span></div><div class="card">`;
+  h += `<table><thead><tr><th>Size</th><th>Clean it</th><th>No cleaning</th></tr></thead><tbody>${P.sizes.map(s => `<tr><td>${esc(s[0])}</td><td class="fanbad">${esc(s[1])}</td><td class="fanok">${esc(s[2])}</td></tr>`).join('')}</tbody></table>`;
+  if (P.how.length) h += `<div class="subh">How to test</div><ol class="plain">${P.how.map(s => `<li>${esc(s)}</li>`).join('')}</ol>`;
+  if (P.notes.length) h += `<div class="subh">From the manual</div><ul class="plain">${P.notes.map(s => `<li>${esc(s)}</li>`).join('')}</ul>`;
+  if (url) h += `<a class="doc main" href="${esc(url)}" target="_blank" rel="noopener"><span class="pdf">PDF</span><span class="grow"><b>Open the manual at this page</b><br><span style="font-size:13px">${esc(P.ref || 'page ' + P.page)}</span></span></a>`;
+  h += srcLine(f, P.ref, 'Natural gas values. Fan pressure readings are negative.');
   return h + `</div></div>`;
 }
 function partsHtml(b, f) {
@@ -561,7 +573,7 @@ function boilerPage(id) {
 
   // figures from the manual
   const f = FIG[id];
-  h += fireHtml(b, f) + limitsHtml(b, f) + gasHtml(b, f) + serviceHtml(b, f) + partsHtml(b, f) + faultsHtml(b, f) + ownHtml(b, m);
+  h += fireHtml(b, f) + limitsHtml(b, f) + fanHtml(b, f) + gasHtml(b, f) + serviceHtml(b, f) + partsHtml(b, f) + faultsHtml(b, f) + ownHtml(b, m);
 
   // page shortcuts
   h += `<div class="sec"><div class="sech"><h2>Page shortcuts</h2></div><div class="card"><div class="pages">${(m.pages || []).map((p, i) => `<span class="pg">${esc(p.label)} <b>p.${esc(p.page)}</b>${canSave() ? `<button aria-label="Remove ${esc(p.label)}" data-delpg="${i}">✕</button>` : ''}</span>`).join('') || '<span class="note">Note where the useful bits are, like wiring diagrams or fault codes. Phones usually open PDFs at page 1, so this tells you where to scroll.</span>'}</div>
