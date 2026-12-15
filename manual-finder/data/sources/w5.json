@@ -670,5 +670,68 @@
     "text": "The CO and combustion ratio are checked; • In chimney sweep mode at maximum output. • In chimney sweep mode at minimum output."
    }
   ]
+ },
+ "fan": {
+  "found": true,
+  "pdfPage": 62,
+  "ref": "9.8 Fan pressure test, Table 26 Natural Gas and LPG values, page 62 (PDF page 62)",
+  "sizes": [
+   {
+    "size": "32kW",
+    "clean": "0 to -3.0 mbar",
+    "ok": "-3.1 to -12 mbar"
+   },
+   {
+    "size": "36kW",
+    "clean": "0 to -3.9 mbar",
+    "ok": "-4.0 to -12 mbar"
+   },
+   {
+    "size": "40kW",
+    "clean": "0 to -5.0 mbar",
+    "ok": "-5.1 to -12 mbar"
+   },
+   {
+    "size": "45kW",
+    "clean": "0 to -4.8 mbar",
+    "ok": "-4.9 to -12 mbar"
+   },
+   {
+    "size": "50kW",
+    "clean": "0 to -6.0 mbar",
+    "ok": "-6.1 to -12 mbar"
+   }
+  ],
+  "how": [
+   "Remove the cap from the test nipple at the mixing device and connect a pressure gauge",
+   "Set the boiler to maximum rated output in chimney sweep mode",
+   "Read the fan pressure (it will be a negative value) and compare it with the table for the boiler output",
+   "Clean the heat exchanger assembly if necessary",
+   "Remove the pressure gauge, refit the cap on the test nipple, then check the gas/air ratio"
+  ],
+  "notes": [
+   "Reading in the white (no cleaning required) area: the heat exchanger, exhaust path and siphon do not need attention",
+   "Reading in the shaded (cleaning required) area: check the siphon is not restricted or blocked, check the exhaust paths for restrictions, clean the heat exchanger with a suitable cleaning tool, then re-check the pressure readings",
+   "If it still fails the fan pressure test after these checks, contact Worcester Bosch for advice",
+   "The same values apply to natural gas and LPG; maintenance tools list a pressure gauge 0 - 30 mbar (minimum resolution 0.1 mbar)"
+  ],
+  "quotes": [
+   {
+    "page": 62,
+    "text": "32kW 0 mbar ? -3.0 mbar -3.1 mbar @ -12 mbar 36kW 0 mbar ? -3.9 mbar -4.0 mbar @ -12 mbar 40kW 0 mbar ? -5.0 mbar -5.1 mbar @ -12 mbar 45kW 0 mbar ? -4.8 mbar -4.9 mbar @ -12 mbar 50kW 0 mbar ? -6.0 mbar -6.1 mbar @ -12 mbar Table 26 Natural Gas and LPG values"
+   },
+   {
+    "page": 62,
+    "text": "Remove the cap from the test nipple, and connect a pressure gauge."
+   },
+   {
+    "page": 62,
+    "text": "Check fan pressure at mixing device with appliance set to maximum rated output in chimney sweep mode."
+   },
+   {
+    "page": 62,
+    "text": "If the manometer reading is within tolerance, in the white area of the table values. Ā The heat exchanger/exhaust path/siphon does not require attention. If the manometer reading is out of tolerance, in the shaded area of the table values then carry out the following checks. Ā Check that the siphon is not restricted or blocked. Ā Check the exhaust paths for restrictions."
+   }
+  ]
  }
 }
