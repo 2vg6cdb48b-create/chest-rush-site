@@ -1,0 +1,806 @@
+{
+ "id": "w10",
+ "new": null,
+ "addGc": [
+  [
+   "28CDi NG",
+   "47-406-77"
+  ],
+  [
+   "32CDi NG",
+   "47-406-79"
+  ],
+  [
+   "36CDi NG",
+   "47-406-81"
+  ]
+ ],
+ "manual": {
+  "url": "https://worcester-bosch.co.uk/support/literature/download/6720813276",
+  "title": "Greenstar CDi Compact ErP Installation, Commissioning and Servicing Instructions",
+  "edition": "6 720 813 276 (2015/07)",
+  "official": true
+ },
+ "limits": {
+  "rows": [
+   {
+    "check": "CO2 (%)",
+    "max": "8.5 to 10.1 (measured after 10 minutes)",
+    "min": "At least 0.2 lower than the max reading, and above 7.5% (measured after 10 minutes)",
+    "kind": ""
+   },
+   {
+    "check": "CO (ppm)",
+    "max": "less than 200",
+    "min": "less than 50",
+    "kind": "service"
+   },
+   {
+    "check": "CO (ppm)",
+    "max": "under 350",
+    "min": "under 350",
+    "kind": "commissioning"
+   },
+   {
+    "check": "CO/CO2 ratio",
+    "max": "under 0.004",
+    "min": "under 0.004",
+    "kind": "commissioning"
+   }
+  ],
+  "notes": [
+   "Table 27 (flue gas analysis, 7.6) gives CO less than 200 ppm at max and less than 50 ppm at min; the commissioning flow chart (Fig. 61) gives CO < 350 ppm and CO/CO2 ratio < 0.004 at max and min. The commissioning section (6.7) also points to 7.6 for the flue gas analysis; the manual does not say which CO figure takes precedence.",
+   "Run at maximum output for at least 10 minutes before checking CO/CO2; readings are 'measured after 10 minutes'.",
+   "Flue integrity (air inlet sample point, case on, max output): O2 equal to, or greater than 20.6%, CO2 less than 0.2%. Outside these = problem with the flue system or combustion circuit, e.g. missing or dislodged seals.",
+   "If CO or ratio fail at max or min (flow chart): check all seals around the burner, internal flue seals and case seals; if still failing, record values, do not adjust the gas valve, turn off and call Worcester, Bosch Group 0330 123 3366.",
+   "If CO2 is out of tolerance check gas inlet pressure, gas rate, fan test pressure, burner condition, flue and air intake, condensate blockages, gas way leaks/obstructions and that the injector is clean; if still out of tolerance the gas valve must be replaced (7.6). At commissioning the gas valve is factory set and must not be adjusted; contact the helpline (6.7).",
+   "Technical data (Table 5) CO2 for NG: 9.1% at max rated output and 8.5% at min rated output (after 10 minutes).",
+   "Analyser must be calibrated, zeroed in fresh air, and of the type specified in BS 7967 (6.7)."
+  ],
+  "ref": "6.7 CO and combustion checks, Fig. 61 flow chart, page 39 (PDF page 39); 7.2 Checking flue integrity, page 42 (PDF page 42); 7.6 Flue gas analysis, Table 27 NG CO/CO2 settings, pages 44-45 (PDF pages 44-45); 3.3 Technical data, Table 5, page 9 (PDF page 9)",
+  "quote": "Maximum setting Between 8.5 and 10.1. Less than 200ppm; Minimum setting A minimum 0.2 lower than the Less than 50ppm; 10 minutes above 7.5%; The minimum CO2 reading must be at least 0.2 lower; CO < 350ppm; CO/CO2 ratio; < 0.004; O2 is equal to, or greater than 20.6%.; CO2 is less than 0.2%; CO2 level at max. rated heat output (after 10 minutes) % 9.1 9.1 9.1"
+ },
+ "gas": {
+  "inlet": "Natural gas: meter 19 - 23 mbar, boiler inlet 18 - 22 mbar, gas control valve 16.5 - 20.5 mbar (allowed drop 1 mbar across pipework, 1.5 mbar across boiler). Working pressure at the boiler must not be less than the meter working pressure minus 1 mbar; meter to gas valve drop must not be more than 2.5 mbar. Measure at the gas valve inlet test point with the boiler at maximum. No nominal inlet pressure is stated.",
+  "rates": [
+   {
+    "size": "28CDi",
+    "max": "3.0 m³/h",
+    "min": "not stated in manual"
+   },
+   {
+    "size": "32CDi",
+    "max": "3.5 m³/h",
+    "min": "not stated in manual"
+   },
+   {
+    "size": "36CDi",
+    "max": "3.9 m³/h",
+    "min": "not stated in manual"
+   }
+  ],
+  "ref": "3.3 Technical data, Table 5, page 9 (PDF page 9); 6.5.1 Checking the gas inlet pressure, Fig. 58, page 37 (PDF page 37); 6.5.2 Checking the gas rate, page 38 (PDF page 38); 7.4 Checking the gas inlet pressure, page 43 (PDF page 43)",
+  "quote": "Gas flow rate - Max. 10 minutes from lighting; Natural Gas G20 m³/h 3.0 3.5 3.9; Natural gas 19 - 23 1 18 - 22 1.5 16.5 - 20.5; The pressure drop from the meter to the gas valve must not be more than 2.5mbar for natural gas or 4mbar for L.P.G.; The gas rate should be measured at the gas meter after the boiler has been operating for a minimum of 10 minutes at maximum output."
+ },
+ "service": {
+  "pdfPage": 42,
+  "ref": "Section 7 Service and spares, pages 42-60 (PDF pages 42-60): 7.1 Inspection and service, page 42; 7.7 Cleaning the heat exchanger, pages 45-46; 7.8 Replacement of parts, page 47",
+  "replace": [
+   "Burner and electrode assembly gaskets and the Flueway sump seal: replace after cleaning the heat exchanger; do not attempt cleaning unless new gaskets and seals are available (7.7)",
+   "Burner gasket: always fit a new gasket when re-assembling the heat exchanger; re-assemble the electrode assembly with a new electrode gasket (7.8.13, 7.8.14)",
+   "Flueway sump seal: replace every time the Flueway to sump connection is disturbed (7.8.10)",
+   "Other seals: on re-assembly check all affected seals for cracks, hardness and deterioration; if damaged or in any doubt replace",
+   "After a gas-related gasket or seal is disturbed or replaced: check gas tightness with a gas sniffer/analyser"
+  ],
+  "checklist": [
+   "Check the terminal and terminal guard (if fitted) are unobstructed and undamaged",
+   "If in a compartment or cupboard, check the service space around the appliance is clear",
+   "Check all system joints and connections, remake any that leak; refill and re-pressurise if applicable",
+   "Operate the appliance and note any irregularities",
+   "Flue integrity at the air inlet sample point, case on, max output: O2 at least 20.6%, CO2 less than 0.2% (7.2)",
+   "Check gas inlet working pressure; do not continue if the correct pressure cannot be achieved (7.4)",
+   "Fan pressure test at max to see if the heat cell needs cleaning (7.5)",
+   "Flue gas analysis: at least 10 minutes at max, then min, check CO/CO2 against Table 27 (7.6)",
+   "If cleaning needed: clean the siphon and refill it with 200 to 250 ml of water (7.7.1)",
+   "Clean the heat exchanger channels with a blade/optional tool and brush, flush with water; fit new burner and electrode gaskets and Flueway sump seal (7.7.2)",
+   "After re-assembly: check gas tightness, re-do the fan pressure test and flue gas analysis",
+   "Complete the service interval record sheet at the rear of the manual"
+  ]
+ },
+ "parts": [
+  {
+   "name": "Burner seal",
+   "number": "8 718 600 24A 0",
+   "ref": "7.9 Short parts list, page 60 (PDF page 60)"
+  },
+  {
+   "name": "Electrodes (including gasket)",
+   "number": "8 718 600 28A 0",
+   "ref": "7.9 Short parts list, page 60 (PDF page 60)"
+  }
+ ],
+ "partsNote": "Short parts list (page 60) numbers the burner seal and the electrodes (including gasket). No part number is given for the Flueway sump seal (manual says to replace it with 'the seal that is provided') or the expansion vessel 'O' ring. Optional heat exchanger cleaning tool: 7 746 901 479.",
+ "faults": [
+  {
+   "code": "9U 233",
+   "meaning": "HCM (Heat Control Module) (locking; reset button)",
+   "check": "Problem with the code plug"
+  },
+  {
+   "code": "b7 257",
+   "meaning": "Internal error (locking)",
+   "check": "Replace control board."
+  },
+  {
+   "code": "C6 215",
+   "meaning": "Fan problem (locking; reset button)",
+   "check": "Fan running too fast"
+  },
+  {
+   "code": "C6 216",
+   "meaning": "Fan problem (locking; reset button)",
+   "check": "Fan running too slow"
+  },
+  {
+   "code": "C7 214",
+   "meaning": "Fan problem (locking; reset button)",
+   "check": "Fan not running"
+  },
+  {
+   "code": "C7 217",
+   "meaning": "No airflow after a defined period of time (locking; reset button)",
+   "check": "Fan not running or airflow blocked"
+  },
+  {
+   "code": "D1 240",
+   "meaning": "Return sensor error / return sensor short circuit (blocking for 300 secs, then locking; reset button)",
+   "check": "Sensor wet or damaged. Wet sensor. Blocks for 300 secs before going to locking error"
+  },
+  {
+   "code": "D1 241",
+   "meaning": "Return sensor error / return sensor disconnected (blocking for 300 secs, then locking; reset button)",
+   "check": "Sensor disconnected or damaged. Blocks for 300 secs before going to locking error"
+  },
+  {
+   "code": "D1 286",
+   "meaning": "Return temperature too high (locking; reset button)",
+   "check": "Boiler overheat"
+  },
+  {
+   "code": "E2 222",
+   "meaning": "Flow sensor short circuit (locking; reset button)",
+   "check": "Flow sensor shorted or damaged."
+  },
+  {
+   "code": "E2 223",
+   "meaning": "Flow sensor open circuit (locking; reset button)",
+   "check": "Flow sensor disconnected or damaged."
+  },
+  {
+   "code": "E5 218",
+   "meaning": "Flow temperature too high (locking; reset button)",
+   "check": "Primary flow sensor overheated"
+  },
+  {
+   "code": "E5 332",
+   "meaning": "Primary flow sensor has exceeded 110°C (locking; reset button)",
+   "check": "Primary flow sensor overheated"
+  },
+  {
+   "code": "E9 219",
+   "meaning": "Safety sensor temperature too high (locking; reset button)",
+   "check": "The main heat exchanger has overheated. Maximum temperature 105°C"
+  },
+  {
+   "code": "E9 220",
+   "meaning": "Safety sensor short circuit (locking; reset button)",
+   "check": "Maximum temperature sensor on the main heat exchanger has failed."
+  },
+  {
+   "code": "E9 221",
+   "meaning": "Safety sensor open circuit (locking; reset button)",
+   "check": "Maximum temperature sensor on the main heat exchanger has not been recognised."
+  },
+  {
+   "code": "E9 224",
+   "meaning": "Max temperature thermostat activated (listed as both locking and blocking)",
+   "check": "Flue gas thermostat overheat"
+  },
+  {
+   "code": "EA 227",
+   "meaning": "No flame detected after ignition (blocks during 4 attempts, then locking; reset button)",
+   "check": "Failure of four ignition attempts. The boiler waits 30 seconds before another attempt is made. No flame is detected; the boiler blocks during 4 attempts before going to locking fault"
+  },
+  {
+   "code": "EA 229",
+   "meaning": "Loss of flame signal during operation (locking; reset button)",
+   "check": "An established flame has been extinguished. Could be caused by: moisture in the sump, due to a blocked sump/condensate trap; a strong wind into the flue"
+  },
+  {
+   "code": "EA 234",
+   "meaning": "Gas valve error (locking; reset button)",
+   "check": "Gas valve coil disconnected"
+  },
+  {
+   "code": "EA 261",
+   "meaning": "Ignition timing error (locking; reset button)",
+   "check": "Flame not established during the first 4 seconds ignition period."
+  },
+  {
+   "code": "F0 237-239, 242-256, 258, 259, 262, 263, 267, 272, 279, 290",
+   "meaning": "Internal error (locking). Status table descriptions: 238 Internal error - replace control board; 239 Watchdog relay error; 242 to 256, 258, 259, 262, 263 Internal error call Bosch helpline; 267 Watchdog time out error; 272 Internal error; 279 AD converter error, unstable measurement; 290 AD converter reference error",
+   "check": "Call Worcester, Bosch Group Technical helpline 0330 123 3366"
+  },
+  {
+   "code": "F0 278",
+   "meaning": "Sensor test failed (locking; reset button)",
+   "check": "On power up all safety sensors are checked. Check has failed."
+  },
+  {
+   "code": "F0 280",
+   "meaning": "Recycle time error (locking; reset button)",
+   "check": "After the burner has stopped, the recycle mode purges gas from the heat exchanger before attempting to burn again. The software has 3.1 seconds to intervene before the boiler goes into this fault condition."
+  },
+  {
+   "code": "F0 338",
+   "meaning": "Too many short burner starts without confirmation (of water flow) (locking; reset button)",
+   "check": "There is an error where the pump is not detecting water."
+  },
+  {
+   "code": "F7 228",
+   "meaning": "Flame error (locking; reset button)",
+   "check": "False flame. Flame detected before burner start."
+  },
+  {
+   "code": "328",
+   "meaning": "Internal error (locking; listed under F7 in Table 33; status table gives no fault code)",
+   "check": "Replace control board"
+  },
+  {
+   "code": "FA 306",
+   "meaning": "False flame error (locking; reset button)",
+   "check": "Flame detected after burner stop"
+  },
+  {
+   "code": "FD 231",
+   "meaning": "Mains power error (locking; reset button)",
+   "check": "Electrical power interruption."
+  },
+  {
+   "code": "FA 364",
+   "meaning": "Gas valve EV2 leak test failed (locking; reset button)",
+   "check": "Gas valve leak."
+  },
+  {
+   "code": "Fb 365",
+   "meaning": "Gas valve EV1 leak test failed (locking; reset button)",
+   "check": "Gas valve leak."
+  },
+  {
+   "code": "A1 281",
+   "meaning": "Pump stuck or running in air (blocking)",
+   "check": "Little or no water in the system."
+  },
+  {
+   "code": "C1 264",
+   "meaning": "Airflow stopped during operation (blocking)",
+   "check": "Fan has stopped."
+  },
+  {
+   "code": "C4 273",
+   "meaning": "Airflow present during last 24 hours (blocking)",
+   "check": "Fan has been running continuously during the past 24 hours."
+  },
+  {
+   "code": "D4 271",
+   "meaning": "Temperature difference between flow and safety sensors exceeds limit (blocking)",
+   "check": "The temperature of the primary flow and the safety sensor on the WB7 should be within 15°C of each other."
+  },
+  {
+   "code": "E9 276",
+   "meaning": "Flow temperature exceeds 95°C (blocking)",
+   "check": "Primary overheat - boiler waits for temperature to reduce; if not it becomes a locking error."
+  },
+  {
+   "code": "E9 277",
+   "meaning": "Safety temperature exceeds 95°C (blocking)",
+   "check": "Main heat exchanger safety sensor overheat - boiler will wait for the temperature to reduce; if not it becomes locking error 219."
+  },
+  {
+   "code": "E9 285",
+   "meaning": "Return temperature exceeds 95°C (blocking)",
+   "check": "The boiler will stop the burn and wait to see if it cools down. If after 2 seconds there is an increase in temperature the boiler will go to locking error 286."
+  },
+  {
+   "code": "EF 349",
+   "meaning": "Central heating, boil detect. Large delta T despite minimum burner (blocking)",
+   "check": "The boiler is operating at minimum burner load and there is a greater than 18°C flow & return temperature difference."
+  },
+  {
+   "code": "212",
+   "meaning": "Safety or flow temperature rises too fast (blocking; no fault code)",
+   "check": "Air lock or reduced water content."
+  },
+  {
+   "code": "213",
+   "meaning": "Temperature difference between supply and return exceeding limit (blocking; Table 34 says no code, status table shows D4)",
+   "check": "Air lock or reduced water content."
+  },
+  {
+   "code": "260",
+   "meaning": "No temperature rise after burner starts (blocking; no fault code)",
+   "check": "Sensor disconnected or no water content."
+  },
+  {
+   "code": "380",
+   "meaning": "Inlet DHW temperature higher than the DHW outlet temperature (blocking; no fault code)",
+   "check": "The output is blocked until the inlet temperature drops below the output temperature."
+  },
+  {
+   "code": "200",
+   "meaning": "CH System is being heated (status code)",
+   "check": "No check given in manual (status code table only)"
+  },
+  {
+   "code": "201",
+   "meaning": "DHW system is being heated (status code)",
+   "check": "No check given in manual (status code table only)"
+  },
+  {
+   "code": "202",
+   "meaning": "Anti rapid cycle mode (status code)",
+   "check": "No check given in manual (status code table only)"
+  },
+  {
+   "code": "203",
+   "meaning": "System stand by (status code)",
+   "check": "No check given in manual (status code table only)"
+  },
+  {
+   "code": "204",
+   "meaning": "System waiting, primary flow temperature above setpoint (status code)",
+   "check": "No check given in manual (status code table only)"
+  },
+  {
+   "code": "205",
+   "meaning": "Waiting for airflow (status code)",
+   "check": "No check given in manual (status code table only)"
+  },
+  {
+   "code": "CE 207",
+   "meaning": "System pressure too low (status code)",
+   "check": "No check given in manual (status code table only)"
+  },
+  {
+   "code": "208",
+   "meaning": "Test mode active due chimney switch (status code)",
+   "check": "No check given in manual (status code table only)"
+  },
+  {
+   "code": "E9 210",
+   "meaning": "Flue-gas thermostat or Air pressure switch activated (status code)",
+   "check": "No check given in manual (status code table only)"
+  },
+  {
+   "code": "211",
+   "meaning": "TTB opened (thermal kickback device) (status code)",
+   "check": "No check given in manual (status code table only)"
+  },
+  {
+   "code": "225",
+   "meaning": "Difference between flow and safety exceeding limit (bi-sensor only) (status code)",
+   "check": "No check given in manual (status code table only)"
+  },
+  {
+   "code": "EA 230",
+   "meaning": "Ionisation signal out of bounds (status code)",
+   "check": "No check given in manual (status code table only)"
+  },
+  {
+   "code": "D3 232",
+   "meaning": "external cut-off switch activated (status code)",
+   "check": "No check given in manual (status code table only)"
+  },
+  {
+   "code": "265",
+   "meaning": "Stand-by mode forced due to energy transfer limit (status code)",
+   "check": "No check given in manual (status code table only)"
+  },
+  {
+   "code": "CE 266",
+   "meaning": "No pressure variation detected after switching pump (status code)",
+   "check": "No check given in manual (status code table only)"
+  },
+  {
+   "code": "268",
+   "meaning": "Component test mode (status code)",
+   "check": "No check given in manual (status code table only)"
+  },
+  {
+   "code": "EA 269",
+   "meaning": "Ignition device activated too long (status code)",
+   "check": "No check given in manual (status code table only)"
+  },
+  {
+   "code": "270",
+   "meaning": "Power up mode (status code)",
+   "check": "No check given in manual (status code table only)"
+  },
+  {
+   "code": "274",
+   "meaning": "Ionisation signal present during last 24 hours (status code)",
+   "check": "No check given in manual (status code table only)"
+  },
+  {
+   "code": "H5 282",
+   "meaning": "No feedback from pump (status code)",
+   "check": "No check given in manual (status code table only)"
+  },
+  {
+   "code": "283",
+   "meaning": "Burner starting (status code)",
+   "check": "No check given in manual (status code table only)"
+  },
+  {
+   "code": "284",
+   "meaning": "Gas valve(s) opened, first safety time started (status code)",
+   "check": "No check given in manual (status code table only)"
+  },
+  {
+   "code": "F0 287",
+   "meaning": "Ionisation sensor shorted (status code)",
+   "check": "No check given in manual (status code table only)"
+  },
+  {
+   "code": "CF 288",
+   "meaning": "Water pressure sensor not connected or short-circuit to supply (status code)",
+   "check": "No check given in manual (status code table only)"
+  },
+  {
+   "code": "CF 289",
+   "meaning": "Water pressure sensor not connected or short-circuit to ground (status code)",
+   "check": "No check given in manual (status code table only)"
+  },
+  {
+   "code": "305",
+   "meaning": "Anti fast cycle mode (status code)",
+   "check": "No check given in manual (status code table only)"
+  },
+  {
+   "code": "307",
+   "meaning": "Pump stuck (status code)",
+   "check": "No check given in manual (status code table only)"
+  },
+  {
+   "code": "308",
+   "meaning": "Pump running in air (status code)",
+   "check": "No check given in manual (status code table only)"
+  },
+  {
+   "code": "309",
+   "meaning": "CH & DHW system are being heated (status code)",
+   "check": "No check given in manual (status code table only)"
+  },
+  {
+   "code": "310",
+   "meaning": "CUS communication error (status code)",
+   "check": "No check given in manual (status code table only)"
+  },
+  {
+   "code": "311",
+   "meaning": "CUS locked (status code)",
+   "check": "No check given in manual (status code table only)"
+  },
+  {
+   "code": "312",
+   "meaning": "CUS blocked (status code)",
+   "check": "No check given in manual (status code table only)"
+  },
+  {
+   "code": "313",
+   "meaning": "CUS reported error condition (status code)",
+   "check": "No check given in manual (status code table only)"
+  },
+  {
+   "code": "314",
+   "meaning": "Mains disconnected during super lockout (status code)",
+   "check": "No check given in manual (status code table only)"
+  },
+  {
+   "code": "315",
+   "meaning": "Several times lack of water flow (status code)",
+   "check": "No check given in manual (status code table only)"
+  },
+  {
+   "code": "E9 316",
+   "meaning": "Flue gas sensor temperature too high (status code)",
+   "check": "No check given in manual (status code table only)"
+  },
+  {
+   "code": "A3 317",
+   "meaning": "Flue gas sensor shorted (status code)",
+   "check": "No check given in manual (status code table only)"
+  },
+  {
+   "code": "E9 318",
+   "meaning": "Flue gas sensor disconnected (status code)",
+   "check": "No check given in manual (status code table only)"
+  },
+  {
+   "code": "321",
+   "meaning": "Self-test of flue gas supervision (status code)",
+   "check": "No check given in manual (status code table only)"
+  },
+  {
+   "code": "322",
+   "meaning": "Code error (status code)",
+   "check": "No check given in manual (status code table only)"
+  },
+  {
+   "code": "A8 323",
+   "meaning": "EMS communication error (status code)",
+   "check": "No check given in manual (status code table only)"
+  },
+  {
+   "code": "324",
+   "meaning": "DHW-NTC defect (status code)",
+   "check": "No check given in manual (status code table only)"
+  },
+  {
+   "code": "325",
+   "meaning": "DHW-NTC not correctly installed (status code)",
+   "check": "No check given in manual (status code table only)"
+  },
+  {
+   "code": "326",
+   "meaning": "Storage-NTC defect (status code)",
+   "check": "No check given in manual (status code table only)"
+  },
+  {
+   "code": "327",
+   "meaning": "Reset-key stuck or short-circuit (status code)",
+   "check": "No check given in manual (status code table only)"
+  },
+  {
+   "code": "CE 329",
+   "meaning": "No pressure variation detected after switching pump (status code)",
+   "check": "No check given in manual (status code table only)"
+  },
+  {
+   "code": "333",
+   "meaning": "Start temporarily not allowed due to flow error on CH (status code)",
+   "check": "No check given in manual (status code table only)"
+  },
+  {
+   "code": "D4 341",
+   "meaning": "CH: supply and/or return temperatures rising too fast (status code)",
+   "check": "No check given in manual (status code table only)"
+  },
+  {
+   "code": "D4 342",
+   "meaning": "HW: supply temperature rising too fast (status code)",
+   "check": "No check given in manual (status code table only)"
+  },
+  {
+   "code": "ED 343",
+   "meaning": "CH: flue gas temperature rising but supply temperature not (status code)",
+   "check": "No check given in manual (status code table only)"
+  },
+  {
+   "code": "ED 344",
+   "meaning": "HW: flue gas temperature rising but supply temperature not (status code)",
+   "check": "No check given in manual (status code table only)"
+  },
+  {
+   "code": "EF 345",
+   "meaning": "Supply and/or return temperatures do not change after burner start (status code)",
+   "check": "No check given in manual (status code table only)"
+  },
+  {
+   "code": "EC 346",
+   "meaning": "Flue gas temperature rising too fast (status code)",
+   "check": "No check given in manual (status code table only)"
+  },
+  {
+   "code": "E3 347",
+   "meaning": "Return temperature higher than supply temperature (some time after burner start) (status code)",
+   "check": "No check given in manual (status code table only)"
+  },
+  {
+   "code": "EE 348",
+   "meaning": "HW: supply temperature too hot (status code)",
+   "check": "No check given in manual (status code table only)"
+  },
+  {
+   "code": "E2 350",
+   "meaning": "Flow sensor shorted (status code)",
+   "check": "No check given in manual (status code table only)"
+  },
+  {
+   "code": "E2 351",
+   "meaning": "Flow sensor disconnected (status code)",
+   "check": "No check given in manual (status code table only)"
+  },
+  {
+   "code": "-- 353",
+   "meaning": "Burn temporarily blocked due to no 20 minute continuous OFF time in last 24 hours. (status code)",
+   "check": "No check given in manual (status code table only)"
+  },
+  {
+   "code": "354",
+   "meaning": "Overpressure setting erased (status code)",
+   "check": "No check given in manual (status code table only)"
+  },
+  {
+   "code": "357",
+   "meaning": "Primary Heat Exchanger air venting program active - approx. 100 seconds (status code)",
+   "check": "No check given in manual (status code table only)"
+  },
+  {
+   "code": "358",
+   "meaning": "Three way valve kick (status code)",
+   "check": "No check given in manual (status code table only)"
+  },
+  {
+   "code": "359",
+   "meaning": "DHW outlet temperature too hot (status code)",
+   "check": "No check given in manual (status code table only)"
+  },
+  {
+   "code": "372",
+   "meaning": "Temporarily ignoring CH requests to limit temperatures of the appliance components (status code)",
+   "check": "No check given in manual (status code table only)"
+  },
+  {
+   "code": "8C 373",
+   "meaning": "SuperLock caused by too frequent thermostat overheat detections during burning (status code)",
+   "check": "No check given in manual (status code table only)"
+  },
+  {
+   "code": "8C 374",
+   "meaning": "SuperLock caused by too frequent ionisation loss during burning (status code)",
+   "check": "No check given in manual (status code table only)"
+  },
+  {
+   "code": "E4 375",
+   "meaning": "Preheat sensor on DHW inlet Short Circuit (status code)",
+   "check": "No check given in manual (status code table only)"
+  },
+  {
+   "code": "E4 376",
+   "meaning": "Preheat sensor on DHW Inlet Open Circuit (status code)",
+   "check": "No check given in manual (status code table only)"
+  },
+  {
+   "code": "CC 800",
+   "meaning": "Outdoor sensor defect (status code)",
+   "check": "No check given in manual (status code table only)"
+  },
+  {
+   "code": "A7 808",
+   "meaning": "Domestic hot water sensor defect (status code)",
+   "check": "No check given in manual (status code table only)"
+  },
+  {
+   "code": "810",
+   "meaning": "Domestic hot water remains cold (status code)",
+   "check": "No check given in manual (status code table only)"
+  },
+  {
+   "code": "828",
+   "meaning": "Water pressure sensor defect (status code)",
+   "check": "No check given in manual (status code table only)"
+  }
+ ],
+ "faultsRef": "8.6 Fault codes, Table 33 Locking fault and cause code listing and Table 34 Blocking codes, pages 72-73 (PDF pages 72-73); 8.5 Information and service menus, status code table, pages 65-66 (PDF pages 65-66). Codes written as fault code + cause/status code (e.g. EA 227).",
+ "gaps": [
+  "The contents page is out of step with the body: it lists e.g. '6.5 Fan pressure test' on page 42, but the body has 7.5 on page 43. Refs here use the section numbers and printed page numbers in the body (printed page = PDF page).",
+  "Minimum gas rate (m³/h) is not stated; the only minimum figure is minimum heat input 7.15 kW (DHW). No nominal inlet pressure is stated.",
+  "CO limits differ: Table 27 (service flue gas analysis) gives less than 200 ppm max / less than 50 ppm min; the commissioning flow chart gives CO < 350 ppm. The manual does not reconcile them.",
+  "No CO/CO2 ratio in Table 27. 6.5.2 says to see Technical data on page 9 for 'gas rates and CO/CO2 ratios', but page 9 gives no ratio; the 0.004 figure comes only from the flow chart.",
+  "Min CO2: Table 27 says at least 0.2 lower than max and above 7.5%, but the worked example (max 9.5%) says min must be between 8.0% and 9.3%; the 8.0% lower figure is not explained.",
+  "Leaving max: commissioning (6.5.1, 6.5.3) says press ok; flue gas analysis (7.6) says press the spanner/return button. Both say it returns to normal; 15-minute timeout stated in commissioning.",
+  "Fan pressure chart (Fig. 70) gives one boundary value per size (no upper limit, scale drawn to -8 mbar); whether the exact boundary value counts as clean or ok is not stated.",
+  "Status code table conflicts with Table 33/34 in places: 237 is shown as C4 (airflow/fan running continuously) in the status table but in the F0 internal-error group in Table 33; 213 is D4 in the status table but 'No code' in Table 34.",
+  "Analyser standard is given as BS 7967 (6.7, page 39) and BS 7927 (7.6, page 44)."
+ ],
+ "fire": {
+  "found": true,
+  "pdfPage": 43,
+  "ref": "7.5.1 Setting the boiler to maximum, page 43 (PDF page 43); 7.6 Flue gas analysis, pages 44-45 (PDF pages 44-45); 6.5.1 and 6.5.3 (commissioning), pages 37-38",
+  "max": [
+   "Run enough water through the DHW circuit so the boiler will not cycle on low heating demand (at 65°C or less it heats CH and DHW with the diverter in mid position)",
+   "With the control panel in the operating position, press and hold the eco and spanner/return buttons together for at least 5 seconds",
+   "The chimney sweep symbol shows at the top of the screen and 'Max' flashes at the bottom",
+   "Allow approximately 30 to 35 seconds to ramp up, let it stabilise and make sure the fan/gas valve do not modulate"
+  ],
+  "min": [
+   "While at maximum, press the down arrow button; 'Min' flashes at the bottom left of the screen",
+   "Allow 30 to 35 seconds to ramp down and let it stabilise at minimum",
+   "To go back to maximum press the UP arrow button ('Max' flashes)"
+  ],
+  "exit": [
+   "Press the spanner/return button and the boiler returns to normal operation (7.6)",
+   "Commissioning sections (6.5.1, 6.5.3) say press the ok button to return to normal operation",
+   "If left in service mode the boiler returns to normal operation after 15 minutes"
+  ],
+  "notes": [
+   "Run at maximum for at least 10 minutes before checking CO/CO2",
+   "Menu 3 parameter 3.1A (maximum heating output) is ignored for CO/CO2 testing; full power is delivered for the test",
+   "When the water temperature reaches 75°C the diverter valve switches to CH only",
+   "Status code 208 = test mode active due chimney switch"
+  ],
+  "quotes": [
+   {
+    "page": 43,
+    "text": "press and hold the eco and buttons together for at least five seconds."
+   },
+   {
+    "page": 45,
+    "text": "Set the boiler to minimum power by pressing the down arrow button."
+   },
+   {
+    "page": 45,
+    "text": "If correct, press the button and the boiler will return to normal"
+   },
+   {
+    "page": 38,
+    "text": "If left in the service mode the control will return to normal operation after 15 minutes."
+   }
+  ]
+ },
+ "fan": {
+  "found": true,
+  "pdfPage": 44,
+  "ref": "7.5 Fan pressure test, page 43 (PDF page 43); 7.5.2 Fan pressure, Fig. 70 Fan pressure readings, page 44 (PDF page 44)",
+  "sizes": [
+   {
+    "size": "28CDi",
+    "clean": "0 to -3.5 mbar",
+    "ok": "more negative than -3.5 mbar"
+   },
+   {
+    "size": "32CDi",
+    "clean": "0 to -4.4 mbar",
+    "ok": "more negative than -4.4 mbar"
+   },
+   {
+    "size": "36CDi",
+    "clean": "0 to -5.4 mbar",
+    "ok": "more negative than -5.4 mbar"
+   }
+  ],
+  "how": [
+   "Switch the boiler off, remove the combustion air intake pipe and the fan pressure test point cover",
+   "Connect the digital manometer pipe to the fan pressure test point, then refit the combustion air intake pipe",
+   "Switch on and set to max: hold eco and the spanner/return button for at least 5 seconds ('Max' flashes); let it stabilise",
+   "Run enough water through the DHW circuit so the boiler does not cycle",
+   "With the air intake pipe fitted and the boiler at max, read the fan pressure (it reads negative) against Fig. 70",
+   "Afterwards switch off, remove the air intake pipe, disconnect the manometer, refit the test point cover and air intake pipe"
+  ],
+  "notes": [
+   "White area of the chart = heat exchanger/exhaust path/siphon needs no attention; black area = check the siphon is not blocked, check exhaust paths for restrictions, clean the heat exchanger (7.7), then re-check",
+   "If it still fails after those checks, contact Worcester, Bosch Group for advice",
+   "Repeat the fan pressure test after heat exchanger cleaning and re-assembly",
+   "LPG models have the same chart values (28kW -3.5, 32kW -4.4, 36kW -5.4)"
+  ],
+  "quotes": [
+   {
+    "page": 44,
+    "text": "36kW: - 5.4 32kW: - 4.4 1 28kW: - 3.5 0 -1 -2 -3 -4 -5 -6 -7 -8 mbar LPG Boilers"
+   },
+   {
+    "page": 44,
+    "text": "The pressure will read negative, refer to the chart in figure 70 below."
+   },
+   {
+    "page": 44,
+    "text": "If the manometer reading is in the white area of the chart the heat exchanger/exhaust path/siphon does not require attention."
+   },
+   {
+    "page": 44,
+    "text": "If the manometer reading is in the black area of the chart then carry out the following checks: – Check that the siphon is not blocked."
+   }
+  ]
+ }
+}

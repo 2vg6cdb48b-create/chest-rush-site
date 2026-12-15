@@ -107,6 +107,7 @@ td.na{font:italic 400 13px Inter,sans-serif;color:var(--sub)}
 ul.plain{margin:0;padding:4px 16px 12px 34px;font-size:15px}
 ul.plain li{margin:4px 0}
 ol.plain{margin:0;padding:4px 16px 12px 34px;font-size:15px}ol.plain li{margin:4px 0}
+.fanbad{color:var(--flameText);font-weight:700}.fanok{font-weight:600}
 .fires{display:grid;grid-template-columns:1fr;gap:10px;padding:14px 16px}
 @media(min-width:560px){.fires{grid-template-columns:1fr 1fr}}
 .fire{border-radius:12px;padding:12px 14px;background:var(--tint)}
@@ -179,7 +180,7 @@ ol.plain{margin:0;padding:4px 16px 12px 34px;font-size:15px}ol.plain li{margin:4
 {"id":"w7","b":"wb","r":"Greenstar 8000+ regular","t":"Regular","v":[["30 R NG","41-800-29"],["35 R NG","41-800-30"],["40 R NG","41-800-31"],["45 R NG","41-800-32"],["50 R NG","41-800-33"],["30 R LPG","41-800-36"],["35 R LPG","41-800-37"],["40 R LPG","41-800-38"],["45 R LPG","41-800-39"],["50 R LPG","41-800-40"]],"d":[["Installation & servicing","https://worcester-bosch.co.uk/support/literature/download/6721891104"]],"s":"https://www.worcester-bosch.co.uk/spares/category/boilers"},
 {"id":"w8","b":"wb","r":"Greenstar i combi ErP (25i, 30i)","t":"Combi","v":[["25i NG","47-406-60"],["30i NG","47-406-62"],["25i LPG","47-406-61"],["30i LPG","47-406-63"]],"d":[["Installation, commissioning & servicing","https://worcester-bosch.co.uk/support/literature/download/6720806944"]],"s":"https://worcester-bosch.co.uk/support/literature/download/6720806944"},
 {"id":"w9","b":"wb","r":"Greenstar i System compact","t":"System","v":[["27i NG","41-406-58"],["27i LPG","41-406-59"],["30i NG","41-406-60"],["30i LPG","41-406-61"]],"d":[],"s":"https://www.worcester-bosch.co.uk/spares/category/boilers"},
-{"id":"w10","b":"wb","r":"Greenstar CDi Compact combi ErP","t":"Combi","v":[["28CDi NG","47-406-77"],["28CDi LPG","47-406-78"],["32CDi LPG","47-406-80"],["36CDi NG","47-406-81"],["36CDi LPG","47-406-82"]],"d":[],"s":"https://www.worcester-bosch.co.uk/spares/category/boilers"},
+{"id":"w10","b":"wb","r":"Greenstar CDi Compact combi ErP","t":"Combi","v":[["28CDi NG","47-406-77"],["28CDi LPG","47-406-78"],["32CDi LPG","47-406-80"],["36CDi NG","47-406-81"],["36CDi LPG","47-406-82"],["32CDi NG","47-406-79"]],"d":[["Installation & servicing","https://worcester-bosch.co.uk/support/literature/download/6720813276"]],"s":"https://www.worcester-bosch.co.uk/spares/category/boilers"},
 {"id":"w11","b":"wb","r":"Greenstar CDi Classic combi ErP","t":"Combi","v":[["29CDi NG","47-406-65"],["34CDi NG","47-406-67"],["38CDi NG","47-406-69"],["42CDi NG","47-406-71"],["29CDi LPG","47-406-66"],["34CDi LPG","47-406-68"],["38CDi LPG","47-406-70"],["42CDi LPG","47-406-72"]],"d":[],"s":"https://www.dhsspares.co.uk/userfiles/boiler_manuals/WOR815.pdf"},
 {"id":"w12","b":"wb","r":"Greenstar CDi combi (pre-ErP)","t":"Combi","v":[["29CDi NG","47-406-34"],["34CDi NG","47-406-36"],["38CDi NG","47-406-38"],["42CDi NG","47-406-10"],["29CDi LPG","47-406-35"],["34CDi LPG","47-406-37"],["38CDi LPG","47-406-39"],["42CDi LPG","47-406-11"]],"d":[],"s":"https://www.dhsspares.co.uk/userfiles/boiler_manuals/WOR121.pdf"},
 {"id":"w13","b":"wb","r":"Greenstar Highflow 440/550 CDi ErP","t":"Storage combi","v":[["440CDi NG","47-406-89"],["550CDi NG","47-406-91"],["440CDi LPG","47-406-90"],["550CDi LPG","47-406-92"]],"d":[["Installation, commissioning & servicing","https://alpha.worcester-bosch.co.uk/support/literature/download/6720818077"]],"s":"https://alpha.worcester-bosch.co.uk/support/literature/download/6720818077"},
@@ -331,6 +332,17 @@ function fireHtml(b, f) {
   if (H.exit.length) h += `<div class="subh">To finish</div><ol class="plain">${H.exit.map(s => `<li>${esc(s)}</li>`).join('')}</ol>`;
   if (H.notes.length) h += `<div class="subh">From the manual</div><ul class="plain">${H.notes.map(s => `<li>${esc(s)}</li>`).join('')}</ul>`;
   h += open + srcLine(f, H.ref, 'Follow the manual and the boiler’s own display. Buttons can differ between versions.' + (url ? ' If the PDF opens at page 1, scroll to page ' + esc(String(H.page)) + '.' : ''));
+  return h + `</div></div>`;
+}
+function fanHtml(b, f) {
+  const P = f && f.FP; if (!P) return '';
+  const url = manualAt(f, P.page);
+  let h = `<div class="sec" id="fanp"><div class="sech"><h2>Fan pressure test</h2><span class="note">Does the heat exchanger need cleaning?</span></div><div class="card">`;
+  h += `<table><thead><tr><th>Size</th><th>Clean it</th><th>No cleaning</th></tr></thead><tbody>${P.sizes.map(s => `<tr><td>${esc(s[0])}</td><td class="fanbad">${esc(s[1])}</td><td class="fanok">${esc(s[2])}</td></tr>`).join('')}</tbody></table>`;
+  if (P.how.length) h += `<div class="subh">How to test</div><ol class="plain">${P.how.map(s => `<li>${esc(s)}</li>`).join('')}</ol>`;
+  if (P.notes.length) h += `<div class="subh">From the manual</div><ul class="plain">${P.notes.map(s => `<li>${esc(s)}</li>`).join('')}</ul>`;
+  if (url) h += `<a class="doc main" href="${esc(url)}" target="_blank" rel="noopener"><span class="pdf">PDF</span><span class="grow"><b>Open the manual at this page</b><br><span style="font-size:13px">${esc(P.ref || 'page ' + P.page)}</span></span></a>`;
+  h += srcLine(f, P.ref, 'Natural gas values. Fan pressure readings are negative.');
   return h + `</div></div>`;
 }
 function partsHtml(b, f) {
@@ -561,7 +573,7 @@ function boilerPage(id) {
 
   // figures from the manual
   const f = FIG[id];
-  h += fireHtml(b, f) + limitsHtml(b, f) + gasHtml(b, f) + serviceHtml(b, f) + partsHtml(b, f) + faultsHtml(b, f) + ownHtml(b, m);
+  h += fireHtml(b, f) + limitsHtml(b, f) + fanHtml(b, f) + gasHtml(b, f) + serviceHtml(b, f) + partsHtml(b, f) + faultsHtml(b, f) + ownHtml(b, m);
 
   // page shortcuts
   h += `<div class="sec"><div class="sech"><h2>Page shortcuts</h2></div><div class="card"><div class="pages">${(m.pages || []).map((p, i) => `<span class="pg">${esc(p.label)} <b>p.${esc(p.page)}</b>${canSave() ? `<button aria-label="Remove ${esc(p.label)}" data-delpg="${i}">✕</button>` : ''}</span>`).join('') || '<span class="note">Note where the useful bits are, like wiring diagrams or fault codes. Phones usually open PDFs at page 1, so this tells you where to scroll.</span>'}</div>

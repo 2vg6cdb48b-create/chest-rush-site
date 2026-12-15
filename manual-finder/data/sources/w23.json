@@ -685,5 +685,67 @@
     "text": "The value is accepted after 2 seconds. ▶ To exit the chimney sweep mode, press the d key."
    }
   ]
+ },
+ "fan": {
+  "found": true,
+  "pdfPage": 62,
+  "ref": "8.5 Fan pressure test, Fig. 80 and Table 27 Natural Gas and LPG appliances, page 62 (PDF page 62)",
+  "sizes": [
+   {
+    "size": "GR8300iW 30",
+    "clean": "0 to -10.0 mbar",
+    "ok": "more negative than -10.0 mbar"
+   },
+   {
+    "size": "GR8300iW 35",
+    "clean": "0 to -3.5 mbar",
+    "ok": "more negative than -3.5 mbar"
+   },
+   {
+    "size": "GR8300iW 40",
+    "clean": "0 to -5.0 mbar",
+    "ok": "more negative than -5.0 mbar"
+   },
+   {
+    "size": "GR8300iW 45",
+    "clean": "0 to -4.8 mbar",
+    "ok": "more negative than -4.8 mbar"
+   },
+   {
+    "size": "GR8300iW 50",
+    "clean": "0 to -6.0 mbar",
+    "ok": "more negative than -6.0 mbar"
+   }
+  ],
+  "how": [
+   "Run the boiler at maximum output in chimney sweep mode (chapter 6.4)",
+   "Take the reading with a manometer at the fan pressure test point (Fig. 79)",
+   "The reading will be a negative value; compare it with the value [P] for the boiler",
+   "Replace the test point cover after completing the pressure check"
+  ],
+  "notes": [
+   "Reading between 0 mbar and the value [P]: cleaning required. Check the siphon is not restricted or blocked, check the exhaust paths for restrictions, clean the heat exchanger with a suitable cleaning tool, then re-check the fan pressure",
+   "If it still fails the fan pressure test after these checks, contact Worcester Bosch for advice",
+   "Maintenance tools list a pressure gauge 0 - 30 mbar (minimum resolution 0.1 mbar)",
+   "The same values apply to natural gas and LPG (Table 27)"
+  ],
+  "quotes": [
+   {
+    "page": 62,
+    "text": "GR8300iW 30 0 mbar to -10,0 mbar If the CO2 is out of tolerance then please check: GR8300iW 35 0 mbar to -3,5 mbar ▶ The gas inlet pressure. GR8300iW 40 0 mbar to -5,0 mbar ▶ The gas rate. GR8300iW 45 0 mbar to -4,8 mbar ▶ The fan test pressure. GR8300iW 50 0 mbar to -6,0 mbar"
+   },
+   {
+    "page": 62,
+    "text": "If the manometer reading is higher then the appliance output value [P] mbar. NOTICE ▶ The heat exchanger/exhaust path/siphon does not require attention."
+   },
+   {
+    "page": 62,
+    "text": "Re-check the fan pressure readings. If the boiler, after completing the above checks, fails the fan pressure test then contact Worcester, Bosch Group for advice. ▶ Replace test point cover after completing pressure check."
+   },
+   {
+    "page": 62,
+    "text": "The pressure reading will be in negative values. conforming to BS 7967 and is competent in its use. FAN PRESSURE TEST"
+   }
+  ]
  }
 }

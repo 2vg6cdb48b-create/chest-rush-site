@@ -660,5 +660,68 @@
     "text": "Turn on any external controls. Ā Set the thermostatic radiator controls to maximum temperature. 1. Ā Set the clock/programmer to continuously ON and the room thermostat to maximum temperature."
    }
   ]
+ },
+ "fan": {
+  "found": true,
+  "pdfPage": 61,
+  "ref": "9.7 Fan pressure test (page 60), Table 26 Natural Gas and LPG values, page 61 (PDF page 61)",
+  "sizes": [
+   {
+    "size": "30kW",
+    "clean": "0 to -10.0 mbar",
+    "ok": "-10.1 to -12 mbar"
+   },
+   {
+    "size": "35kW",
+    "clean": "0 to -3.5 mbar",
+    "ok": "-3.6 to -12 mbar"
+   },
+   {
+    "size": "40kW",
+    "clean": "0 to -5.0 mbar",
+    "ok": "-5.1 to -12 mbar"
+   },
+   {
+    "size": "45kW",
+    "clean": "0 to -4.8 mbar",
+    "ok": "-4.9 to -12 mbar"
+   },
+   {
+    "size": "50kW",
+    "clean": "0 to -6.0 mbar",
+    "ok": "-6.1 to -12 mbar"
+   }
+  ],
+  "how": [
+   "Remove the cap from the test nipple at the mixing device and connect a pressure gauge",
+   "Set the boiler to maximum rated output in chimney sweep mode",
+   "Read the fan pressure (it will be a negative value) and compare it with the table for the boiler output",
+   "Clean the heat exchanger assembly if necessary",
+   "Remove the pressure gauge, refit the cap on the test nipple, then check the gas/air ratio"
+  ],
+  "notes": [
+   "Reading in the white (no cleaning required) area: the heat exchanger, exhaust path and siphon do not need attention",
+   "Reading in the shaded (cleaning required) area: check the siphon is not restricted or blocked, check the exhaust paths for restrictions, clean the heat exchanger with a suitable cleaning tool, then re-check the pressure readings",
+   "If it still fails the fan pressure test after these checks, contact Worcester Bosch for advice",
+   "The same values apply to natural gas and LPG; maintenance tools list a pressure gauge 0 - 30 mbar (minimum resolution 0.1 mbar)"
+  ],
+  "quotes": [
+   {
+    "page": 61,
+    "text": "30kW 0 mbar ? -10.0 mbar -10.1 mbar @ -12 mbar Ā Check that the readings conform to those given in the following 35kW 0 mbar ? -3.5 mbar -3.6 mbar @ -12 mbar tables. In addition to CO and CO/CO2 ratio checks also check the 40kW 0 mbar"
+   },
+   {
+    "page": 61,
+    "text": "40kW 0 mbar ? -5.0 mbar -5.1 mbar @ -12 mbar maximum and minimum CO2 percentage reading. 45kW 0 mbar ? -4.8 mbar -4.9 mbar @ -12 mbar Maximum rated output Minimum rated output 50kW 0 mbar ? -6.0 mbar -6.1 mbar @ -12 mbar Table 26 Natural Gas and LPG values"
+   },
+   {
+    "page": 60,
+    "text": "Remove the cap from the test nipple, and connect a pressure gauge."
+   },
+   {
+    "page": 60,
+    "text": "Clean heat exchanger assembly if necessary (Æ Section ). Ā Remove the pressure gauge. Ā Attach cap to test nipple. Ā Check the gas/air ratio."
+   }
+  ]
  }
 }

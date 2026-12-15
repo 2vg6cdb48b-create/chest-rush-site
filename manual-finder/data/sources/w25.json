@@ -694,5 +694,52 @@
     "text": "1. Set the chimney sweep mode and start up the appliance at maximum temperature rated output. [8] Burner display: Illuminates when the burner is alight. 2. Set the chimney sweep mode and set the appliance at minimum rated output."
    }
   ]
+ },
+ "fan": {
+  "found": true,
+  "pdfPage": 63,
+  "ref": "8.5 Fan pressure test (page 62), Fig. 80 and Table 22 Natural Gas appliances, page 63 (PDF page 63)",
+  "sizes": [
+   {
+    "size": "GR8700iW 30",
+    "clean": "0 to -10.0 mbar",
+    "ok": "-10.0 to -12.0 mbar"
+   },
+   {
+    "size": "GR8700iW 35",
+    "clean": "0 to -3.5 mbar",
+    "ok": "-3.5 to -12.0 mbar"
+   }
+  ],
+  "how": [
+   "Run the boiler at maximum output in chimney sweep mode (chapter 6.4)",
+   "Take the reading with a manometer at the fan pressure test point (Fig. 79)",
+   "The reading will be a negative value; compare it with the value [P] for the boiler",
+   "Replace the test point cover after completing the pressure check"
+  ],
+  "notes": [
+   "Within tolerance (between the value [P] and -12.0 mbar): the heat exchanger, exhaust path and siphon do not need attention",
+   "Out of tolerance (between 0 mbar and the value [P]): check the siphon is not restricted or blocked, check the exhaust paths for restrictions, clean the heat exchanger with a suitable cleaning tool, then re-check the fan pressure",
+   "If it still fails the fan pressure test after these checks, contact Worcester Bosch for advice",
+   "Maintenance tools list a pressure gauge 0 - 30 mbar (minimum resolution 0.1 mbar)"
+  ],
+  "quotes": [
+   {
+    "page": 63,
+    "text": "GR8700iW 30 0 mbar to -10,0 mbar GR8700iW 35 0 mbar to -3,5 mbar If the CO2 is out of tolerance then please check: Table 22 Natural Gas appliances"
+   },
+   {
+    "page": 63,
+    "text": "If the manometer reading is within tolerance, between the appliance disposal. output value [P] mbar and -12.0 mbar. ▶ The condition of burner. ▶ The heat exchanger/exhaust path/siphon does not require attention."
+   },
+   {
+    "page": 63,
+    "text": "If the manometer reading is out of tolerance, between 0 mbar and the ▶ CO2 is correctly adjusted. appliance output value [P] mbar then carry out the following checks. The gas valve and venturi are factory set and should not need to be ▶ Check that the siphon is not restricted or blocked."
+   },
+   {
+    "page": 62,
+    "text": "The appliance must be running at maximum output in chimney sweep 2. 2. mode for the fan pressure test ( chapter 6.4)."
+   }
+  ]
  }
 }

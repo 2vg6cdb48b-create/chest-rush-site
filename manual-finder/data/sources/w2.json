@@ -618,5 +618,68 @@
     "text": "[3]  and  buttons: To navigate through menus and increase/ ▶ Set the desired rated output using  or  for 100% and 10% decrease settings. respectively."
    }
   ]
+ },
+ "fan": {
+  "found": true,
+  "pdfPage": 59,
+  "ref": "8.3 Checking heat exchanger assembly (Fan pressure test), Table 28 Natural Gas values, page 59 (PDF page 59)",
+  "sizes": [
+   {
+    "size": "24kW",
+    "clean": "0 to -3.4 mbar",
+    "ok": "-3.5 to -12 mbar"
+   },
+   {
+    "size": "21kW",
+    "clean": "0 to -2.7 mbar",
+    "ok": "-2.8 to -12 mbar"
+   },
+   {
+    "size": "18kW",
+    "clean": "0 to -2.0 mbar",
+    "ok": "-2.1 to -12 mbar"
+   },
+   {
+    "size": "15kW",
+    "clean": "0 to -4.2 mbar",
+    "ok": "-4.3 to -12 mbar"
+   },
+   {
+    "size": "12kW",
+    "clean": "0 to -2.8 mbar",
+    "ok": "-2.9 to -12 mbar"
+   }
+  ],
+  "how": [
+   "Remove the front casing",
+   "Remove the cap from the test nipple at the mixing device and connect a pressure gauge (manometer)",
+   "Run the boiler at maximum output in chimney sweep mode",
+   "Read the fan pressure (it will be a negative value) and compare it with the table for the boiler output",
+   "When finished, switch the appliance off, disconnect the digital manometer and replace the test point cover"
+  ],
+  "notes": [
+   "Reading in the white (no cleaning required) area: the heat exchanger, exhaust path and siphon do not need attention",
+   "Reading in the shaded (cleaning required) area: check the siphon is not restricted or blocked, check the exhaust paths for restrictions, clean the heat exchanger with a suitable cleaning tool, then re-check the fan pressure",
+   "If it still fails the fan pressure test after these checks, contact Worcester Bosch for advice",
+   "LPG boilers have different values (Table 29), not shown here"
+  ],
+  "quotes": [
+   {
+    "page": 59,
+    "text": "Appliance Cleaning required No cleaning required output Value 24kW 0 mbar  -3.4 mbar -3.5 mbar  -12 mbar 21kW 0 mbar  -2.7 mbar -2.8 mbar  -12 mbar 18kW 0 mbar  -2.0 mbar -2.1 mbar  -12 mbar 15kW 0 mbar  -4.2 mbar -4.3 mbar  -12 mbar 12kW 0 mbar  -2.8 mbar -2.9 mbar  -12 mbar Table 28 Natural Gas values"
+   },
+   {
+    "page": 59,
+    "text": "Remove the cap from the test nipple, and connect a pressure gauge."
+   },
+   {
+    "page": 59,
+    "text": "The appliance must be running at maximum output in chimney sweep"
+   },
+   {
+    "page": 60,
+    "text": "Re-check the fan pressure readings. ▶ The condition of burner. If the appliance, after completing the above checks, fails the fan ▶ For leaks or obstructions in the exhaust paths. pressure test then contact Worcester, Bosch Group for advice."
+   }
+  ]
  }
 }
