@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-/* Same family as Manual finder: slate plate, warm paper ground, one flame-orange accent.
+/* Slate plate, warm paper ground, one flame-orange accent.
    A van tool: big tap targets, works with gloves and no signal. */
 :root{color-scheme:light dark;--bg:light-dark(#F3F4F1,#0E1013);--card:light-dark(#FFFFFF,#1A1D22);--ink:light-dark(#121417,#EEF0EC);--sub:light-dark(#555A52,#A9AEA6);--line:light-dark(#DADDD6,#2C3037);--plate:#121417;--plate2:#1E2126;--on:#F3F4F1;--flame:#FF5A1F;--flameText:light-dark(#A33A10,#FF8A5C);--tint:light-dark(#FFE6DC,#3A2217);--ok:light-dark(#1F7A3A,#6FD08C);--okTint:light-dark(#E2F3E7,#173322);--bad:light-dark(#A32D2D,#F09595)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -113,7 +113,6 @@ nav.tabs a[aria-current=page]{color:var(--flameText);font-weight:700}
 <nav class="tabs" aria-label="Sections">
   <a href="#service" data-tab="service"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1M9 12l2 2 4-4"/></svg>Service</a>
   <a href="#history" data-tab="history"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg>History</a>
-  <a href="../manual-finder/" data-tab="mf"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 6q4-2 8 0v14q-4-2-8 0zM21 6q-4-2-8 0v14q4-2 8 0z"/></svg>Manual finder</a>
 </nav>
 <input type="file" id="pic" accept="image/*" multiple hidden>
 <div class="viewer" id="viewer" hidden role="dialog" aria-label="Photo"><img id="vimg" alt=""><button id="vclose">Close</button></div>
