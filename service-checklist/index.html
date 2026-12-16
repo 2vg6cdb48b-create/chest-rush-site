@@ -81,6 +81,16 @@ main{padding:16px max(4vw,16px) 120px}
 .rt{font-weight:600}
 .rs{font-size:13px;color:var(--sub)}
 .empty{padding:18px 14px;color:var(--sub);font-size:14px}
+.thumbs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;padding:14px}
+.thumbs:empty{display:none}
+.thumb{position:relative}
+.ph{display:block;width:100%;padding:0;border:0;background:var(--bg);border-radius:10px;overflow:hidden;cursor:pointer;aspect-ratio:1}
+.ph img{width:100%;height:100%;object-fit:cover;display:block}
+.phx{position:absolute;top:4px;right:4px;min-width:32px;height:32px;border-radius:16px;border:0;background:rgba(18,20,23,.75);color:#fff;font-size:13px;font-weight:700;cursor:pointer;padding:0 8px}
+.viewer{position:fixed;inset:0;z-index:50;background:rgba(0,0,0,.92);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:max(16px,env(safe-area-inset-top)) 16px max(16px,env(safe-area-inset-bottom))}
+.viewer[hidden]{display:none}
+.viewer img{max-width:100%;max-height:calc(100% - 64px);border-radius:8px}
+.viewer button{margin-top:14px;min-height:48px;padding:0 24px;border-radius:12px;border:0;background:#F3F4F1;color:#121417;font-weight:600;cursor:pointer}
 pre.sum{white-space:pre-wrap;font:14px/1.5 Inter,sans-serif;margin:0;padding:14px}
 nav.tabs{position:fixed;left:0;right:0;bottom:0;background:var(--card);border-top:1px solid var(--line);display:flex;justify-content:space-around;padding:6px 0 max(6px,env(safe-area-inset-bottom));z-index:10}
 nav.tabs a{display:flex;flex-direction:column;align-items:center;gap:2px;font-size:12px;color:var(--sub);text-decoration:none;min-width:88px;padding:6px 0}
@@ -105,65 +115,33 @@ nav.tabs a[aria-current=page]{color:var(--flameText);font-weight:700}
   <a href="#history" data-tab="history"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg>History</a>
   <a href="../manual-finder/" data-tab="mf"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 6q4-2 8 0v14q-4-2-8 0zM21 6q-4-2-8 0v14q4-2 8 0z"/></svg>Manual finder</a>
 </nav>
+<input type="file" id="pic" accept="image/*" multiple hidden>
+<div class="viewer" id="viewer" hidden role="dialog" aria-label="Photo"><img id="vimg" alt=""><button id="vclose">Close</button></div>
 
 <script id="list" type="application/json">
 [
  {"id":"start","h":"Before you start","items":[
-  ["ask","Ask the customer about faults, noises, leaks, lockouts or pressure loss since the last service"],
-  ["hist","Look at the service history and the Benchmark record"],
-  ["codes","Note any fault codes or fault history on the display"],
-  ["site","Check the boiler location, clearances and access are safe to work on"],
-  ["distress","Look for signs of distress: scorching, sooting, discolouration, water marks or corrosion"],
-  ["case","Check the case is fitted and its seal is intact","Room-sealed boilers"]
+  ["ask","Ask the customer about any problems"],
+  ["visual","Check the boiler, case and pipework for leaks, damage or signs of distress"],
+  ["flue","Check the flue and terminal"],
+  ["vent","Check ventilation","If needed"]
  ]},
- {"id":"flue","h":"Flue and air supply","items":[
-  ["route","Check the flue route, joints, supports and fall back to the boiler along its whole length"],
-  ["void","Flue in a void: check there are inspection hatches so the whole run can be seen","Concealed flues"],
-  ["term","Check the terminal position, clearances and guard (where needed), and that it's clear"],
-  ["plume","Check any plume kit is secure, sealed and clear"],
-  ["vent","Check ventilation is correct and not blocked","Open-flued boilers or boilers in a compartment"]
+ {"id":"gas","h":"Gas","read":"gas","items":[
+  ["tight","Tightness test"],
+  ["press","Check the working pressure at the boiler"]
  ]},
- {"id":"gas","h":"Gas supply","read":"gas","items":[
-  ["tight","Tightness test the installation"],
-  ["pmeter","Check the working pressure at the meter with the boiler at full rate"],
-  ["pinlet","Check the working pressure at the boiler inlet","Pressure drop from the meter should be no more than 1 mbar"],
-  ["pipe","Check the gas pipework and isolation valve are sound and supported"]
+ {"id":"svc","h":"Service","read":"comb","items":[
+  ["comb","Flue gas analysis: CO, CO2 and ratio"],
+  ["burner","Check the burner and heat exchanger, clean if needed"],
+  ["trap","Clean the condensate trap"],
+  ["seals","Check seals and gaskets"]
  ]},
- {"id":"comb1","h":"Combustion check (before cleaning)","read":"before","items":[
-  ["anal","Analyser in calibration and zeroed in fresh air"],
-  ["integ","Flue integrity check at the air inlet test point","Concentric flues: O2 20.6% or more, or CO2 under 0.2%"],
-  ["max1","Record CO, CO2 and ratio at maximum rate"],
-  ["min1","Record CO, CO2 and ratio at minimum rate"],
-  ["cmp1","Compare with the manufacturer's limits","Figures for each model are in Manual finder. If over, strip, clean and investigate"]
- ]},
- {"id":"clean","h":"Strip down and clean","items":[
-  ["iso","Isolate the electrics and the gas, and prove them off"],
-  ["seal","Remove the case and check the case seal"],
-  ["fan","Inspect and clean the fan and the air/gas path"],
-  ["burner","Remove the burner; inspect and clean the burner and heat exchanger"],
-  ["elec","Check the ignition and flame sensing electrodes: condition and gap"],
-  ["gask","Renew the gaskets and seals the manual says to","Usually the burner door and electrode gaskets once disturbed"],
-  ["trap","Clean the condensate trap and siphon, and refill it if the manual says"],
-  ["cpipe","Check the condensate pipe: fall, no leaks, protected from freezing outside"],
-  ["reass","Reassemble and check every seal and gasket is seated"]
- ]},
- {"id":"water","h":"Water side","read":"water","items":[
-  ["sysp","Check the system pressure, top up and look for leaks or pressure loss"],
-  ["filter","Clean the magnetic filter","If fitted"],
-  ["prv","Check the pressure relief valve discharge pipe is safe and ends in a safe place"],
-  ["leaks","Check for leaks and weeps on the boiler and pipework"],
-  ["pump","Check the pump and diverter valve work"]
- ]},
- {"id":"after","h":"After servicing","read":"after","items":[
-  ["gtight","Check any gas joints you disturbed for tightness"],
-  ["comb2","Re-check combustion at maximum and minimum rate and record it"],
-  ["rate","Check the gas rate at the meter","Where the manufacturer asks for it"],
-  ["ops","Check heating and hot water work, including controls and thermostats"],
-  ["dhw","Check hot water temperature and flow rate","Combis"],
-  ["safety","Check the safety devices the manual lists"],
-  ["coal","Check a CO alarm is fitted and working; advise if not"],
-  ["bench","Fill in the Benchmark service record and your own records"],
-  ["unsafe","Deal with any unsafe situation under the Gas Industry Unsafe Situations Procedure","Label it, and tell the customer or responsible person"]
+ {"id":"finish","h":"Finish","read":"water","items":[
+  ["sysp","Check the system pressure"],
+  ["works","Check heating and hot water work"],
+  ["safety","Check controls and safety devices"],
+  ["coal","Check the CO alarm"],
+  ["record","Fill in the service record"]
  ]}
 ]
 </script>
@@ -179,7 +157,7 @@ const store = {
   get(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch (e) { return d; } },
   set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); return true; } catch (e) { return false; } }
 };
-const blank = () => ({ started: new Date().toISOString(), job: {}, ticks: {}, r: {}, notes: '' });
+const blank = () => ({ started: new Date().toISOString(), job: {}, ticks: {}, r: {}, notes: '', photos: [] });
 let cur = store.get('sc_current', null) || blank();
 let saveOk = true;
 const persist = () => { saveOk = store.set('sc_current', cur); updateStatus(); };
@@ -189,36 +167,72 @@ const num = v => { const n = parseFloat(String(v ?? '').replace(',', '.')); retu
 // CO/CO2 ratio = CO (ppm) ÷ (CO2 (%) × 10,000)
 const ratio = (co, co2) => { const a = num(co), b = num(co2); return a === null || !b ? '' : (a / (b * 10000)).toFixed(4); };
 const inp = (k, unit, label) => `<div class="fld"><input inputmode="decimal" data-r="${k}" value="${esc(cur.r[k] ?? '')}" aria-label="${esc(label)}" autocomplete="off"><span>${unit}</span></div>`;
-function combTable(p) {
-  return `<div class="grid"><span></span><span class="hd">Max rate</span><span class="hd">Min rate</span>
-    <label>CO</label>${inp(p + 'coMax', 'ppm', 'CO at max rate')}${inp(p + 'coMin', 'ppm', 'CO at min rate')}
-    <label>CO2</label>${inp(p + 'co2Max', '%', 'CO2 at max rate')}${inp(p + 'co2Min', '%', 'CO2 at min rate')}
-    <label>Ratio</label><span class="calc" id="${p}rMax">${ratio(cur.r[p + 'coMax'], cur.r[p + 'co2Max']) || '—'}</span><span class="calc" id="${p}rMin">${ratio(cur.r[p + 'coMin'], cur.r[p + 'co2Min']) || '—'}</span></div>`;
-}
-function verdicts() {
-  const r = cur.r, out = {};
-  const pm = num(r.pMeter), pi = num(r.pInlet);
-  out.gas = pm !== null && pi !== null
-    ? (pm - pi <= 1 ? `<div class="verdict ok">Drop ${(pm - pi).toFixed(1)} mbar: within 1 mbar</div>` : `<div class="verdict bad">Drop ${(pm - pi).toFixed(1)} mbar: over 1 mbar, check the pipework size and run</div>`)
-    : `<div class="verdict info">Enter both pressures to see the drop.</div>`;
-  const o2 = num(r.o2In), c2 = num(r.co2In);
-  out.integ = o2 === null && c2 === null ? `<div class="verdict info">Flue integrity: O2 20.6% or more, or CO2 under 0.2%, at the air inlet.</div>`
-    : (o2 !== null && o2 >= 20.6) || (c2 !== null && c2 < 0.2) ? `<div class="verdict ok">Flue integrity OK</div>`
-    : `<div class="verdict bad">Products in the air inlet: check the flue seals and joints before going on</div>`;
-  return out;
-}
 function readingsHtml(kind) {
-  const v = verdicts();
-  if (kind === 'gas') return `<div class="read"><h3>Readings</h3><div class="grid" style="grid-template-columns:1fr 1fr"><label>At the meter</label>${inp('pMeter', 'mbar', 'Working pressure at the meter')}<label>At the boiler inlet</label>${inp('pInlet', 'mbar', 'Working pressure at the boiler inlet')}</div><div id="v-gas">${v.gas}</div></div>`;
-  if (kind === 'before') return `<div class="read"><h3>Air inlet test point</h3><div class="grid" style="grid-template-columns:1fr 1fr"><label>O2</label>${inp('o2In', '%', 'O2 at air inlet')}<label>CO2</label>${inp('co2In', '%', 'CO2 at air inlet')}</div><div id="v-integ">${v.integ}</div><h3 style="margin-top:14px">Flue gas before cleaning</h3>${combTable('b')}<div class="verdict info">Ratio is worked out as CO ÷ (CO2 × 10,000). Compare all three with the manufacturer's limits.</div></div>`;
-  if (kind === 'after') return `<div class="read"><h3>Flue gas after servicing</h3>${combTable('a')}<div class="grid" style="grid-template-columns:1fr 1fr;margin-top:10px"><label>Gas rate</label>${inp('gasRate', 'm³/h', 'Gas rate')}</div></div>`;
-  if (kind === 'water') return `<div class="read"><h3>Readings</h3><div class="grid" style="grid-template-columns:1fr 1fr"><label>System pressure</label>${inp('sysBar', 'bar', 'System pressure')}</div></div>`;
+  const two = 'style="grid-template-columns:1fr 1fr"';
+  if (kind === 'gas') return `<div class="read"><div class="grid" ${two}><label>Working pressure</label>${inp('pInlet', 'mbar', 'Working pressure at the boiler')}</div></div>`;
+  if (kind === 'comb') return `<div class="read"><div class="grid" ${two}><label>CO</label>${inp('co', 'ppm', 'CO')}<label>CO2</label>${inp('co2', '%', 'CO2')}<label>Ratio</label><span class="calc" id="ratio">${ratio(cur.r.co, cur.r.co2) || '—'}</span></div><div class="verdict info">Ratio is worked out for you. Check the readings against the manufacturer's figures.</div></div>`;
+  if (kind === 'water') return `<div class="read"><div class="grid" ${two}><label>System pressure</label>${inp('sysBar', 'bar', 'System pressure')}</div></div>`;
   return '';
 }
 
+/* ---------- photos (kept on this phone in IndexedDB) ---------- */
+let db = null;
+const dbReady = new Promise(res => { try { const q = indexedDB.open('service-checklist', 1); q.onupgradeneeded = () => q.result.createObjectStore('photos'); q.onsuccess = () => { db = q.result; res(db); }; q.onerror = () => res(null); } catch (e) { res(null); } });
+const ptx = (mode, fn) => new Promise((res, rej) => { const t = db.transaction('photos', mode), st = t.objectStore('photos'), q = fn(st); t.oncomplete = () => res(q && q.result); t.onerror = t.onabort = () => rej(t.error); });
+const putPhoto = (id, blob) => ptx('readwrite', st => st.put(blob, id));
+const getPhoto = id => ptx('readonly', st => st.get(id));
+const delPhotos = ids => db && ids && ids.length ? ptx('readwrite', st => { ids.forEach(id => st.delete(id)); }).catch(() => {}) : Promise.resolve();
+async function shrink(file) {
+  // At most 1600px on the long side, saved as JPEG, so photos don't fill the phone's storage for the app.
+  let img;
+  try { img = await createImageBitmap(file, { imageOrientation: 'from-image' }); }
+  catch (e) { img = await new Promise((res, rej) => { const i = new Image(); i.onload = () => res(i); i.onerror = rej; i.src = URL.createObjectURL(file); }); }
+  const k = Math.min(1, 1600 / Math.max(img.width, img.height));
+  const c = document.createElement('canvas'); c.width = Math.round(img.width * k); c.height = Math.round(img.height * k);
+  c.getContext('2d').drawImage(img, 0, 0, c.width, c.height);
+  return await new Promise(res => c.toBlob(b => res(b || file), 'image/jpeg', 0.8));
+}
+let urls = [], rmArm = '', picOwner = 'cur';
+function freeUrls() { urls.forEach(u => URL.revokeObjectURL(u)); urls = []; }
+const ownerPhotos = o => o === 'cur' ? (cur.photos || (cur.photos = [])) : ((store.get('sc_history', [])[+o] || {}).photos || []);
+function photosHtml(owner) {
+  const ids = ownerPhotos(owner);
+  return `<div class="sec" id="photos"><div class="sech"><h2>Photos</h2><span class="count">${ids.length ? ids.length + ' attached' : ''}</span></div><div class="card"><div class="thumbs">${ids.map((id, n) => `<div class="thumb"><button class="ph" data-view="${esc(id)}" aria-label="View photo ${n + 1}"><img data-photo="${esc(id)}" alt="Photo ${n + 1}"></button><button class="phx" data-rmph="${esc(id)}" aria-label="Remove photo ${n + 1}">${rmArm === id ? 'Remove?' : '✕'}</button></div>`).join('')}</div>${db ? `<div class="btns" style="padding:${ids.length ? '0 ' : ''}14px 14px"><button class="btn" data-addph="${owner}"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg>Add photos</button></div>` : `<div class="empty">${connecting ? 'Opening photo storage…' : 'This browser won’t save photos (private browsing?).'}</div>`}<div class="msg" id="phmsg" role="status" style="padding:0 14px 10px"></div></div></div>`;
+}
+async function fillThumbs() {
+  if (!db) return;
+  for (const img of document.querySelectorAll('img[data-photo]')) {
+    try { const b = await getPhoto(img.dataset.photo); if (b) { const u = URL.createObjectURL(b); urls.push(u); img.src = u; } } catch (e) {}
+  }
+}
+function refreshPhotos(owner) { const el = document.getElementById('photos'); if (!el) return; el.outerHTML = photosHtml(owner); fillThumbs(); }
+async function addPhotos(owner, files) {
+  const say = t => { const m = document.getElementById('phmsg'); if (m) m.textContent = t; };
+  let added = 0;
+  for (const f of files) {
+    if (!/^image\//.test(f.type) && !/\.(jpe?g|png|heic|heif|webp)$/i.test(f.name)) continue;
+    say(`Saving photo ${added + 1} of ${files.length}…`);
+    try {
+      const id = 'p-' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
+      await putPhoto(id, await shrink(f));
+      if (owner === 'cur') { (cur.photos || (cur.photos = [])).push(id); persist(); }
+      else { const hist = store.get('sc_history', []); const x = hist[+owner]; if (!x) break; (x.photos || (x.photos = [])).push(id); store.set('sc_history', hist); }
+      added++;
+    } catch (e) { refreshPhotos(owner); say(e && e.name === 'QuotaExceededError' ? 'The phone’s storage for this app is full. Delete some old services with photos first.' : 'Couldn’t save that photo. Try again.'); return; }
+  }
+  refreshPhotos(owner);
+}
+async function removePhoto(owner, id) {
+  if (owner === 'cur') { cur.photos = (cur.photos || []).filter(x => x !== id); persist(); }
+  else { const hist = store.get('sc_history', []); const x = hist[+owner]; if (x) { x.photos = (x.photos || []).filter(p => p !== id); store.set('sc_history', hist); } }
+  await delPhotos([id]); rmArm = ''; refreshPhotos(owner);
+}
+const pageOwner = () => { const m = location.hash.match(/^#h-(\d+)$/); return m ? m[1] : 'cur'; };
+
 /* ---------- views ---------- */
-const doneCount = t => ALL.filter(k => t[k] === 'done').length;
-const naCount = t => ALL.filter(k => t[k] === 'na').length;
+const keysOf = list => list.flatMap(s => s.items.map(i => s.id + '.' + i[0]));
+const doneCount = (t, list = LIST) => keysOf(list).filter(k => t[k] === 'done').length;
+const naCount = (t, list = LIST) => keysOf(list).filter(k => t[k] === 'na').length;
 function updateStatus() {
   const d = doneCount(cur.ticks), n = naCount(cur.ticks), tot = ALL.length - n;
   bar.style.width = (tot ? Math.round(d / tot * 100) : 100) + '%';
@@ -239,47 +253,48 @@ function servicePage() {
   for (const s of LIST) {
     h += `<div class="sec" id="s-${s.id}"><div class="sech"><h2>${esc(s.h)}</h2><span class="count" id="c-${s.id}"></span></div><div class="card">${s.items.map(i => itemHtml(s, i)).join('')}${s.read ? readingsHtml(s.read) : ''}</div></div>`;
   }
+  h += photosHtml('cur');
   h += `<div class="sec"><div class="sech"><h2>Defects and advice</h2></div><div class="card"><div class="form"><textarea id="notes" rows="4" placeholder="Anything found, parts used, advice given">${esc(cur.notes || '')}</textarea></div></div></div>`;
   h += `<div class="btns"><button class="btn pri" id="finish">Finish and save</button><button class="btn warn" id="reset">${resetArm ? 'Tap again to clear' : 'Clear and start again'}</button></div>`;
-  h += `<p class="note" style="margin-top:14px">A general list for any gas boiler. Always follow the manufacturer's instructions for the model in front of you; they come first where they differ.</p>`;
-  view.innerHTML = h; updateStatus();
+  h += `<p class="note" style="margin-top:14px">Basic checks for any gas boiler. Follow the manufacturer's instructions for the model in front of you.</p>`;
+  view.innerHTML = h; updateStatus(); fillThumbs();
 }
 function summary(x) {
   const d = new Date(x.finished || x.started).toLocaleString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', hour: '2-digit', minute: '2-digit' });
-  const t = x.ticks, r = x.r, L = [];
+  const t = x.ticks, r = x.r, list = x.list || LIST, L = [];
   L.push('Boiler service, ' + d);
   if (x.job.addr) L.push('Address: ' + x.job.addr);
   if (x.job.model) L.push('Boiler: ' + x.job.model);
   if (x.job.gc) L.push('GC: ' + x.job.gc);
-  const na = naCount(t), tot = ALL.length - na;
-  L.push(`Checks done: ${doneCount(t)} of ${tot}` + (na ? ` (${na} not applicable)` : ''));
-  const open = LIST.flatMap(s => s.items.filter(i => !t[s.id + '.' + i[0]]).map(i => '- ' + i[1]));
+  const na = naCount(t, list), tot = keysOf(list).length - na;
+  L.push(`Checks done: ${doneCount(t, list)} of ${tot}` + (na ? ` (${na} not applicable)` : ''));
+  const open = list.flatMap(s => s.items.filter(i => !t[s.id + '.' + i[0]]).map(i => '- ' + i[1]));
   if (open.length) L.push('Not ticked:', ...open);
   const rd = [];
-  if (r.pMeter || r.pInlet) rd.push(`Working pressure: meter ${r.pMeter || '—'} mbar, boiler inlet ${r.pInlet || '—'} mbar`);
-  if (r.o2In || r.co2In) rd.push(`Air inlet: O2 ${r.o2In || '—'}%, CO2 ${r.co2In || '—'}%`);
-  for (const [p, name] of [['b', 'Before cleaning'], ['a', 'After servicing']]) {
-    if (['coMax', 'co2Max', 'coMin', 'co2Min'].some(k => r[p + k])) rd.push(`${name}: max ${r[p + 'coMax'] || '—'} ppm CO, ${r[p + 'co2Max'] || '—'}% CO2, ratio ${ratio(r[p + 'coMax'], r[p + 'co2Max']) || '—'}; min ${r[p + 'coMin'] || '—'} ppm CO, ${r[p + 'co2Min'] || '—'}% CO2, ratio ${ratio(r[p + 'coMin'], r[p + 'co2Min']) || '—'}`);
-  }
-  if (r.gasRate) rd.push(`Gas rate: ${r.gasRate} m³/h`);
+  if (r.pInlet) rd.push(`Working pressure: ${r.pInlet} mbar`);
+  if (r.co || r.co2) rd.push(`Flue gas: CO ${r.co || '—'} ppm, CO2 ${r.co2 || '—'}%, ratio ${ratio(r.co, r.co2) || '—'}`);
   if (r.sysBar) rd.push(`System pressure: ${r.sysBar} bar`);
   if (rd.length) L.push('', 'Readings:', ...rd);
   if (x.notes && x.notes.trim()) L.push('', 'Defects and advice:', x.notes.trim());
+  if ((x.photos || []).length) L.push('', `Photos: ${x.photos.length}`);
   return L.join('\n');
 }
 function historyPage() {
   const hist = store.get('sc_history', []);
-  view.innerHTML = `<div class="sec"><div class="sech"><h2>Past services</h2><span class="note">On this phone</span></div><div class="card">${hist.length ? hist.map((x, i) => `<a class="row" href="#h-${i}"><span class="grow"><span class="rt">${esc(x.job.model || 'Boiler service')}</span><br><span class="rs">${esc(new Date(x.finished).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' }))}${x.job.addr ? ' · ' + esc(x.job.addr) : ''} · ${doneCount(x.ticks)}/${ALL.length - naCount(x.ticks)}</span></span><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 6l6 6-6 6"/></svg></a>`).join('') : '<div class="empty">Services you finish are saved here.</div>'}</div></div>`;
+  view.innerHTML = `<div class="sec"><div class="sech"><h2>Past services</h2><span class="note">On this phone</span></div><div class="card">${hist.length ? hist.map((x, i) => `<a class="row" href="#h-${i}"><span class="grow"><span class="rt">${esc(x.job.model || 'Boiler service')}</span><br><span class="rs">${esc(new Date(x.finished).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' }))}${x.job.addr ? ' · ' + esc(x.job.addr) : ''} · ${doneCount(x.ticks, x.list || LIST)}/${keysOf(x.list || LIST).length - naCount(x.ticks, x.list || LIST)}${(x.photos || []).length ? ' · ' + x.photos.length + ' photo' + (x.photos.length === 1 ? '' : 's') : ''}</span></span><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 6l6 6-6 6"/></svg></a>`).join('') : '<div class="empty">Services you finish are saved here.</div>'}</div></div>`;
 }
 function pastPage(i) {
   const x = store.get('sc_history', [])[i];
   if (!x) { location.hash = 'history'; return; }
   view.innerHTML = `<div class="sec"><div class="sech"><h2>${esc(x.job.model || 'Boiler service')}</h2><a href="#history" class="note">All services</a></div><div class="card"><pre class="sum">${esc(summary(x))}</pre></div></div>
+  ${photosHtml(String(i))}
   <div class="btns"><button class="btn pri" data-share="${i}">Share</button><button class="btn" data-copy="${i}">Copy</button><button class="btn warn" data-del="${i}">${delArm === i ? 'Tap again to delete' : 'Delete'}</button></div><div class="msg" id="msg" role="status"></div>`;
+  fillThumbs();
 }
 
 let resetArm = false, delArm = -1;
 function route() {
+  freeUrls(); rmArm = '';
   const h = location.hash.slice(1) || 'service';
   document.querySelectorAll('nav.tabs a').forEach(a => a.toggleAttribute('aria-current', false));
   const tab = h.startsWith('h-') ? 'history' : h;
@@ -300,20 +315,31 @@ view.addEventListener('click', async e => {
     persist(); return;
   }
   const b = e.target.closest('button'); if (!b) return;
+  if (b.dataset.addph !== undefined) { picOwner = b.dataset.addph; pic.value = ''; pic.click(); return; }
+  if (b.dataset.view) { const img = b.querySelector('img'); if (img && img.src) { vimg.src = img.src; viewer.hidden = false; vclose.focus(); } return; }
+  if (b.dataset.rmph) { const id = b.dataset.rmph; if (rmArm !== id) { rmArm = id; refreshPhotos(pageOwner()); return; } removePhoto(pageOwner(), id); return; }
   if (b.id === 'finish') {
     const hist = store.get('sc_history', []);
-    hist.unshift({ ...cur, finished: new Date().toISOString() });
+    hist.unshift({ ...cur, list: LIST, finished: new Date().toISOString() });
     if (!store.set('sc_history', hist.slice(0, 300))) { alert('Couldn’t save on this phone.'); return; }
     cur = blank(); persist(); location.hash = 'h-0'; return;
   }
   if (b.id === 'reset') {
     if (!resetArm) { resetArm = true; b.textContent = 'Tap again to clear'; setTimeout(() => { resetArm = false; if (b.isConnected) b.textContent = 'Clear and start again'; }, 4000); return; }
-    resetArm = false; cur = blank(); persist(); servicePage(); window.scrollTo(0, 0); return;
+    resetArm = false; delPhotos(cur.photos); cur = blank(); persist(); freeUrls(); servicePage(); window.scrollTo(0, 0); return;
   }
   const say = t => { const m = $('#msg'); if (m) m.textContent = t; };
   if (b.dataset.share !== undefined) {
-    const txt = summary(store.get('sc_history', [])[+b.dataset.share]);
-    try { if (navigator.share) { await navigator.share({ title: 'Boiler service', text: txt }); return; } } catch (err) { return; }
+    const x = store.get('sc_history', [])[+b.dataset.share], txt = summary(x);
+    let files = [];
+    if (db && (x.photos || []).length) { say('Getting the photos ready…'); for (const [n, id] of x.photos.entries()) { try { const bl = await getPhoto(id); if (bl) files.push(new File([bl], `service-photo-${n + 1}.jpg`, { type: 'image/jpeg' })); } catch (err) {} } say(''); }
+    try {
+      if (navigator.share) {
+        if (files.length && navigator.canShare && navigator.canShare({ files, text: txt })) await navigator.share({ title: 'Boiler service', text: txt, files });
+        else await navigator.share({ title: 'Boiler service', text: txt });
+        return;
+      }
+    } catch (err) { return; }
     try { await navigator.clipboard.writeText(txt); say('Copied. Paste it into a message or email.'); } catch (err) { say('Sharing isn’t available here. Select the text above to copy it.'); }
     return;
   }
@@ -324,7 +350,7 @@ view.addEventListener('click', async e => {
   if (b.dataset.del !== undefined) {
     const i = +b.dataset.del;
     if (delArm !== i) { delArm = i; pastPage(i); return; }
-    delArm = -1; const hist = store.get('sc_history', []); hist.splice(i, 1); store.set('sc_history', hist); location.hash = 'history';
+    delArm = -1; const hist = store.get('sc_history', []); const gone = hist.splice(i, 1)[0]; store.set('sc_history', hist); if (gone) delPhotos(gone.photos); location.hash = 'history';
   }
 });
 view.addEventListener('input', e => {
@@ -333,12 +359,17 @@ view.addEventListener('input', e => {
   if (t.id === 'notes') { cur.notes = t.value.slice(0, 4000); persist(); return; }
   if (t.dataset.r) {
     cur.r[t.dataset.r] = t.value.slice(0, 12); persist();
-    for (const p of ['b', 'a']) for (const m of ['Max', 'Min']) { const el = document.getElementById(p + 'r' + m); if (el) el.textContent = ratio(cur.r[p + 'co' + m], cur.r[p + 'co2' + m]) || '—'; }
-    const v = verdicts(); const g = $('#v-gas'), i = $('#v-integ'); if (g) g.innerHTML = v.gas; if (i) i.innerHTML = v.integ;
+    const el = document.getElementById('ratio'); if (el) el.textContent = ratio(cur.r.co, cur.r.co2) || '—';
   }
 });
+const pic = $('#pic'), viewer = $('#viewer'), vimg = $('#vimg'), vclose = $('#vclose');
+pic.addEventListener('change', () => { if (pic.files.length) addPhotos(picOwner, [...pic.files]); });
+viewer.addEventListener('click', () => { viewer.hidden = true; vimg.removeAttribute('src'); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape' && !viewer.hidden) { viewer.hidden = true; vimg.removeAttribute('src'); } });
 window.addEventListener('hashchange', () => { delArm = -1; route(); window.scrollTo(0, 0); });
+let connecting = true;
 route();
+dbReady.then(() => { connecting = false; if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {}); const y = window.scrollY; const a = document.activeElement; if (!a || a === document.body) { route(); window.scrollTo(0, y); } else refreshPhotos(pageOwner()); });
 if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});
 }
 </script>
