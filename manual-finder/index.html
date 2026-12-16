@@ -347,7 +347,7 @@ function fanHtml(b, f) {
 }
 function partsHtml(b, f) {
   if (!f || (!f.P && !f.PN)) return '';
-  let h = `<div class="sec" id="parts"><div class="sech"><h2>Gaskets and seals</h2><span class="note">Part numbers</span></div><div class="card">`;
+  let h = `<div class="sec" id="parts"><div class="sech"><h2>Parts and seals</h2><span class="note">Part numbers</span></div><div class="card">`;
   if (f.P) h += `<table><thead><tr><th>Part</th><th>Part no.</th></tr></thead><tbody>${f.P.map(p => `<tr><td>${esc(p[0])}${p[2] ? `<br><span class="rs">${esc(p[2])}</span>` : ''}</td><td class="gc">${esc(p[1])}</td></tr>`).join('')}</tbody></table>`;
   if (f.PN) h += `<div class="missing">${esc(f.PN)}</div>`;
   return h + srcLine(f, '', 'Check the number against the part before fitting.') + `</div></div>`;
